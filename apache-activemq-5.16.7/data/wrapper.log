@@ -1,0 +1,971 @@
+STATUS | wrapper  | 2024/07/30 08:49:10 | --> Wrapper Started as Console
+STATUS | wrapper  | 2024/07/30 08:49:10 | Launching a JVM...
+INFO   | jvm 1    | 2024/07/30 08:49:12 | Wrapper (Version 3.2.3) http://wrapper.tanukisoftware.org
+INFO   | jvm 1    | 2024/07/30 08:49:12 |   Copyright 1999-2006 Tanuki Software, Inc.  All Rights Reserved.
+INFO   | jvm 1    | 2024/07/30 08:49:12 | 
+INFO   | jvm 1    | 2024/07/30 08:49:12 | Java Runtime: Oracle Corporation 1.8.0_411 C:\Program Files\Java\jre-1.8
+INFO   | jvm 1    | 2024/07/30 08:49:12 |   Heap sizes: current=1005056k  free=957857k  max=1005056k
+INFO   | jvm 1    | 2024/07/30 08:49:12 |     JVM args: -Dactivemq.home=../.. -Dactivemq.base=../.. -Djavax.net.ssl.keyStorePassword=password -Djavax.net.ssl.trustStorePassword=password -Djavax.net.ssl.keyStore=../../conf/broker.ks -Djavax.net.ssl.trustStore=../../conf/broker.ts -Dcom.sun.management.jmxremote -Dorg.apache.activemq.UseDedicatedTaskRunner=false -Djava.util.logging.config.file=logging.properties -Dactivemq.conf=../../conf -Dactivemq.data=../../data -Djava.security.auth.login.config=../../conf/login.config -Xms1024m -Xmx1024m -Djava.library.path=../../bin/win64 -Dwrapper.key=bSnTytFJNWXuyBqB -Dwrapper.port=32000 -Dwrapper.jvm.port.min=31000 -Dwrapper.jvm.port.max=31999 -Dwrapper.pid=15152 -Dwrapper.version=3.2.3 -Dwrapper.native_library=wrapper -Dwrapper.cpu.timeout=10 -Dwrapper.jvmid=1
+INFO   | jvm 1    | 2024/07/30 08:49:12 | Extensions classpath:
+INFO   | jvm 1    | 2024/07/30 08:49:12 |   [..\..\lib,..\..\lib\camel,..\..\lib\optional,..\..\lib\web,..\..\lib\extra]
+INFO   | jvm 1    | 2024/07/30 08:49:12 | ACTIVEMQ_HOME: ..\..
+INFO   | jvm 1    | 2024/07/30 08:49:12 | ACTIVEMQ_BASE: ..\..
+INFO   | jvm 1    | 2024/07/30 08:49:12 | ACTIVEMQ_CONF: ..\..\conf
+INFO   | jvm 1    | 2024/07/30 08:49:12 | ACTIVEMQ_DATA: ..\..\data
+INFO   | jvm 1    | 2024/07/30 08:49:17 | Loading message broker from: xbean:activemq.xml
+INFO   | jvm 1    | 2024/07/30 08:49:17 |  INFO | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@72055458: startup date [Tue Jul 30 08:49:16 CDT 2024]; root of context hierarchy
+INFO   | jvm 1    | 2024/07/30 08:49:17 |  INFO | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb]
+INFO   | jvm 1    | 2024/07/30 08:49:17 |  INFO | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started
+INFO   | jvm 1    | 2024/07/30 08:49:18 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-58549-1722347357866-0:1) is starting
+INFO   | jvm 1    | 2024/07/30 08:49:18 |  INFO | Listening for connections at: tcp://WWYKL-K40100BY:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 08:49:18 |  INFO | Connector openwire started
+INFO   | jvm 1    | 2024/07/30 08:49:18 |  INFO | Listening for connections at: amqp://WWYKL-K40100BY:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 08:49:18 |  INFO | Connector amqp started
+INFO   | jvm 1    | 2024/07/30 08:49:18 |  INFO | Listening for connections at: stomp://WWYKL-K40100BY:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 08:49:18 |  INFO | Connector stomp started
+INFO   | jvm 1    | 2024/07/30 08:49:18 |  INFO | Listening for connections at: mqtt://WWYKL-K40100BY:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 08:49:18 |  INFO | Connector mqtt started
+INFO   | jvm 1    | 2024/07/30 08:49:18 |  INFO | Starting Jetty server
+INFO   | jvm 1    | 2024/07/30 08:49:18 |  INFO | Creating Jetty connector
+INFO   | jvm 1    | 2024/07/30 08:49:18 |  WARN | ServletContext@o.e.j.s.ServletContextHandler@56b2a34c{/,null,STARTING} has uncovered http methods for path: /
+INFO   | jvm 1    | 2024/07/30 08:49:18 |  INFO | Listening for connections at ws://WWYKL-K40100BY:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 08:49:18 |  INFO | Connector ws started
+INFO   | jvm 1    | 2024/07/30 08:49:18 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-58549-1722347357866-0:1) started
+INFO   | jvm 1    | 2024/07/30 08:49:18 |  INFO | For help or more information please see: http://activemq.apache.org
+INFO   | jvm 1    | 2024/07/30 08:49:18 |  INFO | ActiveMQ WebConsole available at http://127.0.0.1:8161/
+INFO   | jvm 1    | 2024/07/30 08:49:18 |  INFO | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/
+STATUS | wrapper  | 2024/07/30 08:49:56 | CTRL-C trapped.  Shutting down.
+INFO   | jvm 1    | 2024/07/30 08:49:57 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-58549-1722347357866-0:1) is shutting down
+INFO   | jvm 1    | 2024/07/30 08:49:57 |  INFO | Connector openwire stopped
+INFO   | jvm 1    | 2024/07/30 08:49:57 |  INFO | Connector amqp stopped
+INFO   | jvm 1    | 2024/07/30 08:49:57 |  INFO | Connector stomp stopped
+INFO   | jvm 1    | 2024/07/30 08:49:57 |  INFO | Connector mqtt stopped
+INFO   | jvm 1    | 2024/07/30 08:49:57 |  INFO | socketQueue interrupted - stopping
+INFO   | jvm 1    | 2024/07/30 08:49:57 |  INFO | Could not accept connection during shutdown  : null (null)
+INFO   | jvm 1    | 2024/07/30 08:49:57 |  INFO | Connector ws stopped
+INFO   | jvm 1    | 2024/07/30 08:49:57 |  INFO | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] stopped
+INFO   | jvm 1    | 2024/07/30 08:49:57 |  INFO | Stopping async queue tasks
+INFO   | jvm 1    | 2024/07/30 08:49:57 |  INFO | Stopping async topic tasks
+INFO   | jvm 1    | 2024/07/30 08:49:57 |  INFO | Stopped KahaDB
+INFO   | jvm 1    | 2024/07/30 08:49:57 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-58549-1722347357866-0:1) uptime 39.954 seconds
+INFO   | jvm 1    | 2024/07/30 08:49:57 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-58549-1722347357866-0:1) is shutdown
+INFO   | jvm 1    | 2024/07/30 08:49:57 |  INFO | Closing org.apache.activemq.xbean.XBeanBrokerFactory$1@72055458: startup date [Tue Jul 30 08:49:16 CDT 2024]; root of context hierarchy
+STATUS | wrapper  | 2024/07/30 08:49:58 | <-- Wrapper Stopped
+STATUS | wrapper  | 2024/07/30 08:50:00 | --> Wrapper Started as Console
+STATUS | wrapper  | 2024/07/30 08:50:01 | Launching a JVM...
+INFO   | jvm 1    | 2024/07/30 08:50:01 | Wrapper (Version 3.2.3) http://wrapper.tanukisoftware.org
+INFO   | jvm 1    | 2024/07/30 08:50:01 |   Copyright 1999-2006 Tanuki Software, Inc.  All Rights Reserved.
+INFO   | jvm 1    | 2024/07/30 08:50:01 | 
+INFO   | jvm 1    | 2024/07/30 08:50:01 | Java Runtime: Oracle Corporation 1.8.0_411 C:\Program Files\Java\jre-1.8
+INFO   | jvm 1    | 2024/07/30 08:50:01 |   Heap sizes: current=1005056k  free=957868k  max=1005056k
+INFO   | jvm 1    | 2024/07/30 08:50:01 |     JVM args: -Dactivemq.home=../.. -Dactivemq.base=../.. -Djavax.net.ssl.keyStorePassword=password -Djavax.net.ssl.trustStorePassword=password -Djavax.net.ssl.keyStore=../../conf/broker.ks -Djavax.net.ssl.trustStore=../../conf/broker.ts -Dcom.sun.management.jmxremote -Dorg.apache.activemq.UseDedicatedTaskRunner=false -Djava.util.logging.config.file=logging.properties -Dactivemq.conf=../../conf -Dactivemq.data=../../data -Djava.security.auth.login.config=../../conf/login.config -Xms1024m -Xmx1024m -Djava.library.path=../../bin/win64 -Dwrapper.key=Vydvkz2Ev9786k5u -Dwrapper.port=32000 -Dwrapper.jvm.port.min=31000 -Dwrapper.jvm.port.max=31999 -Dwrapper.pid=264 -Dwrapper.version=3.2.3 -Dwrapper.native_library=wrapper -Dwrapper.cpu.timeout=10 -Dwrapper.jvmid=1
+INFO   | jvm 1    | 2024/07/30 08:50:01 | Extensions classpath:
+INFO   | jvm 1    | 2024/07/30 08:50:01 |   [..\..\lib,..\..\lib\camel,..\..\lib\optional,..\..\lib\web,..\..\lib\extra]
+INFO   | jvm 1    | 2024/07/30 08:50:01 | ACTIVEMQ_HOME: ..\..
+INFO   | jvm 1    | 2024/07/30 08:50:01 | ACTIVEMQ_BASE: ..\..
+INFO   | jvm 1    | 2024/07/30 08:50:01 | ACTIVEMQ_CONF: ..\..\conf
+INFO   | jvm 1    | 2024/07/30 08:50:01 | ACTIVEMQ_DATA: ..\..\data
+INFO   | jvm 1    | 2024/07/30 08:50:01 | Loading message broker from: xbean:activemq.xml
+INFO   | jvm 1    | 2024/07/30 08:50:01 |  INFO | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@2c2f2655: startup date [Tue Jul 30 08:50:01 CDT 2024]; root of context hierarchy
+INFO   | jvm 1    | 2024/07/30 08:50:02 |  INFO | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb]
+INFO   | jvm 1    | 2024/07/30 08:50:02 |  INFO | KahaDB is version 7
+INFO   | jvm 1    | 2024/07/30 08:50:02 |  INFO | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started
+INFO   | jvm 1    | 2024/07/30 08:50:02 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-58586-1722347402494-0:1) is starting
+INFO   | jvm 1    | 2024/07/30 08:50:02 |  INFO | Listening for connections at: tcp://WWYKL-K40100BY:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 08:50:02 |  INFO | Connector openwire started
+INFO   | jvm 1    | 2024/07/30 08:50:02 |  INFO | Listening for connections at: amqp://WWYKL-K40100BY:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 08:50:02 |  INFO | Connector amqp started
+INFO   | jvm 1    | 2024/07/30 08:50:02 |  INFO | Listening for connections at: stomp://WWYKL-K40100BY:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 08:50:02 |  INFO | Connector stomp started
+INFO   | jvm 1    | 2024/07/30 08:50:02 |  INFO | Listening for connections at: mqtt://WWYKL-K40100BY:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 08:50:02 |  INFO | Connector mqtt started
+INFO   | jvm 1    | 2024/07/30 08:50:02 |  INFO | Starting Jetty server
+INFO   | jvm 1    | 2024/07/30 08:50:02 |  INFO | Creating Jetty connector
+INFO   | jvm 1    | 2024/07/30 08:50:02 |  WARN | ServletContext@o.e.j.s.ServletContextHandler@f20d1b5{/,null,STARTING} has uncovered http methods for path: /
+INFO   | jvm 1    | 2024/07/30 08:50:02 |  INFO | Listening for connections at ws://WWYKL-K40100BY:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 08:50:02 |  INFO | Connector ws started
+INFO   | jvm 1    | 2024/07/30 08:50:02 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-58586-1722347402494-0:1) started
+INFO   | jvm 1    | 2024/07/30 08:50:02 |  INFO | For help or more information please see: http://activemq.apache.org
+INFO   | jvm 1    | 2024/07/30 08:50:03 |  INFO | ActiveMQ WebConsole available at http://127.0.0.1:8161/
+INFO   | jvm 1    | 2024/07/30 08:50:03 |  INFO | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/
+STATUS | wrapper  | 2024/07/30 12:33:55 | CTRL-C trapped.  Shutting down.
+INFO   | jvm 1    | 2024/07/30 12:33:57 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-58586-1722347402494-0:1) is shutting down
+INFO   | jvm 1    | 2024/07/30 12:33:57 |  INFO | Connector openwire stopped
+INFO   | jvm 1    | 2024/07/30 12:33:57 |  INFO | Connector amqp stopped
+INFO   | jvm 1    | 2024/07/30 12:33:57 |  INFO | Connector stomp stopped
+INFO   | jvm 1    | 2024/07/30 12:33:57 |  INFO | Connector mqtt stopped
+INFO   | jvm 1    | 2024/07/30 12:33:57 |  INFO | Connector ws stopped
+INFO   | jvm 1    | 2024/07/30 12:33:57 |  INFO | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] stopped
+INFO   | jvm 1    | 2024/07/30 12:33:57 |  INFO | Stopping async queue tasks
+INFO   | jvm 1    | 2024/07/30 12:33:57 |  INFO | Stopping async topic tasks
+INFO   | jvm 1    | 2024/07/30 12:33:57 |  INFO | Stopped KahaDB
+INFO   | jvm 1    | 2024/07/30 12:33:57 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-58586-1722347402494-0:1) uptime 3 hours 43 minutes
+INFO   | jvm 1    | 2024/07/30 12:33:57 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-58586-1722347402494-0:1) is shutdown
+INFO   | jvm 1    | 2024/07/30 12:33:57 |  INFO | Closing org.apache.activemq.xbean.XBeanBrokerFactory$1@2c2f2655: startup date [Tue Jul 30 08:50:01 CDT 2024]; root of context hierarchy
+STATUS | wrapper  | 2024/07/30 12:33:57 | <-- Wrapper Stopped
+STATUS | wrapper  | 2024/07/30 12:38:29 | --> Wrapper Started as Console
+STATUS | wrapper  | 2024/07/30 12:38:30 | Launching a JVM...
+INFO   | jvm 1    | 2024/07/30 12:38:30 | Wrapper (Version 3.2.3) http://wrapper.tanukisoftware.org
+INFO   | jvm 1    | 2024/07/30 12:38:30 |   Copyright 1999-2006 Tanuki Software, Inc.  All Rights Reserved.
+INFO   | jvm 1    | 2024/07/30 12:38:30 | 
+INFO   | jvm 1    | 2024/07/30 12:38:30 | Java Runtime: Oracle Corporation 1.8.0_411 C:\Program Files\Java\jre-1.8
+INFO   | jvm 1    | 2024/07/30 12:38:30 |   Heap sizes: current=1005056k  free=957869k  max=1005056k
+INFO   | jvm 1    | 2024/07/30 12:38:30 |     JVM args: -Dactivemq.home=../.. -Dactivemq.base=../.. -Djavax.net.ssl.keyStorePassword=password -Djavax.net.ssl.trustStorePassword=password -Djavax.net.ssl.keyStore=../../conf/broker.ks -Djavax.net.ssl.trustStore=../../conf/broker.ts -Dcom.sun.management.jmxremote -Dorg.apache.activemq.UseDedicatedTaskRunner=false -Djava.util.logging.config.file=logging.properties -Dactivemq.conf=../../conf -Dactivemq.data=../../data -Djava.security.auth.login.config=../../conf/login.config -Xms1024m -Xmx1024m -Djava.library.path=../../bin/win64 -Dwrapper.key=E17pbfJjTLT_PKAn -Dwrapper.port=32000 -Dwrapper.jvm.port.min=31000 -Dwrapper.jvm.port.max=31999 -Dwrapper.pid=4584 -Dwrapper.version=3.2.3 -Dwrapper.native_library=wrapper -Dwrapper.cpu.timeout=10 -Dwrapper.jvmid=1
+INFO   | jvm 1    | 2024/07/30 12:38:30 | Extensions classpath:
+INFO   | jvm 1    | 2024/07/30 12:38:30 |   [..\..\lib,..\..\lib\camel,..\..\lib\optional,..\..\lib\web,..\..\lib\extra]
+INFO   | jvm 1    | 2024/07/30 12:38:30 | ACTIVEMQ_HOME: ..\..
+INFO   | jvm 1    | 2024/07/30 12:38:30 | ACTIVEMQ_BASE: ..\..
+INFO   | jvm 1    | 2024/07/30 12:38:30 | ACTIVEMQ_CONF: ..\..\conf
+INFO   | jvm 1    | 2024/07/30 12:38:30 | ACTIVEMQ_DATA: ..\..\data
+INFO   | jvm 1    | 2024/07/30 12:38:31 | Loading message broker from: xbean:activemq.xml
+INFO   | jvm 1    | 2024/07/30 12:38:31 |  INFO | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@43451284: startup date [Tue Jul 30 12:38:31 CDT 2024]; root of context hierarchy
+INFO   | jvm 1    | 2024/07/30 12:38:31 |  INFO | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb]
+INFO   | jvm 1    | 2024/07/30 12:38:31 |  INFO | KahaDB is version 7
+INFO   | jvm 1    | 2024/07/30 12:38:31 |  INFO | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started
+INFO   | jvm 1    | 2024/07/30 12:38:31 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-51328-1722361111755-0:1) is starting
+INFO   | jvm 1    | 2024/07/30 12:38:31 |  INFO | Listening for connections at: tcp://WWYKL-K40100BY:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 12:38:31 |  INFO | Connector openwire started
+INFO   | jvm 1    | 2024/07/30 12:38:31 |  INFO | Listening for connections at: amqp://WWYKL-K40100BY:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 12:38:31 |  INFO | Connector amqp started
+INFO   | jvm 1    | 2024/07/30 12:38:31 |  INFO | Listening for connections at: stomp://WWYKL-K40100BY:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 12:38:31 |  INFO | Connector stomp started
+INFO   | jvm 1    | 2024/07/30 12:38:31 |  INFO | Listening for connections at: mqtt://WWYKL-K40100BY:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 12:38:31 |  INFO | Connector mqtt started
+INFO   | jvm 1    | 2024/07/30 12:38:31 |  INFO | Starting Jetty server
+INFO   | jvm 1    | 2024/07/30 12:38:32 |  INFO | Creating Jetty connector
+INFO   | jvm 1    | 2024/07/30 12:38:32 |  WARN | ServletContext@o.e.j.s.ServletContextHandler@33b85c{/,null,STARTING} has uncovered http methods for path: /
+INFO   | jvm 1    | 2024/07/30 12:38:32 |  INFO | Listening for connections at ws://WWYKL-K40100BY:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 12:38:32 |  INFO | Connector ws started
+INFO   | jvm 1    | 2024/07/30 12:38:32 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-51328-1722361111755-0:1) started
+INFO   | jvm 1    | 2024/07/30 12:38:32 |  INFO | For help or more information please see: http://activemq.apache.org
+INFO   | jvm 1    | 2024/07/30 12:38:32 |  INFO | ActiveMQ WebConsole available at http://127.0.0.1:8161/
+INFO   | jvm 1    | 2024/07/30 12:38:32 |  INFO | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/
+STATUS | wrapper  | 2024/07/30 12:47:06 | CTRL-C trapped.  Shutting down.
+INFO   | jvm 1    | 2024/07/30 12:47:07 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-51328-1722361111755-0:1) is shutting down
+INFO   | jvm 1    | 2024/07/30 12:47:07 |  INFO | Connector openwire stopped
+INFO   | jvm 1    | 2024/07/30 12:47:07 |  INFO | Connector amqp stopped
+INFO   | jvm 1    | 2024/07/30 12:47:07 |  INFO | Connector stomp stopped
+INFO   | jvm 1    | 2024/07/30 12:47:07 |  INFO | Connector mqtt stopped
+INFO   | jvm 1    | 2024/07/30 12:47:07 |  INFO | Connector ws stopped
+INFO   | jvm 1    | 2024/07/30 12:47:07 |  INFO | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] stopped
+INFO   | jvm 1    | 2024/07/30 12:47:07 |  INFO | Stopping async queue tasks
+INFO   | jvm 1    | 2024/07/30 12:47:07 |  INFO | Stopping async topic tasks
+INFO   | jvm 1    | 2024/07/30 12:47:07 |  INFO | Stopped KahaDB
+INFO   | jvm 1    | 2024/07/30 12:47:07 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-51328-1722361111755-0:1) uptime 8 minutes
+INFO   | jvm 1    | 2024/07/30 12:47:07 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-51328-1722361111755-0:1) is shutdown
+INFO   | jvm 1    | 2024/07/30 12:47:07 |  INFO | Closing org.apache.activemq.xbean.XBeanBrokerFactory$1@43451284: startup date [Tue Jul 30 12:38:31 CDT 2024]; root of context hierarchy
+STATUS | wrapper  | 2024/07/30 12:47:08 | <-- Wrapper Stopped
+STATUS | wrapper  | 2024/07/30 12:48:08 | --> Wrapper Started as Console
+STATUS | wrapper  | 2024/07/30 12:48:08 | Launching a JVM...
+INFO   | jvm 1    | 2024/07/30 12:48:09 | Wrapper (Version 3.2.3) http://wrapper.tanukisoftware.org
+INFO   | jvm 1    | 2024/07/30 12:48:09 |   Copyright 1999-2006 Tanuki Software, Inc.  All Rights Reserved.
+INFO   | jvm 1    | 2024/07/30 12:48:09 | 
+INFO   | jvm 1    | 2024/07/30 12:48:09 | Java Runtime: Oracle Corporation 1.8.0_411 C:\Program Files\Java\jre-1.8
+INFO   | jvm 1    | 2024/07/30 12:48:09 |   Heap sizes: current=1005056k  free=957868k  max=1005056k
+INFO   | jvm 1    | 2024/07/30 12:48:09 |     JVM args: -Dactivemq.home=../.. -Dactivemq.base=../.. -Djavax.net.ssl.keyStorePassword=password -Djavax.net.ssl.trustStorePassword=password -Djavax.net.ssl.keyStore=../../conf/broker.ks -Djavax.net.ssl.trustStore=../../conf/broker.ts -Dcom.sun.management.jmxremote -Dorg.apache.activemq.UseDedicatedTaskRunner=false -Djava.util.logging.config.file=logging.properties -Dactivemq.conf=../../conf -Dactivemq.data=../../data -Djava.security.auth.login.config=../../conf/login.config -Xms1024m -Xmx1024m -Djava.library.path=../../bin/win64 -Dwrapper.key=H1qnxkz2tQKC5jwc -Dwrapper.port=32000 -Dwrapper.jvm.port.min=31000 -Dwrapper.jvm.port.max=31999 -Dwrapper.pid=6592 -Dwrapper.version=3.2.3 -Dwrapper.native_library=wrapper -Dwrapper.cpu.timeout=10 -Dwrapper.jvmid=1
+INFO   | jvm 1    | 2024/07/30 12:48:09 | Extensions classpath:
+INFO   | jvm 1    | 2024/07/30 12:48:09 |   [..\..\lib,..\..\lib\camel,..\..\lib\optional,..\..\lib\web,..\..\lib\extra]
+INFO   | jvm 1    | 2024/07/30 12:48:09 | ACTIVEMQ_HOME: ..\..
+INFO   | jvm 1    | 2024/07/30 12:48:09 | ACTIVEMQ_BASE: ..\..
+INFO   | jvm 1    | 2024/07/30 12:48:09 | ACTIVEMQ_CONF: ..\..\conf
+INFO   | jvm 1    | 2024/07/30 12:48:09 | ACTIVEMQ_DATA: ..\..\data
+INFO   | jvm 1    | 2024/07/30 12:48:14 | Loading message broker from: xbean:activemq.xml
+INFO   | jvm 1    | 2024/07/30 12:48:14 |  INFO | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@2c2f2655: startup date [Tue Jul 30 12:48:14 CDT 2024]; root of context hierarchy
+INFO   | jvm 1    | 2024/07/30 12:48:14 |  INFO | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb]
+INFO   | jvm 1    | 2024/07/30 12:48:14 |  INFO | KahaDB is version 7
+INFO   | jvm 1    | 2024/07/30 12:48:14 |  INFO | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started
+INFO   | jvm 1    | 2024/07/30 12:48:15 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-59800-1722361694831-0:1) is starting
+INFO   | jvm 1    | 2024/07/30 12:48:15 |  INFO | Listening for connections at: tcp://WWYKL-K40100BY:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 12:48:15 |  INFO | Connector openwire started
+INFO   | jvm 1    | 2024/07/30 12:48:15 |  INFO | Listening for connections at: amqp://WWYKL-K40100BY:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 12:48:15 |  INFO | Connector amqp started
+INFO   | jvm 1    | 2024/07/30 12:48:15 |  INFO | Listening for connections at: stomp://WWYKL-K40100BY:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 12:48:15 |  INFO | Connector stomp started
+INFO   | jvm 1    | 2024/07/30 12:48:15 |  INFO | Listening for connections at: mqtt://WWYKL-K40100BY:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 12:48:15 |  INFO | Connector mqtt started
+INFO   | jvm 1    | 2024/07/30 12:48:15 |  INFO | Starting Jetty server
+INFO   | jvm 1    | 2024/07/30 12:48:15 |  INFO | Creating Jetty connector
+INFO   | jvm 1    | 2024/07/30 12:48:15 |  WARN | ServletContext@o.e.j.s.ServletContextHandler@f20d1b5{/,null,STARTING} has uncovered http methods for path: /
+INFO   | jvm 1    | 2024/07/30 12:48:15 |  INFO | Listening for connections at ws://WWYKL-K40100BY:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 12:48:15 |  INFO | Connector ws started
+INFO   | jvm 1    | 2024/07/30 12:48:15 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-59800-1722361694831-0:1) started
+INFO   | jvm 1    | 2024/07/30 12:48:15 |  INFO | For help or more information please see: http://activemq.apache.org
+INFO   | jvm 1    | 2024/07/30 12:48:15 |  INFO | ActiveMQ WebConsole available at http://127.0.0.1:8161/
+INFO   | jvm 1    | 2024/07/30 12:48:15 |  INFO | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/
+STATUS | wrapper  | 2024/07/30 12:53:39 | CTRL-C trapped.  Shutting down.
+INFO   | jvm 1    | 2024/07/30 12:53:41 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-59800-1722361694831-0:1) is shutting down
+INFO   | jvm 1    | 2024/07/30 12:53:41 |  INFO | Connector openwire stopped
+INFO   | jvm 1    | 2024/07/30 12:53:41 |  INFO | Connector amqp stopped
+INFO   | jvm 1    | 2024/07/30 12:53:41 |  INFO | Connector stomp stopped
+INFO   | jvm 1    | 2024/07/30 12:53:41 |  INFO | Connector mqtt stopped
+INFO   | jvm 1    | 2024/07/30 12:53:41 |  INFO | Connector ws stopped
+INFO   | jvm 1    | 2024/07/30 12:53:41 |  INFO | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] stopped
+INFO   | jvm 1    | 2024/07/30 12:53:41 |  INFO | Stopping async queue tasks
+INFO   | jvm 1    | 2024/07/30 12:53:41 |  INFO | Stopping async topic tasks
+INFO   | jvm 1    | 2024/07/30 12:53:41 |  INFO | Stopped KahaDB
+INFO   | jvm 1    | 2024/07/30 12:53:41 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-59800-1722361694831-0:1) uptime 5 minutes
+INFO   | jvm 1    | 2024/07/30 12:53:41 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-59800-1722361694831-0:1) is shutdown
+INFO   | jvm 1    | 2024/07/30 12:53:41 |  INFO | Closing org.apache.activemq.xbean.XBeanBrokerFactory$1@2c2f2655: startup date [Tue Jul 30 12:48:14 CDT 2024]; root of context hierarchy
+STATUS | wrapper  | 2024/07/30 12:53:42 | <-- Wrapper Stopped
+FATAL  | wrapper  | 2024/07/30 12:55:56 | OpenSCManager failed - Access is denied. (0x5)
+STATUS | wrapper  | 2024/07/30 12:56:03 | --> Wrapper Started as Console
+STATUS | wrapper  | 2024/07/30 12:56:03 | Launching a JVM...
+INFO   | jvm 1    | 2024/07/30 12:56:03 | Wrapper (Version 3.2.3) http://wrapper.tanukisoftware.org
+INFO   | jvm 1    | 2024/07/30 12:56:03 |   Copyright 1999-2006 Tanuki Software, Inc.  All Rights Reserved.
+INFO   | jvm 1    | 2024/07/30 12:56:03 | 
+INFO   | jvm 1    | 2024/07/30 12:56:03 | Java Runtime: Oracle Corporation 1.8.0_411 C:\Program Files\Java\jre-1.8
+INFO   | jvm 1    | 2024/07/30 12:56:03 |   Heap sizes: current=1005056k  free=957868k  max=1005056k
+INFO   | jvm 1    | 2024/07/30 12:56:03 |     JVM args: -Dactivemq.home=../.. -Dactivemq.base=../.. -Djavax.net.ssl.keyStorePassword=password -Djavax.net.ssl.trustStorePassword=password -Djavax.net.ssl.keyStore=../../conf/broker.ks -Djavax.net.ssl.trustStore=../../conf/broker.ts -Dcom.sun.management.jmxremote -Dorg.apache.activemq.UseDedicatedTaskRunner=false -Djava.util.logging.config.file=logging.properties -Dactivemq.conf=../../conf -Dactivemq.data=../../data -Djava.security.auth.login.config=../../conf/login.config -Xms1024m -Xmx1024m -Djava.library.path=../../bin/win64 -Dwrapper.key=r7Yn0KdJ98DrXO0B -Dwrapper.port=32000 -Dwrapper.jvm.port.min=31000 -Dwrapper.jvm.port.max=31999 -Dwrapper.pid=1228 -Dwrapper.version=3.2.3 -Dwrapper.native_library=wrapper -Dwrapper.cpu.timeout=10 -Dwrapper.jvmid=1
+INFO   | jvm 1    | 2024/07/30 12:56:03 | Extensions classpath:
+INFO   | jvm 1    | 2024/07/30 12:56:03 |   [..\..\lib,..\..\lib\camel,..\..\lib\optional,..\..\lib\web,..\..\lib\extra]
+INFO   | jvm 1    | 2024/07/30 12:56:03 | ACTIVEMQ_HOME: ..\..
+INFO   | jvm 1    | 2024/07/30 12:56:03 | ACTIVEMQ_BASE: ..\..
+INFO   | jvm 1    | 2024/07/30 12:56:03 | ACTIVEMQ_CONF: ..\..\conf
+INFO   | jvm 1    | 2024/07/30 12:56:03 | ACTIVEMQ_DATA: ..\..\data
+INFO   | jvm 1    | 2024/07/30 12:56:04 | Loading message broker from: xbean:activemq.xml
+INFO   | jvm 1    | 2024/07/30 12:56:04 |  INFO | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@2c2f2655: startup date [Tue Jul 30 12:56:04 CDT 2024]; root of context hierarchy
+INFO   | jvm 1    | 2024/07/30 12:56:04 |  INFO | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb]
+INFO   | jvm 1    | 2024/07/30 12:56:04 |  INFO | KahaDB is version 7
+INFO   | jvm 1    | 2024/07/30 12:56:04 |  INFO | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started
+INFO   | jvm 1    | 2024/07/30 12:56:04 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-60054-1722362164778-0:1) is starting
+INFO   | jvm 1    | 2024/07/30 12:56:04 |  INFO | Listening for connections at: tcp://WWYKL-K40100BY:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 12:56:04 |  INFO | Connector openwire started
+INFO   | jvm 1    | 2024/07/30 12:56:04 |  INFO | Listening for connections at: amqp://WWYKL-K40100BY:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 12:56:04 |  INFO | Connector amqp started
+INFO   | jvm 1    | 2024/07/30 12:56:04 |  INFO | Listening for connections at: stomp://WWYKL-K40100BY:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 12:56:04 |  INFO | Connector stomp started
+INFO   | jvm 1    | 2024/07/30 12:56:04 |  INFO | Listening for connections at: mqtt://WWYKL-K40100BY:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 12:56:04 |  INFO | Connector mqtt started
+INFO   | jvm 1    | 2024/07/30 12:56:04 |  INFO | Starting Jetty server
+INFO   | jvm 1    | 2024/07/30 12:56:04 |  INFO | Creating Jetty connector
+INFO   | jvm 1    | 2024/07/30 12:56:05 |  WARN | ServletContext@o.e.j.s.ServletContextHandler@f20d1b5{/,null,STARTING} has uncovered http methods for path: /
+INFO   | jvm 1    | 2024/07/30 12:56:05 |  INFO | Listening for connections at ws://WWYKL-K40100BY:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 12:56:05 |  INFO | Connector ws started
+INFO   | jvm 1    | 2024/07/30 12:56:05 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-60054-1722362164778-0:1) started
+INFO   | jvm 1    | 2024/07/30 12:56:05 |  INFO | For help or more information please see: http://activemq.apache.org
+INFO   | jvm 1    | 2024/07/30 12:56:05 |  INFO | ActiveMQ WebConsole available at http://127.0.0.1:8161/
+INFO   | jvm 1    | 2024/07/30 12:56:05 |  INFO | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/
+STATUS | wrapper  | 2024/07/30 13:04:55 | CTRL-C trapped.  Shutting down.
+INFO   | jvm 1    | 2024/07/30 13:04:57 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-60054-1722362164778-0:1) is shutting down
+INFO   | jvm 1    | 2024/07/30 13:04:57 |  INFO | Connector openwire stopped
+INFO   | jvm 1    | 2024/07/30 13:04:57 |  INFO | Connector amqp stopped
+INFO   | jvm 1    | 2024/07/30 13:04:57 |  INFO | Connector stomp stopped
+INFO   | jvm 1    | 2024/07/30 13:04:57 |  INFO | Connector mqtt stopped
+INFO   | jvm 1    | 2024/07/30 13:04:57 |  INFO | Connector ws stopped
+INFO   | jvm 1    | 2024/07/30 13:04:57 |  INFO | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] stopped
+INFO   | jvm 1    | 2024/07/30 13:04:57 |  INFO | Stopping async queue tasks
+INFO   | jvm 1    | 2024/07/30 13:04:57 |  INFO | Stopping async topic tasks
+INFO   | jvm 1    | 2024/07/30 13:04:57 |  INFO | Stopped KahaDB
+INFO   | jvm 1    | 2024/07/30 13:04:57 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-60054-1722362164778-0:1) uptime 8 minutes
+INFO   | jvm 1    | 2024/07/30 13:04:57 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-60054-1722362164778-0:1) is shutdown
+INFO   | jvm 1    | 2024/07/30 13:04:57 |  INFO | Closing org.apache.activemq.xbean.XBeanBrokerFactory$1@2c2f2655: startup date [Tue Jul 30 12:56:04 CDT 2024]; root of context hierarchy
+STATUS | wrapper  | 2024/07/30 13:04:57 | <-- Wrapper Stopped
+STATUS | wrapper  | 2024/07/30 13:10:14 | --> Wrapper Started as Console
+STATUS | wrapper  | 2024/07/30 13:10:14 | Launching a JVM...
+INFO   | jvm 1    | 2024/07/30 13:10:15 | Wrapper (Version 3.2.3) http://wrapper.tanukisoftware.org
+INFO   | jvm 1    | 2024/07/30 13:10:15 |   Copyright 1999-2006 Tanuki Software, Inc.  All Rights Reserved.
+INFO   | jvm 1    | 2024/07/30 13:10:15 | 
+INFO   | jvm 1    | 2024/07/30 13:10:15 | Java Runtime: Oracle Corporation 1.8.0_411 C:\Program Files\Java\jre-1.8
+INFO   | jvm 1    | 2024/07/30 13:10:15 |   Heap sizes: current=1005056k  free=957868k  max=1005056k
+INFO   | jvm 1    | 2024/07/30 13:10:15 |     JVM args: -Dactivemq.home=../.. -Dactivemq.base=../.. -Djavax.net.ssl.keyStorePassword=password -Djavax.net.ssl.trustStorePassword=password -Djavax.net.ssl.keyStore=../../conf/broker.ks -Djavax.net.ssl.trustStore=../../conf/broker.ts -Dcom.sun.management.jmxremote -Dorg.apache.activemq.UseDedicatedTaskRunner=false -Djava.util.logging.config.file=logging.properties -Dactivemq.conf=../../conf -Dactivemq.data=../../data -Djava.security.auth.login.config=../../conf/login.config -Xms1024m -Xmx1024m -Djava.library.path=../../bin/win64 -Dwrapper.key=VDvkuNaTpl1jtdXx -Dwrapper.port=32000 -Dwrapper.jvm.port.min=31000 -Dwrapper.jvm.port.max=31999 -Dwrapper.pid=13928 -Dwrapper.version=3.2.3 -Dwrapper.native_library=wrapper -Dwrapper.cpu.timeout=10 -Dwrapper.jvmid=1
+INFO   | jvm 1    | 2024/07/30 13:10:15 | Extensions classpath:
+INFO   | jvm 1    | 2024/07/30 13:10:15 |   [..\..\lib,..\..\lib\camel,..\..\lib\optional,..\..\lib\web,..\..\lib\extra]
+INFO   | jvm 1    | 2024/07/30 13:10:15 | ACTIVEMQ_HOME: ..\..
+INFO   | jvm 1    | 2024/07/30 13:10:15 | ACTIVEMQ_BASE: ..\..
+INFO   | jvm 1    | 2024/07/30 13:10:15 | ACTIVEMQ_CONF: ..\..\conf
+INFO   | jvm 1    | 2024/07/30 13:10:15 | ACTIVEMQ_DATA: ..\..\data
+INFO   | jvm 1    | 2024/07/30 13:10:15 | Loading message broker from: xbean:activemq.xml
+INFO   | jvm 1    | 2024/07/30 13:10:15 |  INFO | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@4cdec994: startup date [Tue Jul 30 13:10:15 CDT 2024]; root of context hierarchy
+INFO   | jvm 1    | 2024/07/30 13:10:16 |  INFO | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb]
+INFO   | jvm 1    | 2024/07/30 13:10:16 |  INFO | KahaDB is version 7
+INFO   | jvm 1    | 2024/07/30 13:10:16 |  INFO | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started
+INFO   | jvm 1    | 2024/07/30 13:10:16 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-49706-1722363016355-0:1) is starting
+INFO   | jvm 1    | 2024/07/30 13:10:16 |  INFO | Listening for connections at: tcp://WWYKL-K40100BY:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 13:10:16 |  INFO | Connector openwire started
+INFO   | jvm 1    | 2024/07/30 13:10:16 |  INFO | Listening for connections at: amqp://WWYKL-K40100BY:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 13:10:16 |  INFO | Connector amqp started
+INFO   | jvm 1    | 2024/07/30 13:10:16 |  INFO | Listening for connections at: stomp://WWYKL-K40100BY:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 13:10:16 |  INFO | Connector stomp started
+INFO   | jvm 1    | 2024/07/30 13:10:16 |  INFO | Listening for connections at: mqtt://WWYKL-K40100BY:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 13:10:16 |  INFO | Connector mqtt started
+INFO   | jvm 1    | 2024/07/30 13:10:16 |  INFO | Starting Jetty server
+INFO   | jvm 1    | 2024/07/30 13:10:16 |  INFO | Creating Jetty connector
+INFO   | jvm 1    | 2024/07/30 13:10:16 |  WARN | ServletContext@o.e.j.s.ServletContextHandler@7eb9c4a6{/,null,STARTING} has uncovered http methods for path: /
+INFO   | jvm 1    | 2024/07/30 13:10:16 |  INFO | Listening for connections at ws://WWYKL-K40100BY:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 13:10:16 |  INFO | Connector ws started
+INFO   | jvm 1    | 2024/07/30 13:10:16 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-49706-1722363016355-0:1) started
+INFO   | jvm 1    | 2024/07/30 13:10:16 |  INFO | For help or more information please see: http://activemq.apache.org
+INFO   | jvm 1    | 2024/07/30 13:10:17 |  INFO | ActiveMQ WebConsole available at http://127.0.0.1:8161/
+INFO   | jvm 1    | 2024/07/30 13:10:17 |  INFO | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/
+STATUS | wrapper  | 2024/07/30 13:24:18 | CTRL-C trapped.  Shutting down.
+INFO   | jvm 1    | 2024/07/30 13:24:20 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-49706-1722363016355-0:1) is shutting down
+INFO   | jvm 1    | 2024/07/30 13:24:20 |  INFO | Connector openwire stopped
+INFO   | jvm 1    | 2024/07/30 13:24:20 |  INFO | Connector amqp stopped
+INFO   | jvm 1    | 2024/07/30 13:24:20 |  INFO | Connector stomp stopped
+INFO   | jvm 1    | 2024/07/30 13:24:20 |  INFO | Connector mqtt stopped
+INFO   | jvm 1    | 2024/07/30 13:24:20 |  INFO | Connector ws stopped
+INFO   | jvm 1    | 2024/07/30 13:24:20 |  INFO | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] stopped
+INFO   | jvm 1    | 2024/07/30 13:24:20 |  INFO | Stopping async queue tasks
+INFO   | jvm 1    | 2024/07/30 13:24:20 |  INFO | Stopping async topic tasks
+INFO   | jvm 1    | 2024/07/30 13:24:20 |  INFO | Stopped KahaDB
+INFO   | jvm 1    | 2024/07/30 13:24:20 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-49706-1722363016355-0:1) uptime 14 minutes
+INFO   | jvm 1    | 2024/07/30 13:24:20 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-49706-1722363016355-0:1) is shutdown
+INFO   | jvm 1    | 2024/07/30 13:24:20 |  INFO | Closing org.apache.activemq.xbean.XBeanBrokerFactory$1@4cdec994: startup date [Tue Jul 30 13:10:15 CDT 2024]; root of context hierarchy
+STATUS | wrapper  | 2024/07/30 13:24:21 | <-- Wrapper Stopped
+STATUS | wrapper  | 2024/07/30 13:24:31 | --> Wrapper Started as Console
+STATUS | wrapper  | 2024/07/30 13:24:31 | Launching a JVM...
+INFO   | jvm 1    | 2024/07/30 13:24:32 | Wrapper (Version 3.2.3) http://wrapper.tanukisoftware.org
+INFO   | jvm 1    | 2024/07/30 13:24:32 |   Copyright 1999-2006 Tanuki Software, Inc.  All Rights Reserved.
+INFO   | jvm 1    | 2024/07/30 13:24:32 | 
+INFO   | jvm 1    | 2024/07/30 13:24:32 | Java Runtime: Oracle Corporation 1.8.0_411 C:\Program Files\Java\jre-1.8
+INFO   | jvm 1    | 2024/07/30 13:24:32 |   Heap sizes: current=1005056k  free=957869k  max=1005056k
+INFO   | jvm 1    | 2024/07/30 13:24:32 |     JVM args: -Dactivemq.home=../.. -Dactivemq.base=../.. -Djavax.net.ssl.keyStorePassword=password -Djavax.net.ssl.trustStorePassword=password -Djavax.net.ssl.keyStore=../../conf/broker.ks -Djavax.net.ssl.trustStore=../../conf/broker.ts -Dcom.sun.management.jmxremote -Dorg.apache.activemq.UseDedicatedTaskRunner=false -Djava.util.logging.config.file=logging.properties -Dactivemq.conf=../../conf -Dactivemq.data=../../data -Djava.security.auth.login.config=../../conf/login.config -Xms1024m -Xmx1024m -Djava.library.path=../../bin/win64 -Dwrapper.key=iwnA2FRlkzjdPmrk -Dwrapper.port=32000 -Dwrapper.jvm.port.min=31000 -Dwrapper.jvm.port.max=31999 -Dwrapper.pid=23696 -Dwrapper.version=3.2.3 -Dwrapper.native_library=wrapper -Dwrapper.cpu.timeout=10 -Dwrapper.jvmid=1
+INFO   | jvm 1    | 2024/07/30 13:24:32 | Extensions classpath:
+INFO   | jvm 1    | 2024/07/30 13:24:32 |   [..\..\lib,..\..\lib\camel,..\..\lib\optional,..\..\lib\web,..\..\lib\extra]
+INFO   | jvm 1    | 2024/07/30 13:24:32 | ACTIVEMQ_HOME: ..\..
+INFO   | jvm 1    | 2024/07/30 13:24:32 | ACTIVEMQ_BASE: ..\..
+INFO   | jvm 1    | 2024/07/30 13:24:32 | ACTIVEMQ_CONF: ..\..\conf
+INFO   | jvm 1    | 2024/07/30 13:24:32 | ACTIVEMQ_DATA: ..\..\data
+INFO   | jvm 1    | 2024/07/30 13:24:36 | Loading message broker from: xbean:activemq.xml
+INFO   | jvm 1    | 2024/07/30 13:24:36 |  INFO | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@43451284: startup date [Tue Jul 30 13:24:36 CDT 2024]; root of context hierarchy
+INFO   | jvm 1    | 2024/07/30 13:24:37 |  INFO | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb]
+INFO   | jvm 1    | 2024/07/30 13:24:37 |  INFO | KahaDB is version 7
+INFO   | jvm 1    | 2024/07/30 13:24:37 |  INFO | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started
+INFO   | jvm 1    | 2024/07/30 13:24:37 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-50115-1722363877442-0:1) is starting
+INFO   | jvm 1    | 2024/07/30 13:24:37 |  INFO | Listening for connections at: tcp://WWYKL-K40100BY:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 13:24:37 |  INFO | Connector openwire started
+INFO   | jvm 1    | 2024/07/30 13:24:37 |  INFO | Listening for connections at: amqp://WWYKL-K40100BY:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 13:24:37 |  INFO | Connector amqp started
+INFO   | jvm 1    | 2024/07/30 13:24:37 |  INFO | Listening for connections at: stomp://WWYKL-K40100BY:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 13:24:37 |  INFO | Connector stomp started
+INFO   | jvm 1    | 2024/07/30 13:24:37 |  INFO | Listening for connections at: mqtt://WWYKL-K40100BY:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 13:24:37 |  INFO | Connector mqtt started
+INFO   | jvm 1    | 2024/07/30 13:24:37 |  INFO | Starting Jetty server
+INFO   | jvm 1    | 2024/07/30 13:24:37 |  INFO | Creating Jetty connector
+INFO   | jvm 1    | 2024/07/30 13:24:37 |  WARN | ServletContext@o.e.j.s.ServletContextHandler@33b85c{/,null,STARTING} has uncovered http methods for path: /
+INFO   | jvm 1    | 2024/07/30 13:24:37 |  INFO | Listening for connections at ws://WWYKL-K40100BY:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/30 13:24:37 |  INFO | Connector ws started
+INFO   | jvm 1    | 2024/07/30 13:24:37 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-50115-1722363877442-0:1) started
+INFO   | jvm 1    | 2024/07/30 13:24:37 |  INFO | For help or more information please see: http://activemq.apache.org
+INFO   | jvm 1    | 2024/07/30 13:24:38 |  INFO | ActiveMQ WebConsole available at http://127.0.0.1:8161/
+INFO   | jvm 1    | 2024/07/30 13:24:38 |  INFO | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/
+STATUS | wrapper  | 2024/07/30 13:35:15 | CTRL-C trapped.  Shutting down.
+INFO   | jvm 1    | 2024/07/30 13:35:17 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-50115-1722363877442-0:1) is shutting down
+INFO   | jvm 1    | 2024/07/30 13:35:17 |  INFO | Connector openwire stopped
+INFO   | jvm 1    | 2024/07/30 13:35:17 |  INFO | Connector amqp stopped
+INFO   | jvm 1    | 2024/07/30 13:35:17 |  INFO | Connector stomp stopped
+INFO   | jvm 1    | 2024/07/30 13:35:17 |  INFO | Connector mqtt stopped
+INFO   | jvm 1    | 2024/07/30 13:35:17 |  INFO | Connector ws stopped
+INFO   | jvm 1    | 2024/07/30 13:35:17 |  INFO | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] stopped
+INFO   | jvm 1    | 2024/07/30 13:35:17 |  INFO | Stopping async queue tasks
+INFO   | jvm 1    | 2024/07/30 13:35:17 |  INFO | Stopping async topic tasks
+INFO   | jvm 1    | 2024/07/30 13:35:17 |  INFO | Stopped KahaDB
+INFO   | jvm 1    | 2024/07/30 13:35:17 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-50115-1722363877442-0:1) uptime 10 minutes
+INFO   | jvm 1    | 2024/07/30 13:35:17 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-50115-1722363877442-0:1) is shutdown
+INFO   | jvm 1    | 2024/07/30 13:35:17 |  INFO | Closing org.apache.activemq.xbean.XBeanBrokerFactory$1@43451284: startup date [Tue Jul 30 13:24:36 CDT 2024]; root of context hierarchy
+STATUS | wrapper  | 2024/07/30 13:35:18 | <-- Wrapper Stopped
+STATUS | wrapper  | 2024/07/31 09:12:38 | --> Wrapper Started as Console
+STATUS | wrapper  | 2024/07/31 09:12:38 | Launching a JVM...
+INFO   | jvm 1    | 2024/07/31 09:12:39 | Wrapper (Version 3.2.3) http://wrapper.tanukisoftware.org
+INFO   | jvm 1    | 2024/07/31 09:12:39 |   Copyright 1999-2006 Tanuki Software, Inc.  All Rights Reserved.
+INFO   | jvm 1    | 2024/07/31 09:12:39 | 
+INFO   | jvm 1    | 2024/07/31 09:12:39 | Java Runtime: Oracle Corporation 1.8.0_411 C:\Program Files\Java\jre-1.8
+INFO   | jvm 1    | 2024/07/31 09:12:39 |   Heap sizes: current=1005056k  free=957869k  max=1005056k
+INFO   | jvm 1    | 2024/07/31 09:12:39 |     JVM args: -Dactivemq.home=../.. -Dactivemq.base=../.. -Djavax.net.ssl.keyStorePassword=password -Djavax.net.ssl.trustStorePassword=password -Djavax.net.ssl.keyStore=../../conf/broker.ks -Djavax.net.ssl.trustStore=../../conf/broker.ts -Dcom.sun.management.jmxremote -Dorg.apache.activemq.UseDedicatedTaskRunner=false -Djava.util.logging.config.file=logging.properties -Dactivemq.conf=../../conf -Dactivemq.data=../../data -Djava.security.auth.login.config=../../conf/login.config -Xms1024m -Xmx1024m -Djava.library.path=../../bin/win64 -Dwrapper.key=1I7FyyIEb0cazc0s -Dwrapper.port=32000 -Dwrapper.jvm.port.min=31000 -Dwrapper.jvm.port.max=31999 -Dwrapper.pid=7408 -Dwrapper.version=3.2.3 -Dwrapper.native_library=wrapper -Dwrapper.cpu.timeout=10 -Dwrapper.jvmid=1
+INFO   | jvm 1    | 2024/07/31 09:12:39 | Extensions classpath:
+INFO   | jvm 1    | 2024/07/31 09:12:39 |   [..\..\lib,..\..\lib\camel,..\..\lib\optional,..\..\lib\web,..\..\lib\extra]
+INFO   | jvm 1    | 2024/07/31 09:12:39 | ACTIVEMQ_HOME: ..\..
+INFO   | jvm 1    | 2024/07/31 09:12:39 | ACTIVEMQ_BASE: ..\..
+INFO   | jvm 1    | 2024/07/31 09:12:39 | ACTIVEMQ_CONF: ..\..\conf
+INFO   | jvm 1    | 2024/07/31 09:12:39 | ACTIVEMQ_DATA: ..\..\data
+INFO   | jvm 1    | 2024/07/31 09:12:44 | Loading message broker from: xbean:activemq.xml
+INFO   | jvm 1    | 2024/07/31 09:12:44 |  INFO | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@38ba038a: startup date [Wed Jul 31 09:12:44 CDT 2024]; root of context hierarchy
+INFO   | jvm 1    | 2024/07/31 09:12:45 |  INFO | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb]
+INFO   | jvm 1    | 2024/07/31 09:12:45 |  INFO | KahaDB is version 7
+INFO   | jvm 1    | 2024/07/31 09:12:45 |  INFO | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started
+INFO   | jvm 1    | 2024/07/31 09:12:45 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-59869-1722435165736-0:1) is starting
+INFO   | jvm 1    | 2024/07/31 09:12:45 |  INFO | Listening for connections at: tcp://WWYKL-K40100BY:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/31 09:12:45 |  INFO | Connector openwire started
+INFO   | jvm 1    | 2024/07/31 09:12:45 |  INFO | Listening for connections at: amqp://WWYKL-K40100BY:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/31 09:12:45 |  INFO | Connector amqp started
+INFO   | jvm 1    | 2024/07/31 09:12:45 |  INFO | Listening for connections at: stomp://WWYKL-K40100BY:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/31 09:12:45 |  INFO | Connector stomp started
+INFO   | jvm 1    | 2024/07/31 09:12:45 |  INFO | Listening for connections at: mqtt://WWYKL-K40100BY:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/31 09:12:45 |  INFO | Connector mqtt started
+INFO   | jvm 1    | 2024/07/31 09:12:46 |  INFO | Starting Jetty server
+INFO   | jvm 1    | 2024/07/31 09:12:46 |  INFO | Creating Jetty connector
+INFO   | jvm 1    | 2024/07/31 09:12:46 |  WARN | ServletContext@o.e.j.s.ServletContextHandler@1dae5052{/,null,STARTING} has uncovered http methods for path: /
+INFO   | jvm 1    | 2024/07/31 09:12:46 |  INFO | Listening for connections at ws://WWYKL-K40100BY:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/31 09:12:46 |  INFO | Connector ws started
+INFO   | jvm 1    | 2024/07/31 09:12:46 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-59869-1722435165736-0:1) started
+INFO   | jvm 1    | 2024/07/31 09:12:46 |  INFO | For help or more information please see: http://activemq.apache.org
+INFO   | jvm 1    | 2024/07/31 09:12:46 |  INFO | ActiveMQ WebConsole available at http://127.0.0.1:8161/
+INFO   | jvm 1    | 2024/07/31 09:12:46 |  INFO | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/
+STATUS | wrapper  | 2024/07/31 09:14:22 | CTRL-C trapped.  Shutting down.
+INFO   | jvm 1    | 2024/07/31 09:14:24 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-59869-1722435165736-0:1) is shutting down
+INFO   | jvm 1    | 2024/07/31 09:14:24 |  INFO | Connector openwire stopped
+INFO   | jvm 1    | 2024/07/31 09:14:24 |  INFO | Connector amqp stopped
+INFO   | jvm 1    | 2024/07/31 09:14:24 |  INFO | Connector stomp stopped
+INFO   | jvm 1    | 2024/07/31 09:14:24 |  INFO | Connector mqtt stopped
+INFO   | jvm 1    | 2024/07/31 09:14:24 |  INFO | Connector ws stopped
+INFO   | jvm 1    | 2024/07/31 09:14:24 |  INFO | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] stopped
+INFO   | jvm 1    | 2024/07/31 09:14:24 |  INFO | Stopping async queue tasks
+INFO   | jvm 1    | 2024/07/31 09:14:24 |  INFO | Stopping async topic tasks
+INFO   | jvm 1    | 2024/07/31 09:14:24 |  INFO | Stopped KahaDB
+INFO   | jvm 1    | 2024/07/31 09:14:24 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-59869-1722435165736-0:1) uptime 1 minute
+INFO   | jvm 1    | 2024/07/31 09:14:24 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-59869-1722435165736-0:1) is shutdown
+INFO   | jvm 1    | 2024/07/31 09:14:24 |  INFO | Closing org.apache.activemq.xbean.XBeanBrokerFactory$1@38ba038a: startup date [Wed Jul 31 09:12:44 CDT 2024]; root of context hierarchy
+STATUS | wrapper  | 2024/07/31 09:14:25 | <-- Wrapper Stopped
+STATUS | wrapper  | 2024/07/31 09:17:32 | --> Wrapper Started as Console
+STATUS | wrapper  | 2024/07/31 09:17:32 | Launching a JVM...
+INFO   | jvm 1    | 2024/07/31 09:17:33 | Wrapper (Version 3.2.3) http://wrapper.tanukisoftware.org
+INFO   | jvm 1    | 2024/07/31 09:17:33 |   Copyright 1999-2006 Tanuki Software, Inc.  All Rights Reserved.
+INFO   | jvm 1    | 2024/07/31 09:17:33 | 
+INFO   | jvm 1    | 2024/07/31 09:17:33 | Java Runtime: Oracle Corporation 1.8.0_411 C:\Program Files\Java\jre-1.8
+INFO   | jvm 1    | 2024/07/31 09:17:33 |   Heap sizes: current=1005056k  free=957869k  max=1005056k
+INFO   | jvm 1    | 2024/07/31 09:17:33 |     JVM args: -Dactivemq.home=../.. -Dactivemq.base=../.. -Djavax.net.ssl.keyStorePassword=password -Djavax.net.ssl.trustStorePassword=password -Djavax.net.ssl.keyStore=../../conf/broker.ks -Djavax.net.ssl.trustStore=../../conf/broker.ts -Dcom.sun.management.jmxremote -Dorg.apache.activemq.UseDedicatedTaskRunner=false -Djava.util.logging.config.file=logging.properties -Dactivemq.conf=../../conf -Dactivemq.data=../../data -Djava.security.auth.login.config=../../conf/login.config -Xms1024m -Xmx1024m -Djava.library.path=../../bin/win64 -Dwrapper.key=D1yJYrqAceo_e6W6 -Dwrapper.port=32000 -Dwrapper.jvm.port.min=31000 -Dwrapper.jvm.port.max=31999 -Dwrapper.pid=16044 -Dwrapper.version=3.2.3 -Dwrapper.native_library=wrapper -Dwrapper.cpu.timeout=10 -Dwrapper.jvmid=1
+INFO   | jvm 1    | 2024/07/31 09:17:33 | Extensions classpath:
+INFO   | jvm 1    | 2024/07/31 09:17:33 |   [..\..\lib,..\..\lib\camel,..\..\lib\optional,..\..\lib\web,..\..\lib\extra]
+INFO   | jvm 1    | 2024/07/31 09:17:33 | ACTIVEMQ_HOME: ..\..
+INFO   | jvm 1    | 2024/07/31 09:17:33 | ACTIVEMQ_BASE: ..\..
+INFO   | jvm 1    | 2024/07/31 09:17:33 | ACTIVEMQ_CONF: ..\..\conf
+INFO   | jvm 1    | 2024/07/31 09:17:33 | ACTIVEMQ_DATA: ..\..\data
+INFO   | jvm 1    | 2024/07/31 09:17:33 | Loading message broker from: xbean:activemq.xml
+INFO   | jvm 1    | 2024/07/31 09:17:33 |  INFO | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@4ad5df09: startup date [Wed Jul 31 09:17:33 CDT 2024]; root of context hierarchy
+INFO   | jvm 1    | 2024/07/31 09:17:34 |  INFO | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb]
+INFO   | jvm 1    | 2024/07/31 09:17:34 |  INFO | KahaDB is version 7
+INFO   | jvm 1    | 2024/07/31 09:17:34 |  INFO | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started
+INFO   | jvm 1    | 2024/07/31 09:17:34 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-50725-1722435454198-0:1) is starting
+INFO   | jvm 1    | 2024/07/31 09:17:34 |  INFO | Listening for connections at: tcp://WWYKL-K40100BY:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/31 09:17:34 |  INFO | Connector openwire started
+INFO   | jvm 1    | 2024/07/31 09:17:34 |  INFO | Listening for connections at: amqp://WWYKL-K40100BY:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/31 09:17:34 |  INFO | Connector amqp started
+INFO   | jvm 1    | 2024/07/31 09:17:34 |  INFO | Listening for connections at: stomp://WWYKL-K40100BY:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/31 09:17:34 |  INFO | Connector stomp started
+INFO   | jvm 1    | 2024/07/31 09:17:34 |  INFO | Listening for connections at: mqtt://WWYKL-K40100BY:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/31 09:17:34 |  INFO | Connector mqtt started
+INFO   | jvm 1    | 2024/07/31 09:17:34 |  INFO | Starting Jetty server
+INFO   | jvm 1    | 2024/07/31 09:17:34 |  INFO | Creating Jetty connector
+INFO   | jvm 1    | 2024/07/31 09:17:34 |  WARN | ServletContext@o.e.j.s.ServletContextHandler@15568d0{/,null,STARTING} has uncovered http methods for path: /
+INFO   | jvm 1    | 2024/07/31 09:17:34 |  INFO | Listening for connections at ws://WWYKL-K40100BY:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/07/31 09:17:34 |  INFO | Connector ws started
+INFO   | jvm 1    | 2024/07/31 09:17:34 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-50725-1722435454198-0:1) started
+INFO   | jvm 1    | 2024/07/31 09:17:34 |  INFO | For help or more information please see: http://activemq.apache.org
+INFO   | jvm 1    | 2024/07/31 09:17:35 |  INFO | ActiveMQ WebConsole available at http://127.0.0.1:8161/
+INFO   | jvm 1    | 2024/07/31 09:17:35 |  INFO | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/
+STATUS | wrapper  | 2024/07/31 10:10:29 | CTRL-C trapped.  Shutting down.
+INFO   | jvm 1    | 2024/07/31 10:10:31 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-50725-1722435454198-0:1) is shutting down
+INFO   | jvm 1    | 2024/07/31 10:10:31 |  INFO | Connector openwire stopped
+INFO   | jvm 1    | 2024/07/31 10:10:31 |  INFO | Connector amqp stopped
+INFO   | jvm 1    | 2024/07/31 10:10:31 |  INFO | Connector stomp stopped
+INFO   | jvm 1    | 2024/07/31 10:10:31 |  INFO | Connector mqtt stopped
+INFO   | jvm 1    | 2024/07/31 10:10:31 |  INFO | Connector ws stopped
+INFO   | jvm 1    | 2024/07/31 10:10:31 |  INFO | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] stopped
+INFO   | jvm 1    | 2024/07/31 10:10:31 |  INFO | Stopping async queue tasks
+INFO   | jvm 1    | 2024/07/31 10:10:31 |  INFO | Stopping async topic tasks
+INFO   | jvm 1    | 2024/07/31 10:10:31 |  INFO | Stopped KahaDB
+INFO   | jvm 1    | 2024/07/31 10:10:31 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-50725-1722435454198-0:1) uptime 52 minutes
+INFO   | jvm 1    | 2024/07/31 10:10:31 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-50725-1722435454198-0:1) is shutdown
+INFO   | jvm 1    | 2024/07/31 10:10:31 |  INFO | Closing org.apache.activemq.xbean.XBeanBrokerFactory$1@4ad5df09: startup date [Wed Jul 31 09:17:33 CDT 2024]; root of context hierarchy
+STATUS | wrapper  | 2024/07/31 10:10:31 | <-- Wrapper Stopped
+STATUS | wrapper  | 2024/08/02 13:31:36 | --> Wrapper Started as Console
+STATUS | wrapper  | 2024/08/02 13:31:36 | Launching a JVM...
+INFO   | jvm 1    | 2024/08/02 13:31:37 | Wrapper (Version 3.2.3) http://wrapper.tanukisoftware.org
+INFO   | jvm 1    | 2024/08/02 13:31:37 |   Copyright 1999-2006 Tanuki Software, Inc.  All Rights Reserved.
+INFO   | jvm 1    | 2024/08/02 13:31:37 | 
+INFO   | jvm 1    | 2024/08/02 13:31:38 | Java Runtime: Oracle Corporation 1.8.0_411 C:\Program Files\Java\jre-1.8
+INFO   | jvm 1    | 2024/08/02 13:31:38 |   Heap sizes: current=1005056k  free=957857k  max=1005056k
+INFO   | jvm 1    | 2024/08/02 13:31:38 |     JVM args: -Dactivemq.home=../.. -Dactivemq.base=../.. -Djavax.net.ssl.keyStorePassword=password -Djavax.net.ssl.trustStorePassword=password -Djavax.net.ssl.keyStore=../../conf/broker.ks -Djavax.net.ssl.trustStore=../../conf/broker.ts -Dcom.sun.management.jmxremote -Dorg.apache.activemq.UseDedicatedTaskRunner=false -Djava.util.logging.config.file=logging.properties -Dactivemq.conf=../../conf -Dactivemq.data=../../data -Djava.security.auth.login.config=../../conf/login.config -Xms1024m -Xmx1024m -Djava.library.path=../../bin/win64 -Dwrapper.key=ETpvw5eTxGD8jOiq -Dwrapper.port=32000 -Dwrapper.jvm.port.min=31000 -Dwrapper.jvm.port.max=31999 -Dwrapper.pid=2576 -Dwrapper.version=3.2.3 -Dwrapper.native_library=wrapper -Dwrapper.cpu.timeout=10 -Dwrapper.jvmid=1
+INFO   | jvm 1    | 2024/08/02 13:31:38 | Extensions classpath:
+INFO   | jvm 1    | 2024/08/02 13:31:38 |   [..\..\lib,..\..\lib\camel,..\..\lib\optional,..\..\lib\web,..\..\lib\extra]
+INFO   | jvm 1    | 2024/08/02 13:31:38 | ACTIVEMQ_HOME: ..\..
+INFO   | jvm 1    | 2024/08/02 13:31:38 | ACTIVEMQ_BASE: ..\..
+INFO   | jvm 1    | 2024/08/02 13:31:38 | ACTIVEMQ_CONF: ..\..\conf
+INFO   | jvm 1    | 2024/08/02 13:31:38 | ACTIVEMQ_DATA: ..\..\data
+INFO   | jvm 1    | 2024/08/02 13:31:43 | Loading message broker from: xbean:activemq.xml
+INFO   | jvm 1    | 2024/08/02 13:31:43 |  INFO | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@38ba038a: startup date [Fri Aug 02 13:31:43 CDT 2024]; root of context hierarchy
+INFO   | jvm 1    | 2024/08/02 13:31:43 |  INFO | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb]
+INFO   | jvm 1    | 2024/08/02 13:31:44 |  INFO | KahaDB is version 7
+INFO   | jvm 1    | 2024/08/02 13:31:44 |  INFO | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started
+INFO   | jvm 1    | 2024/08/02 13:31:44 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-50273-1722623504011-0:1) is starting
+INFO   | jvm 1    | 2024/08/02 13:31:44 |  INFO | Listening for connections at: tcp://WWYKL-K40100BY:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/08/02 13:31:44 |  INFO | Connector openwire started
+INFO   | jvm 1    | 2024/08/02 13:31:44 |  INFO | Listening for connections at: amqp://WWYKL-K40100BY:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/08/02 13:31:44 |  INFO | Connector amqp started
+INFO   | jvm 1    | 2024/08/02 13:31:44 |  INFO | Listening for connections at: stomp://WWYKL-K40100BY:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/08/02 13:31:44 |  INFO | Connector stomp started
+INFO   | jvm 1    | 2024/08/02 13:31:44 |  INFO | Listening for connections at: mqtt://WWYKL-K40100BY:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/08/02 13:31:44 |  INFO | Connector mqtt started
+INFO   | jvm 1    | 2024/08/02 13:31:44 |  INFO | Starting Jetty server
+INFO   | jvm 1    | 2024/08/02 13:31:44 |  INFO | Creating Jetty connector
+INFO   | jvm 1    | 2024/08/02 13:31:44 |  WARN | ServletContext@o.e.j.s.ServletContextHandler@1dae5052{/,null,STARTING} has uncovered http methods for path: /
+INFO   | jvm 1    | 2024/08/02 13:31:44 |  INFO | Listening for connections at ws://WWYKL-K40100BY:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/08/02 13:31:44 |  INFO | Connector ws started
+INFO   | jvm 1    | 2024/08/02 13:31:44 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-50273-1722623504011-0:1) started
+INFO   | jvm 1    | 2024/08/02 13:31:44 |  INFO | For help or more information please see: http://activemq.apache.org
+INFO   | jvm 1    | 2024/08/02 13:31:44 |  INFO | ActiveMQ WebConsole available at http://127.0.0.1:8161/
+INFO   | jvm 1    | 2024/08/02 13:31:44 |  INFO | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/
+STATUS | wrapper  | 2024/08/02 13:59:13 | CTRL-C trapped.  Shutting down.
+INFO   | jvm 1    | 2024/08/02 13:59:15 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-50273-1722623504011-0:1) is shutting down
+INFO   | jvm 1    | 2024/08/02 13:59:15 |  INFO | Connector openwire stopped
+INFO   | jvm 1    | 2024/08/02 13:59:15 |  INFO | Connector amqp stopped
+INFO   | jvm 1    | 2024/08/02 13:59:15 |  INFO | Connector stomp stopped
+INFO   | jvm 1    | 2024/08/02 13:59:15 |  INFO | Connector mqtt stopped
+INFO   | jvm 1    | 2024/08/02 13:59:15 |  INFO | Connector ws stopped
+INFO   | jvm 1    | 2024/08/02 13:59:15 |  INFO | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] stopped
+INFO   | jvm 1    | 2024/08/02 13:59:15 |  INFO | Stopping async queue tasks
+INFO   | jvm 1    | 2024/08/02 13:59:15 |  INFO | Stopping async topic tasks
+INFO   | jvm 1    | 2024/08/02 13:59:15 |  INFO | Stopped KahaDB
+INFO   | jvm 1    | 2024/08/02 13:59:15 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-50273-1722623504011-0:1) uptime 27 minutes
+INFO   | jvm 1    | 2024/08/02 13:59:15 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-50273-1722623504011-0:1) is shutdown
+INFO   | jvm 1    | 2024/08/02 13:59:15 |  INFO | Closing org.apache.activemq.xbean.XBeanBrokerFactory$1@38ba038a: startup date [Fri Aug 02 13:31:43 CDT 2024]; root of context hierarchy
+STATUS | wrapper  | 2024/08/02 13:59:16 | <-- Wrapper Stopped
+STATUS | wrapper  | 2024/08/02 14:25:04 | --> Wrapper Started as Console
+STATUS | wrapper  | 2024/08/02 14:25:04 | Launching a JVM...
+INFO   | jvm 1    | 2024/08/02 14:25:05 | Wrapper (Version 3.2.3) http://wrapper.tanukisoftware.org
+INFO   | jvm 1    | 2024/08/02 14:25:05 |   Copyright 1999-2006 Tanuki Software, Inc.  All Rights Reserved.
+INFO   | jvm 1    | 2024/08/02 14:25:05 | 
+INFO   | jvm 1    | 2024/08/02 14:25:05 | Java Runtime: Oracle Corporation 1.8.0_411 C:\Program Files\Java\jre-1.8
+INFO   | jvm 1    | 2024/08/02 14:25:05 |   Heap sizes: current=1005056k  free=957857k  max=1005056k
+INFO   | jvm 1    | 2024/08/02 14:25:05 |     JVM args: -Dactivemq.home=../.. -Dactivemq.base=../.. -Djavax.net.ssl.keyStorePassword=password -Djavax.net.ssl.trustStorePassword=password -Djavax.net.ssl.keyStore=../../conf/broker.ks -Djavax.net.ssl.trustStore=../../conf/broker.ts -Dcom.sun.management.jmxremote -Dorg.apache.activemq.UseDedicatedTaskRunner=false -Djava.util.logging.config.file=logging.properties -Dactivemq.conf=../../conf -Dactivemq.data=../../data -Djava.security.auth.login.config=../../conf/login.config -Xms1024m -Xmx1024m -Djava.library.path=../../bin/win64 -Dwrapper.key=8JDA6GbCalK7Dv5J -Dwrapper.port=32000 -Dwrapper.jvm.port.min=31000 -Dwrapper.jvm.port.max=31999 -Dwrapper.pid=5992 -Dwrapper.version=3.2.3 -Dwrapper.native_library=wrapper -Dwrapper.cpu.timeout=10 -Dwrapper.jvmid=1
+INFO   | jvm 1    | 2024/08/02 14:25:05 | Extensions classpath:
+INFO   | jvm 1    | 2024/08/02 14:25:05 |   [..\..\lib,..\..\lib\camel,..\..\lib\optional,..\..\lib\web,..\..\lib\extra]
+INFO   | jvm 1    | 2024/08/02 14:25:05 | ACTIVEMQ_HOME: ..\..
+INFO   | jvm 1    | 2024/08/02 14:25:05 | ACTIVEMQ_BASE: ..\..
+INFO   | jvm 1    | 2024/08/02 14:25:05 | ACTIVEMQ_CONF: ..\..\conf
+INFO   | jvm 1    | 2024/08/02 14:25:05 | ACTIVEMQ_DATA: ..\..\data
+INFO   | jvm 1    | 2024/08/02 14:25:10 | Loading message broker from: xbean:activemq.xml
+INFO   | jvm 1    | 2024/08/02 14:25:10 |  INFO | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@2c2f2655: startup date [Fri Aug 02 14:25:10 CDT 2024]; root of context hierarchy
+INFO   | jvm 1    | 2024/08/02 14:25:11 |  INFO | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb]
+INFO   | jvm 1    | 2024/08/02 14:25:11 |  INFO | KahaDB is version 7
+INFO   | jvm 1    | 2024/08/02 14:25:11 |  INFO | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started
+INFO   | jvm 1    | 2024/08/02 14:25:11 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-54321-1722626711732-0:1) is starting
+INFO   | jvm 1    | 2024/08/02 14:25:11 |  INFO | Listening for connections at: tcp://WWYKL-K40100BY:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/08/02 14:25:11 |  INFO | Connector openwire started
+INFO   | jvm 1    | 2024/08/02 14:25:11 |  INFO | Listening for connections at: amqp://WWYKL-K40100BY:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/08/02 14:25:11 |  INFO | Connector amqp started
+INFO   | jvm 1    | 2024/08/02 14:25:11 |  INFO | Listening for connections at: stomp://WWYKL-K40100BY:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/08/02 14:25:11 |  INFO | Connector stomp started
+INFO   | jvm 1    | 2024/08/02 14:25:11 |  INFO | Listening for connections at: mqtt://WWYKL-K40100BY:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/08/02 14:25:11 |  INFO | Connector mqtt started
+INFO   | jvm 1    | 2024/08/02 14:25:11 |  INFO | Starting Jetty server
+INFO   | jvm 1    | 2024/08/02 14:25:11 |  INFO | Creating Jetty connector
+INFO   | jvm 1    | 2024/08/02 14:25:12 |  WARN | ServletContext@o.e.j.s.ServletContextHandler@557de33a{/,null,STARTING} has uncovered http methods for path: /
+INFO   | jvm 1    | 2024/08/02 14:25:12 |  INFO | Listening for connections at ws://WWYKL-K40100BY:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/08/02 14:25:12 |  INFO | Connector ws started
+INFO   | jvm 1    | 2024/08/02 14:25:12 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-54321-1722626711732-0:1) started
+INFO   | jvm 1    | 2024/08/02 14:25:12 |  INFO | For help or more information please see: http://activemq.apache.org
+INFO   | jvm 1    | 2024/08/02 14:25:12 |  INFO | ActiveMQ WebConsole available at http://127.0.0.1:8161/
+INFO   | jvm 1    | 2024/08/02 14:25:12 |  INFO | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/
+STATUS | wrapper  | 2024/12/03 08:56:38 | --> Wrapper Started as Console
+STATUS | wrapper  | 2024/12/03 08:56:39 | Launching a JVM...
+INFO   | jvm 1    | 2024/12/03 08:56:39 | Wrapper (Version 3.2.3) http://wrapper.tanukisoftware.org
+INFO   | jvm 1    | 2024/12/03 08:56:39 |   Copyright 1999-2006 Tanuki Software, Inc.  All Rights Reserved.
+INFO   | jvm 1    | 2024/12/03 08:56:39 | 
+INFO   | jvm 1    | 2024/12/03 08:56:40 | Java Runtime: Oracle Corporation 1.8.0_431 C:\Program Files\Java\jre-1.8
+INFO   | jvm 1    | 2024/12/03 08:56:40 |   Heap sizes: current=1005056k  free=957867k  max=1005056k
+INFO   | jvm 1    | 2024/12/03 08:56:40 |     JVM args: -Dactivemq.home=../.. -Dactivemq.base=../.. -Djavax.net.ssl.keyStorePassword=password -Djavax.net.ssl.trustStorePassword=password -Djavax.net.ssl.keyStore=../../conf/broker.ks -Djavax.net.ssl.trustStore=../../conf/broker.ts -Dcom.sun.management.jmxremote -Dorg.apache.activemq.UseDedicatedTaskRunner=false -Djava.util.logging.config.file=logging.properties -Dactivemq.conf=../../conf -Dactivemq.data=../../data -Djava.security.auth.login.config=../../conf/login.config -Xms1024m -Xmx1024m -Djava.library.path=../../bin/win64 -Dwrapper.key=Dla289l_5bAiYGLd -Dwrapper.port=32000 -Dwrapper.jvm.port.min=31000 -Dwrapper.jvm.port.max=31999 -Dwrapper.pid=23340 -Dwrapper.version=3.2.3 -Dwrapper.native_library=wrapper -Dwrapper.cpu.timeout=10 -Dwrapper.jvmid=1
+INFO   | jvm 1    | 2024/12/03 08:56:40 | Extensions classpath:
+INFO   | jvm 1    | 2024/12/03 08:56:40 |   [..\..\lib,..\..\lib\camel,..\..\lib\optional,..\..\lib\web,..\..\lib\extra]
+INFO   | jvm 1    | 2024/12/03 08:56:40 | ACTIVEMQ_HOME: ..\..
+INFO   | jvm 1    | 2024/12/03 08:56:40 | ACTIVEMQ_BASE: ..\..
+INFO   | jvm 1    | 2024/12/03 08:56:40 | ACTIVEMQ_CONF: ..\..\conf
+INFO   | jvm 1    | 2024/12/03 08:56:40 | ACTIVEMQ_DATA: ..\..\data
+INFO   | jvm 1    | 2024/12/03 08:56:45 | Loading message broker from: xbean:activemq.xml
+INFO   | jvm 1    | 2024/12/03 08:56:45 |  INFO | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@2af7ff67: startup date [Tue Dec 03 08:56:45 CST 2024]; root of context hierarchy
+INFO   | jvm 1    | 2024/12/03 08:56:46 |  INFO | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb]
+INFO   | jvm 1    | 2024/12/03 08:56:46 |  INFO | Page File: ..\..\data\kahadb\db.data. Recovering pageFile free list due to prior unclean shutdown..
+INFO   | jvm 1    | 2024/12/03 08:56:46 |  INFO | KahaDB is version 7
+INFO   | jvm 1    | 2024/12/03 08:56:46 |  INFO | Page File: ..\..\data\kahadb\db.data. Recovered pageFile free list of size: 0
+INFO   | jvm 1    | 2024/12/03 08:56:46 |  INFO | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started
+INFO   | jvm 1    | 2024/12/03 08:56:46 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-59054-1733237806522-0:1) is starting
+INFO   | jvm 1    | 2024/12/03 08:56:46 |  INFO | Listening for connections at: tcp://WWYKL-K40100BY:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/12/03 08:56:46 |  INFO | Connector openwire started
+INFO   | jvm 1    | 2024/12/03 08:56:46 |  INFO | Listening for connections at: amqp://WWYKL-K40100BY:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/12/03 08:56:46 |  INFO | Connector amqp started
+INFO   | jvm 1    | 2024/12/03 08:56:46 |  INFO | Listening for connections at: stomp://WWYKL-K40100BY:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/12/03 08:56:46 |  INFO | Connector stomp started
+INFO   | jvm 1    | 2024/12/03 08:56:46 |  INFO | Listening for connections at: mqtt://WWYKL-K40100BY:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/12/03 08:56:46 |  INFO | Connector mqtt started
+INFO   | jvm 1    | 2024/12/03 08:56:46 |  INFO | Starting Jetty server
+INFO   | jvm 1    | 2024/12/03 08:56:46 |  INFO | Creating Jetty connector
+INFO   | jvm 1    | 2024/12/03 08:56:46 |  WARN | ServletContext@o.e.j.s.ServletContextHandler@40347dcf{/,null,STARTING} has uncovered http methods for path: /
+INFO   | jvm 1    | 2024/12/03 08:56:46 |  INFO | Listening for connections at ws://WWYKL-K40100BY:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/12/03 08:56:46 |  INFO | Connector ws started
+INFO   | jvm 1    | 2024/12/03 08:56:46 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-59054-1733237806522-0:1) started
+INFO   | jvm 1    | 2024/12/03 08:56:46 |  INFO | For help or more information please see: http://activemq.apache.org
+INFO   | jvm 1    | 2024/12/03 08:56:47 |  INFO | ActiveMQ WebConsole available at http://127.0.0.1:8161/
+INFO   | jvm 1    | 2024/12/03 08:56:47 |  INFO | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/
+STATUS | wrapper  | 2024/12/03 09:17:11 | CTRL-C trapped.  Shutting down.
+INFO   | jvm 1    | 2024/12/03 09:17:13 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-59054-1733237806522-0:1) is shutting down
+INFO   | jvm 1    | 2024/12/03 09:17:13 |  INFO | Connector openwire stopped
+INFO   | jvm 1    | 2024/12/03 09:17:13 |  INFO | Connector amqp stopped
+INFO   | jvm 1    | 2024/12/03 09:17:13 |  INFO | Connector stomp stopped
+INFO   | jvm 1    | 2024/12/03 09:17:13 |  INFO | Connector mqtt stopped
+INFO   | jvm 1    | 2024/12/03 09:17:13 |  INFO | socketQueue interrupted - stopping
+INFO   | jvm 1    | 2024/12/03 09:17:13 |  INFO | Could not accept connection during shutdown  : null (null)
+INFO   | jvm 1    | 2024/12/03 09:17:13 |  INFO | Connector ws stopped
+INFO   | jvm 1    | 2024/12/03 09:17:13 |  INFO | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] stopped
+INFO   | jvm 1    | 2024/12/03 09:17:13 |  INFO | Stopping async queue tasks
+INFO   | jvm 1    | 2024/12/03 09:17:13 |  INFO | Stopping async topic tasks
+INFO   | jvm 1    | 2024/12/03 09:17:13 |  INFO | Stopped KahaDB
+INFO   | jvm 1    | 2024/12/03 09:17:13 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-59054-1733237806522-0:1) uptime 20 minutes
+INFO   | jvm 1    | 2024/12/03 09:17:13 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-59054-1733237806522-0:1) is shutdown
+INFO   | jvm 1    | 2024/12/03 09:17:13 |  INFO | Closing org.apache.activemq.xbean.XBeanBrokerFactory$1@2af7ff67: startup date [Tue Dec 03 08:56:45 CST 2024]; root of context hierarchy
+STATUS | wrapper  | 2024/12/03 09:17:14 | <-- Wrapper Stopped
+STATUS | wrapper  | 2024/12/03 12:27:17 | --> Wrapper Started as Console
+STATUS | wrapper  | 2024/12/03 12:27:17 | Launching a JVM...
+INFO   | jvm 1    | 2024/12/03 12:27:18 | Wrapper (Version 3.2.3) http://wrapper.tanukisoftware.org
+INFO   | jvm 1    | 2024/12/03 12:27:18 |   Copyright 1999-2006 Tanuki Software, Inc.  All Rights Reserved.
+INFO   | jvm 1    | 2024/12/03 12:27:18 | 
+INFO   | jvm 1    | 2024/12/03 12:27:18 | Java Runtime: Oracle Corporation 1.8.0_431 C:\Program Files\Java\jre-1.8
+INFO   | jvm 1    | 2024/12/03 12:27:18 |   Heap sizes: current=1005056k  free=957867k  max=1005056k
+INFO   | jvm 1    | 2024/12/03 12:27:18 |     JVM args: -Dactivemq.home=../.. -Dactivemq.base=../.. -Djavax.net.ssl.keyStorePassword=password -Djavax.net.ssl.trustStorePassword=password -Djavax.net.ssl.keyStore=../../conf/broker.ks -Djavax.net.ssl.trustStore=../../conf/broker.ts -Dcom.sun.management.jmxremote -Dorg.apache.activemq.UseDedicatedTaskRunner=false -Djava.util.logging.config.file=logging.properties -Dactivemq.conf=../../conf -Dactivemq.data=../../data -Djava.security.auth.login.config=../../conf/login.config -Xms1024m -Xmx1024m -Djava.library.path=../../bin/win64 -Dwrapper.key=PCf3TShoblTE3Oag -Dwrapper.port=32000 -Dwrapper.jvm.port.min=31000 -Dwrapper.jvm.port.max=31999 -Dwrapper.pid=15028 -Dwrapper.version=3.2.3 -Dwrapper.native_library=wrapper -Dwrapper.cpu.timeout=10 -Dwrapper.jvmid=1
+INFO   | jvm 1    | 2024/12/03 12:27:18 | Extensions classpath:
+INFO   | jvm 1    | 2024/12/03 12:27:18 |   [..\..\lib,..\..\lib\camel,..\..\lib\optional,..\..\lib\web,..\..\lib\extra]
+INFO   | jvm 1    | 2024/12/03 12:27:18 | ACTIVEMQ_HOME: ..\..
+INFO   | jvm 1    | 2024/12/03 12:27:18 | ACTIVEMQ_BASE: ..\..
+INFO   | jvm 1    | 2024/12/03 12:27:18 | ACTIVEMQ_CONF: ..\..\conf
+INFO   | jvm 1    | 2024/12/03 12:27:18 | ACTIVEMQ_DATA: ..\..\data
+INFO   | jvm 1    | 2024/12/03 12:27:18 | Loading message broker from: xbean:activemq.xml
+INFO   | jvm 1    | 2024/12/03 12:27:18 |  INFO | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@40b9b785: startup date [Tue Dec 03 12:27:18 CST 2024]; root of context hierarchy
+INFO   | jvm 1    | 2024/12/03 12:27:20 |  INFO | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb]
+INFO   | jvm 1    | 2024/12/03 12:27:20 |  INFO | KahaDB is version 7
+INFO   | jvm 1    | 2024/12/03 12:27:20 |  INFO | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started
+INFO   | jvm 1    | 2024/12/03 12:27:20 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-53560-1733250440123-0:1) is starting
+INFO   | jvm 1    | 2024/12/03 12:27:20 |  INFO | Listening for connections at: tcp://WWYKL-K40100BY:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/12/03 12:27:20 |  INFO | Connector openwire started
+INFO   | jvm 1    | 2024/12/03 12:27:20 |  INFO | Listening for connections at: amqp://WWYKL-K40100BY:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/12/03 12:27:20 |  INFO | Connector amqp started
+INFO   | jvm 1    | 2024/12/03 12:27:20 |  INFO | Listening for connections at: stomp://WWYKL-K40100BY:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/12/03 12:27:20 |  INFO | Connector stomp started
+INFO   | jvm 1    | 2024/12/03 12:27:20 |  INFO | Listening for connections at: mqtt://WWYKL-K40100BY:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/12/03 12:27:20 |  INFO | Connector mqtt started
+INFO   | jvm 1    | 2024/12/03 12:27:20 |  INFO | Starting Jetty server
+INFO   | jvm 1    | 2024/12/03 12:27:20 |  INFO | Creating Jetty connector
+INFO   | jvm 1    | 2024/12/03 12:27:20 |  WARN | ServletContext@o.e.j.s.ServletContextHandler@2ea716e8{/,null,STARTING} has uncovered http methods for path: /
+INFO   | jvm 1    | 2024/12/03 12:27:20 |  INFO | Listening for connections at ws://WWYKL-K40100BY:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/12/03 12:27:20 |  INFO | Connector ws started
+INFO   | jvm 1    | 2024/12/03 12:27:20 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-53560-1733250440123-0:1) started
+INFO   | jvm 1    | 2024/12/03 12:27:20 |  INFO | For help or more information please see: http://activemq.apache.org
+INFO   | jvm 1    | 2024/12/03 12:27:21 |  INFO | ActiveMQ WebConsole available at http://127.0.0.1:8161/
+INFO   | jvm 1    | 2024/12/03 12:27:21 |  INFO | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/
+STATUS | wrapper  | 2024/12/09 07:38:55 | --> Wrapper Started as Console
+STATUS | wrapper  | 2024/12/09 07:38:55 | Launching a JVM...
+INFO   | jvm 1    | 2024/12/09 07:38:56 | Wrapper (Version 3.2.3) http://wrapper.tanukisoftware.org
+INFO   | jvm 1    | 2024/12/09 07:38:56 |   Copyright 1999-2006 Tanuki Software, Inc.  All Rights Reserved.
+INFO   | jvm 1    | 2024/12/09 07:38:56 | 
+INFO   | jvm 1    | 2024/12/09 07:38:56 | Java Runtime: Oracle Corporation 1.8.0_431 C:\Program Files\Java\jre-1.8
+INFO   | jvm 1    | 2024/12/09 07:38:56 |   Heap sizes: current=1005056k  free=957867k  max=1005056k
+INFO   | jvm 1    | 2024/12/09 07:38:56 |     JVM args: -Dactivemq.home=../.. -Dactivemq.base=../.. -Djavax.net.ssl.keyStorePassword=password -Djavax.net.ssl.trustStorePassword=password -Djavax.net.ssl.keyStore=../../conf/broker.ks -Djavax.net.ssl.trustStore=../../conf/broker.ts -Dcom.sun.management.jmxremote -Dorg.apache.activemq.UseDedicatedTaskRunner=false -Djava.util.logging.config.file=logging.properties -Dactivemq.conf=../../conf -Dactivemq.data=../../data -Djava.security.auth.login.config=../../conf/login.config -Xms1024m -Xmx1024m -Djava.library.path=../../bin/win64 -Dwrapper.key=yC9jbYtHcwyIphvE -Dwrapper.port=32000 -Dwrapper.jvm.port.min=31000 -Dwrapper.jvm.port.max=31999 -Dwrapper.pid=15308 -Dwrapper.version=3.2.3 -Dwrapper.native_library=wrapper -Dwrapper.cpu.timeout=10 -Dwrapper.jvmid=1
+INFO   | jvm 1    | 2024/12/09 07:38:56 | Extensions classpath:
+INFO   | jvm 1    | 2024/12/09 07:38:56 |   [..\..\lib,..\..\lib\camel,..\..\lib\optional,..\..\lib\web,..\..\lib\extra]
+INFO   | jvm 1    | 2024/12/09 07:38:56 | ACTIVEMQ_HOME: ..\..
+INFO   | jvm 1    | 2024/12/09 07:38:56 | ACTIVEMQ_BASE: ..\..
+INFO   | jvm 1    | 2024/12/09 07:38:56 | ACTIVEMQ_CONF: ..\..\conf
+INFO   | jvm 1    | 2024/12/09 07:38:56 | ACTIVEMQ_DATA: ..\..\data
+INFO   | jvm 1    | 2024/12/09 07:39:02 | Loading message broker from: xbean:activemq.xml
+INFO   | jvm 1    | 2024/12/09 07:39:02 |  INFO | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@2d8c4207: startup date [Mon Dec 09 07:39:02 CST 2024]; root of context hierarchy
+INFO   | jvm 1    | 2024/12/09 07:39:02 |  INFO | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb]
+INFO   | jvm 1    | 2024/12/09 07:39:02 |  INFO | Page File: ..\..\data\kahadb\db.data. Recovering pageFile free list due to prior unclean shutdown..
+INFO   | jvm 1    | 2024/12/09 07:39:02 |  INFO | KahaDB is version 7
+INFO   | jvm 1    | 2024/12/09 07:39:03 |  INFO | Page File: ..\..\data\kahadb\db.data. Recovered pageFile free list of size: 0
+INFO   | jvm 1    | 2024/12/09 07:39:03 |  INFO | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started
+INFO   | jvm 1    | 2024/12/09 07:39:03 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-54363-1733751543014-0:1) is starting
+INFO   | jvm 1    | 2024/12/09 07:39:03 |  INFO | Listening for connections at: tcp://WWYKL-K40100BY:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/12/09 07:39:03 |  INFO | Connector openwire started
+INFO   | jvm 1    | 2024/12/09 07:39:03 |  INFO | Listening for connections at: amqp://WWYKL-K40100BY:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/12/09 07:39:03 |  INFO | Connector amqp started
+INFO   | jvm 1    | 2024/12/09 07:39:03 |  INFO | Listening for connections at: stomp://WWYKL-K40100BY:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/12/09 07:39:03 |  INFO | Connector stomp started
+INFO   | jvm 1    | 2024/12/09 07:39:03 |  INFO | Listening for connections at: mqtt://WWYKL-K40100BY:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/12/09 07:39:03 |  INFO | Connector mqtt started
+INFO   | jvm 1    | 2024/12/09 07:39:03 |  INFO | Starting Jetty server
+INFO   | jvm 1    | 2024/12/09 07:39:03 |  INFO | Creating Jetty connector
+INFO   | jvm 1    | 2024/12/09 07:39:03 |  WARN | ServletContext@o.e.j.s.ServletContextHandler@10ce0ad7{/,null,STARTING} has uncovered http methods for path: /
+INFO   | jvm 1    | 2024/12/09 07:39:03 |  INFO | Listening for connections at ws://WWYKL-K40100BY:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2024/12/09 07:39:03 |  INFO | Connector ws started
+INFO   | jvm 1    | 2024/12/09 07:39:03 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-54363-1733751543014-0:1) started
+INFO   | jvm 1    | 2024/12/09 07:39:03 |  INFO | For help or more information please see: http://activemq.apache.org
+INFO   | jvm 1    | 2024/12/09 07:39:03 |  INFO | ActiveMQ WebConsole available at http://127.0.0.1:8161/
+INFO   | jvm 1    | 2024/12/09 07:39:03 |  INFO | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/
+STATUS | wrapper  | 2024/12/09 12:28:20 | CTRL-C trapped.  Shutting down.
+INFO   | jvm 1    | 2024/12/09 12:28:22 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-54363-1733751543014-0:1) is shutting down
+INFO   | jvm 1    | 2024/12/09 12:28:22 |  INFO | Connector openwire stopped
+INFO   | jvm 1    | 2024/12/09 12:28:22 |  INFO | Connector amqp stopped
+INFO   | jvm 1    | 2024/12/09 12:28:22 |  INFO | Connector stomp stopped
+INFO   | jvm 1    | 2024/12/09 12:28:22 |  INFO | Connector mqtt stopped
+INFO   | jvm 1    | 2024/12/09 12:28:22 |  INFO | Connector ws stopped
+INFO   | jvm 1    | 2024/12/09 12:28:22 |  INFO | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] stopped
+INFO   | jvm 1    | 2024/12/09 12:28:22 |  INFO | Stopping async queue tasks
+INFO   | jvm 1    | 2024/12/09 12:28:22 |  INFO | Stopping async topic tasks
+INFO   | jvm 1    | 2024/12/09 12:28:22 |  INFO | Stopped KahaDB
+INFO   | jvm 1    | 2024/12/09 12:28:22 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-54363-1733751543014-0:1) uptime 4 hours 49 minutes
+INFO   | jvm 1    | 2024/12/09 12:28:22 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-54363-1733751543014-0:1) is shutdown
+INFO   | jvm 1    | 2024/12/09 12:28:22 |  INFO | Closing org.apache.activemq.xbean.XBeanBrokerFactory$1@2d8c4207: startup date [Mon Dec 09 07:39:02 CST 2024]; root of context hierarchy
+STATUS | wrapper  | 2024/12/09 12:28:23 | <-- Wrapper Stopped
+STATUS | wrapper  | 2025/02/14 07:54:23 | --> Wrapper Started as Console
+STATUS | wrapper  | 2025/02/14 07:54:23 | Launching a JVM...
+INFO   | jvm 1    | 2025/02/14 07:54:24 | Wrapper (Version 3.2.3) http://wrapper.tanukisoftware.org
+INFO   | jvm 1    | 2025/02/14 07:54:24 |   Copyright 1999-2006 Tanuki Software, Inc.  All Rights Reserved.
+INFO   | jvm 1    | 2025/02/14 07:54:24 | 
+INFO   | jvm 1    | 2025/02/14 07:54:25 | Java Runtime: Oracle Corporation 1.8.0_431 C:\Program Files\Java\jre-1.8
+INFO   | jvm 1    | 2025/02/14 07:54:25 |   Heap sizes: current=1005056k  free=957869k  max=1005056k
+INFO   | jvm 1    | 2025/02/14 07:54:25 |     JVM args: -Dactivemq.home=../.. -Dactivemq.base=../.. -Djavax.net.ssl.keyStorePassword=password -Djavax.net.ssl.trustStorePassword=password -Djavax.net.ssl.keyStore=../../conf/broker.ks -Djavax.net.ssl.trustStore=../../conf/broker.ts -Dcom.sun.management.jmxremote -Dorg.apache.activemq.UseDedicatedTaskRunner=false -Djava.util.logging.config.file=logging.properties -Dactivemq.conf=../../conf -Dactivemq.data=../../data -Djava.security.auth.login.config=../../conf/login.config -Xms1024m -Xmx1024m -Djava.library.path=../../bin/win64 -Dwrapper.key=Uk9sninbrFphKqRM -Dwrapper.port=32000 -Dwrapper.jvm.port.min=31000 -Dwrapper.jvm.port.max=31999 -Dwrapper.pid=22724 -Dwrapper.version=3.2.3 -Dwrapper.native_library=wrapper -Dwrapper.cpu.timeout=10 -Dwrapper.jvmid=1
+INFO   | jvm 1    | 2025/02/14 07:54:25 | Extensions classpath:
+INFO   | jvm 1    | 2025/02/14 07:54:25 |   [..\..\lib,..\..\lib\camel,..\..\lib\optional,..\..\lib\web,..\..\lib\extra]
+INFO   | jvm 1    | 2025/02/14 07:54:25 | ACTIVEMQ_HOME: ..\..
+INFO   | jvm 1    | 2025/02/14 07:54:25 | ACTIVEMQ_BASE: ..\..
+INFO   | jvm 1    | 2025/02/14 07:54:25 | ACTIVEMQ_CONF: ..\..\conf
+INFO   | jvm 1    | 2025/02/14 07:54:25 | ACTIVEMQ_DATA: ..\..\data
+INFO   | jvm 1    | 2025/02/14 07:54:34 | Loading message broker from: xbean:activemq.xml
+INFO   | jvm 1    | 2025/02/14 07:54:34 |  INFO | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@2af7ff67: startup date [Fri Feb 14 07:54:34 CST 2025]; root of context hierarchy
+INFO   | jvm 1    | 2025/02/14 07:54:35 |  INFO | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb]
+INFO   | jvm 1    | 2025/02/14 07:54:35 |  INFO | KahaDB is version 7
+INFO   | jvm 1    | 2025/02/14 07:54:35 |  INFO | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started
+INFO   | jvm 1    | 2025/02/14 07:54:35 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-49952-1739541275285-0:1) is starting
+INFO   | jvm 1    | 2025/02/14 07:54:35 |  INFO | Listening for connections at: tcp://WWYKL-K40100BY:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2025/02/14 07:54:35 |  INFO | Connector openwire started
+INFO   | jvm 1    | 2025/02/14 07:54:35 |  INFO | Listening for connections at: amqp://WWYKL-K40100BY:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2025/02/14 07:54:35 |  INFO | Connector amqp started
+INFO   | jvm 1    | 2025/02/14 07:54:35 |  INFO | Listening for connections at: stomp://WWYKL-K40100BY:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2025/02/14 07:54:35 |  INFO | Connector stomp started
+INFO   | jvm 1    | 2025/02/14 07:54:35 |  INFO | Listening for connections at: mqtt://WWYKL-K40100BY:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2025/02/14 07:54:35 |  INFO | Connector mqtt started
+INFO   | jvm 1    | 2025/02/14 07:54:35 |  INFO | Starting Jetty server
+INFO   | jvm 1    | 2025/02/14 07:54:35 |  INFO | Creating Jetty connector
+INFO   | jvm 1    | 2025/02/14 07:54:35 |  WARN | ServletContext@o.e.j.s.ServletContextHandler@28132004{/,null,STARTING} has uncovered http methods for path: /
+INFO   | jvm 1    | 2025/02/14 07:54:35 |  INFO | Listening for connections at ws://WWYKL-K40100BY:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2025/02/14 07:54:35 |  INFO | Connector ws started
+INFO   | jvm 1    | 2025/02/14 07:54:35 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-49952-1739541275285-0:1) started
+INFO   | jvm 1    | 2025/02/14 07:54:35 |  INFO | For help or more information please see: http://activemq.apache.org
+INFO   | jvm 1    | 2025/02/14 07:54:36 |  INFO | ActiveMQ WebConsole available at http://127.0.0.1:8161/
+INFO   | jvm 1    | 2025/02/14 07:54:36 |  INFO | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/
+STATUS | wrapper  | 2025/02/14 07:55:31 | CTRL-C trapped.  Shutting down.
+INFO   | jvm 1    | 2025/02/14 07:55:33 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-49952-1739541275285-0:1) is shutting down
+INFO   | jvm 1    | 2025/02/14 07:55:33 |  INFO | Connector openwire stopped
+INFO   | jvm 1    | 2025/02/14 07:55:33 |  INFO | Connector amqp stopped
+INFO   | jvm 1    | 2025/02/14 07:55:33 |  INFO | Connector stomp stopped
+INFO   | jvm 1    | 2025/02/14 07:55:33 |  INFO | Connector mqtt stopped
+INFO   | jvm 1    | 2025/02/14 07:55:33 |  INFO | Connector ws stopped
+INFO   | jvm 1    | 2025/02/14 07:55:33 |  INFO | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] stopped
+INFO   | jvm 1    | 2025/02/14 07:55:33 |  INFO | Stopping async queue tasks
+INFO   | jvm 1    | 2025/02/14 07:55:33 |  INFO | Stopping async topic tasks
+INFO   | jvm 1    | 2025/02/14 07:55:33 |  INFO | Stopped KahaDB
+INFO   | jvm 1    | 2025/02/14 07:55:33 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-49952-1739541275285-0:1) uptime 58.212 seconds
+INFO   | jvm 1    | 2025/02/14 07:55:33 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-49952-1739541275285-0:1) is shutdown
+INFO   | jvm 1    | 2025/02/14 07:55:33 |  INFO | Closing org.apache.activemq.xbean.XBeanBrokerFactory$1@2af7ff67: startup date [Fri Feb 14 07:54:34 CST 2025]; root of context hierarchy
+STATUS | wrapper  | 2025/02/14 07:55:33 | <-- Wrapper Stopped
+STATUS | wrapper  | 2025/02/14 12:04:07 | --> Wrapper Started as Console
+STATUS | wrapper  | 2025/02/14 12:04:07 | Launching a JVM...
+INFO   | jvm 1    | 2025/02/14 12:04:08 | Wrapper (Version 3.2.3) http://wrapper.tanukisoftware.org
+INFO   | jvm 1    | 2025/02/14 12:04:08 |   Copyright 1999-2006 Tanuki Software, Inc.  All Rights Reserved.
+INFO   | jvm 1    | 2025/02/14 12:04:08 | 
+INFO   | jvm 1    | 2025/02/14 12:04:09 | Java Runtime: Oracle Corporation 1.8.0_441 C:\Program Files\Java\jre-1.8
+INFO   | jvm 1    | 2025/02/14 12:04:09 |   Heap sizes: current=1005056k  free=963112k  max=1005056k
+INFO   | jvm 1    | 2025/02/14 12:04:09 |     JVM args: -Dactivemq.home=../.. -Dactivemq.base=../.. -Djavax.net.ssl.keyStorePassword=password -Djavax.net.ssl.trustStorePassword=password -Djavax.net.ssl.keyStore=../../conf/broker.ks -Djavax.net.ssl.trustStore=../../conf/broker.ts -Dcom.sun.management.jmxremote -Dorg.apache.activemq.UseDedicatedTaskRunner=false -Djava.util.logging.config.file=logging.properties -Dactivemq.conf=../../conf -Dactivemq.data=../../data -Djava.security.auth.login.config=../../conf/login.config -Xms1024m -Xmx1024m -Djava.library.path=../../bin/win64 -Dwrapper.key=6JiIpmiN1Aich064 -Dwrapper.port=32000 -Dwrapper.jvm.port.min=31000 -Dwrapper.jvm.port.max=31999 -Dwrapper.pid=34992 -Dwrapper.version=3.2.3 -Dwrapper.native_library=wrapper -Dwrapper.cpu.timeout=10 -Dwrapper.jvmid=1
+INFO   | jvm 1    | 2025/02/14 12:04:09 | Extensions classpath:
+INFO   | jvm 1    | 2025/02/14 12:04:09 |   [..\..\lib,..\..\lib\camel,..\..\lib\optional,..\..\lib\web,..\..\lib\extra]
+INFO   | jvm 1    | 2025/02/14 12:04:09 | ACTIVEMQ_HOME: ..\..
+INFO   | jvm 1    | 2025/02/14 12:04:09 | ACTIVEMQ_BASE: ..\..
+INFO   | jvm 1    | 2025/02/14 12:04:09 | ACTIVEMQ_CONF: ..\..\conf
+INFO   | jvm 1    | 2025/02/14 12:04:09 | ACTIVEMQ_DATA: ..\..\data
+INFO   | jvm 1    | 2025/02/14 12:04:35 | Loading message broker from: xbean:activemq.xml
+INFO   | jvm 1    | 2025/02/14 12:04:35 |  INFO | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@2008f22c: startup date [Fri Feb 14 12:04:35 CST 2025]; root of context hierarchy
+INFO   | jvm 1    | 2025/02/14 12:04:37 |  INFO | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\Users\1634894116C\OneDrive - United States Air Force\Documents\CAL_benchmark\Transport_Layer_Benchmarks\lib\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb]
+INFO   | jvm 1    | 2025/02/14 12:04:44 |  INFO | KahaDB is version 7
+INFO   | jvm 1    | 2025/02/14 12:04:44 |  INFO | PListStore:[C:\Users\1634894116C\OneDrive - United States Air Force\Documents\CAL_benchmark\Transport_Layer_Benchmarks\lib\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started
+INFO   | jvm 1    | 2025/02/14 12:04:45 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKW-L1314MQT-49819-1739556284911-0:1) is starting
+INFO   | jvm 1    | 2025/02/14 12:04:45 |  INFO | Listening for connections at: tcp://WWYKW-L1314MQT:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2025/02/14 12:04:45 |  INFO | Connector openwire started
+INFO   | jvm 1    | 2025/02/14 12:04:45 |  INFO | Listening for connections at: amqp://WWYKW-L1314MQT:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2025/02/14 12:04:45 |  INFO | Connector amqp started
+INFO   | jvm 1    | 2025/02/14 12:04:45 |  INFO | Listening for connections at: stomp://WWYKW-L1314MQT:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2025/02/14 12:04:45 |  INFO | Connector stomp started
+INFO   | jvm 1    | 2025/02/14 12:04:45 |  INFO | Listening for connections at: mqtt://WWYKW-L1314MQT:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2025/02/14 12:04:45 |  INFO | Connector mqtt started
+INFO   | jvm 1    | 2025/02/14 12:04:45 |  INFO | Starting Jetty server
+INFO   | jvm 1    | 2025/02/14 12:04:45 |  INFO | Creating Jetty connector
+INFO   | jvm 1    | 2025/02/14 12:04:45 |  WARN | ServletContext@o.e.j.s.ServletContextHandler@356623d5{/,null,STARTING} has uncovered http methods for path: /
+INFO   | jvm 1    | 2025/02/14 12:04:45 |  INFO | Listening for connections at ws://WWYKW-L1314MQT:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2025/02/14 12:04:45 |  INFO | Connector ws started
+INFO   | jvm 1    | 2025/02/14 12:04:45 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKW-L1314MQT-49819-1739556284911-0:1) started
+INFO   | jvm 1    | 2025/02/14 12:04:45 |  INFO | For help or more information please see: http://activemq.apache.org
+INFO   | jvm 1    | 2025/02/14 12:04:49 |  INFO | ActiveMQ WebConsole available at http://127.0.0.1:8161/
+INFO   | jvm 1    | 2025/02/14 12:04:49 |  INFO | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/
+STATUS | wrapper  | 2025/02/25 09:23:28 | --> Wrapper Started as Console
+STATUS | wrapper  | 2025/02/25 09:23:28 | Launching a JVM...
+INFO   | jvm 1    | 2025/02/25 09:23:30 | Wrapper (Version 3.2.3) http://wrapper.tanukisoftware.org
+INFO   | jvm 1    | 2025/02/25 09:23:30 |   Copyright 1999-2006 Tanuki Software, Inc.  All Rights Reserved.
+INFO   | jvm 1    | 2025/02/25 09:23:30 | 
+INFO   | jvm 1    | 2025/02/25 09:23:30 | Java Runtime: Oracle Corporation 1.8.0_441 C:\Program Files\Java\jre-1.8
+INFO   | jvm 1    | 2025/02/25 09:23:30 |   Heap sizes: current=1005056k  free=957869k  max=1005056k
+INFO   | jvm 1    | 2025/02/25 09:23:30 |     JVM args: -Dactivemq.home=../.. -Dactivemq.base=../.. -Djavax.net.ssl.keyStorePassword=password -Djavax.net.ssl.trustStorePassword=password -Djavax.net.ssl.keyStore=../../conf/broker.ks -Djavax.net.ssl.trustStore=../../conf/broker.ts -Dcom.sun.management.jmxremote -Dorg.apache.activemq.UseDedicatedTaskRunner=false -Djava.util.logging.config.file=logging.properties -Dactivemq.conf=../../conf -Dactivemq.data=../../data -Djava.security.auth.login.config=../../conf/login.config -Xms1024m -Xmx1024m -Djava.library.path=../../bin/win64 -Dwrapper.key=VfN2Gab6JnjXI5tF -Dwrapper.port=32000 -Dwrapper.jvm.port.min=31000 -Dwrapper.jvm.port.max=31999 -Dwrapper.pid=16968 -Dwrapper.version=3.2.3 -Dwrapper.native_library=wrapper -Dwrapper.cpu.timeout=10 -Dwrapper.jvmid=1
+INFO   | jvm 1    | 2025/02/25 09:23:30 | Extensions classpath:
+INFO   | jvm 1    | 2025/02/25 09:23:30 |   [..\..\lib,..\..\lib\camel,..\..\lib\optional,..\..\lib\web,..\..\lib\extra]
+INFO   | jvm 1    | 2025/02/25 09:23:30 | ACTIVEMQ_HOME: ..\..
+INFO   | jvm 1    | 2025/02/25 09:23:30 | ACTIVEMQ_BASE: ..\..
+INFO   | jvm 1    | 2025/02/25 09:23:30 | ACTIVEMQ_CONF: ..\..\conf
+INFO   | jvm 1    | 2025/02/25 09:23:30 | ACTIVEMQ_DATA: ..\..\data
+INFO   | jvm 1    | 2025/02/25 09:23:40 | Loading message broker from: xbean:activemq.xml
+INFO   | jvm 1    | 2025/02/25 09:23:40 |  INFO | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@594a0de2: startup date [Tue Feb 25 09:23:40 CST 2025]; root of context hierarchy
+INFO   | jvm 1    | 2025/02/25 09:23:42 |  INFO | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\OMS\Projects\Python\transport-layer-benchmark\lib\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb]
+INFO   | jvm 1    | 2025/02/25 09:23:42 |  INFO | Page File: ..\..\data\kahadb\db.data. Recovering pageFile free list due to prior unclean shutdown..
+INFO   | jvm 1    | 2025/02/25 09:23:42 |  INFO | KahaDB is version 7
+INFO   | jvm 1    | 2025/02/25 09:23:42 |  INFO | Page File: ..\..\data\kahadb\db.data. Recovered pageFile free list of size: 0
+INFO   | jvm 1    | 2025/02/25 09:23:42 |  INFO | PListStore:[C:\OMS\Projects\Python\transport-layer-benchmark\lib\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started
+INFO   | jvm 1    | 2025/02/25 09:23:42 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K403011D-49340-1740497022278-0:1) is starting
+INFO   | jvm 1    | 2025/02/25 09:23:42 |  INFO | Listening for connections at: tcp://WWYKL-K403011D:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2025/02/25 09:23:42 |  INFO | Connector openwire started
+INFO   | jvm 1    | 2025/02/25 09:23:42 |  INFO | Listening for connections at: amqp://WWYKL-K403011D:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2025/02/25 09:23:42 |  INFO | Connector amqp started
+INFO   | jvm 1    | 2025/02/25 09:23:42 |  INFO | Listening for connections at: stomp://WWYKL-K403011D:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2025/02/25 09:23:42 |  INFO | Connector stomp started
+INFO   | jvm 1    | 2025/02/25 09:23:42 |  INFO | Listening for connections at: mqtt://WWYKL-K403011D:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2025/02/25 09:23:42 |  INFO | Connector mqtt started
+INFO   | jvm 1    | 2025/02/25 09:23:42 |  INFO | Starting Jetty server
+INFO   | jvm 1    | 2025/02/25 09:23:42 |  INFO | Creating Jetty connector
+INFO   | jvm 1    | 2025/02/25 09:23:42 |  WARN | ServletContext@o.e.j.s.ServletContextHandler@2c95c968{/,null,STARTING} has uncovered http methods for path: /
+INFO   | jvm 1    | 2025/02/25 09:23:42 |  INFO | Listening for connections at ws://WWYKL-K403011D:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2025/02/25 09:23:42 |  INFO | Connector ws started
+INFO   | jvm 1    | 2025/02/25 09:23:42 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K403011D-49340-1740497022278-0:1) started
+INFO   | jvm 1    | 2025/02/25 09:23:42 |  INFO | For help or more information please see: http://activemq.apache.org
+INFO   | jvm 1    | 2025/02/25 09:23:43 |  INFO | ActiveMQ WebConsole available at http://127.0.0.1:8161/
+INFO   | jvm 1    | 2025/02/25 09:23:43 |  INFO | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/
+STATUS | wrapper  | 2025/04/09 12:34:09 | --> Wrapper Started as Console
+STATUS | wrapper  | 2025/04/09 12:34:09 | Launching a JVM...
+INFO   | jvm 1    | 2025/04/09 12:34:10 | Wrapper (Version 3.2.3) http://wrapper.tanukisoftware.org
+INFO   | jvm 1    | 2025/04/09 12:34:10 |   Copyright 1999-2006 Tanuki Software, Inc.  All Rights Reserved.
+INFO   | jvm 1    | 2025/04/09 12:34:10 | 
+INFO   | jvm 1    | 2025/04/09 12:34:10 | Java Runtime: Oracle Corporation 1.8.0_441 C:\Program Files\Java\jre-1.8
+INFO   | jvm 1    | 2025/04/09 12:34:10 |   Heap sizes: current=1005056k  free=957869k  max=1005056k
+INFO   | jvm 1    | 2025/04/09 12:34:10 |     JVM args: -Dactivemq.home=../.. -Dactivemq.base=../.. -Djavax.net.ssl.keyStorePassword=password -Djavax.net.ssl.trustStorePassword=password -Djavax.net.ssl.keyStore=../../conf/broker.ks -Djavax.net.ssl.trustStore=../../conf/broker.ts -Dcom.sun.management.jmxremote -Dorg.apache.activemq.UseDedicatedTaskRunner=false -Djava.util.logging.config.file=logging.properties -Dactivemq.conf=../../conf -Dactivemq.data=../../data -Djava.security.auth.login.config=../../conf/login.config -Xms1024m -Xmx1024m -Djava.library.path=../../bin/win64 -Dwrapper.key=SVOBLnIZg63s5pnn -Dwrapper.port=32000 -Dwrapper.jvm.port.min=31000 -Dwrapper.jvm.port.max=31999 -Dwrapper.pid=21532 -Dwrapper.version=3.2.3 -Dwrapper.native_library=wrapper -Dwrapper.cpu.timeout=10 -Dwrapper.jvmid=1
+INFO   | jvm 1    | 2025/04/09 12:34:10 | Extensions classpath:
+INFO   | jvm 1    | 2025/04/09 12:34:10 |   [..\..\lib,..\..\lib\camel,..\..\lib\optional,..\..\lib\web,..\..\lib\extra]
+INFO   | jvm 1    | 2025/04/09 12:34:10 | ACTIVEMQ_HOME: ..\..
+INFO   | jvm 1    | 2025/04/09 12:34:10 | ACTIVEMQ_BASE: ..\..
+INFO   | jvm 1    | 2025/04/09 12:34:10 | ACTIVEMQ_CONF: ..\..\conf
+INFO   | jvm 1    | 2025/04/09 12:34:10 | ACTIVEMQ_DATA: ..\..\data
+INFO   | jvm 1    | 2025/04/09 12:34:10 | Loading message broker from: xbean:activemq.xml
+INFO   | jvm 1    | 2025/04/09 12:34:10 |  INFO | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@4f1f9190: startup date [Wed Apr 09 12:34:10 CDT 2025]; root of context hierarchy
+INFO   | jvm 1    | 2025/04/09 12:34:11 |  INFO | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\Users\1634894116C\OneDrive - United States Air Force\Documents\CAL_benchmark\Transport_Layer_Benchmarks\lib\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb]
+INFO   | jvm 1    | 2025/04/09 12:34:11 |  INFO | Page File: ..\..\data\kahadb\db.data. Recovering pageFile free list due to prior unclean shutdown..
+INFO   | jvm 1    | 2025/04/09 12:34:11 |  INFO | KahaDB is version 7
+INFO   | jvm 1    | 2025/04/09 12:34:11 |  INFO | Page File: ..\..\data\kahadb\db.data. Recovered pageFile free list of size: 0
+INFO   | jvm 1    | 2025/04/09 12:34:11 |  INFO | PListStore:[C:\Users\1634894116C\OneDrive - United States Air Force\Documents\CAL_benchmark\Transport_Layer_Benchmarks\lib\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started
+INFO   | jvm 1    | 2025/04/09 12:34:11 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-54526-1744220051695-0:1) is starting
+INFO   | jvm 1    | 2025/04/09 12:34:11 |  INFO | Listening for connections at: tcp://WWYKL-K40100BY:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2025/04/09 12:34:11 |  INFO | Connector openwire started
+INFO   | jvm 1    | 2025/04/09 12:34:11 |  INFO | Listening for connections at: amqp://WWYKL-K40100BY:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2025/04/09 12:34:11 |  INFO | Connector amqp started
+INFO   | jvm 1    | 2025/04/09 12:34:11 |  INFO | Listening for connections at: stomp://WWYKL-K40100BY:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2025/04/09 12:34:11 |  INFO | Connector stomp started
+INFO   | jvm 1    | 2025/04/09 12:34:11 |  INFO | Listening for connections at: mqtt://WWYKL-K40100BY:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2025/04/09 12:34:11 |  INFO | Connector mqtt started
+INFO   | jvm 1    | 2025/04/09 12:34:11 |  INFO | Starting Jetty server
+INFO   | jvm 1    | 2025/04/09 12:34:12 |  INFO | Creating Jetty connector
+INFO   | jvm 1    | 2025/04/09 12:34:12 |  WARN | ServletContext@o.e.j.s.ServletContextHandler@7d0b3916{/,null,STARTING} has uncovered http methods for path: /
+INFO   | jvm 1    | 2025/04/09 12:34:12 |  INFO | Listening for connections at ws://WWYKL-K40100BY:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2025/04/09 12:34:12 |  INFO | Connector ws started
+INFO   | jvm 1    | 2025/04/09 12:34:12 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-54526-1744220051695-0:1) started
+INFO   | jvm 1    | 2025/04/09 12:34:12 |  INFO | For help or more information please see: http://activemq.apache.org
+INFO   | jvm 1    | 2025/04/09 12:34:12 |  INFO | ActiveMQ WebConsole available at http://127.0.0.1:8161/
+INFO   | jvm 1    | 2025/04/09 12:34:12 |  INFO | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/
+STATUS | wrapper  | 2025/04/09 12:46:24 | CTRL-C trapped.  Shutting down.
+INFO   | jvm 1    | 2025/04/09 12:46:25 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-54526-1744220051695-0:1) is shutting down
+INFO   | jvm 1    | 2025/04/09 12:46:25 |  INFO | Connector openwire stopped
+INFO   | jvm 1    | 2025/04/09 12:46:25 |  INFO | Connector amqp stopped
+INFO   | jvm 1    | 2025/04/09 12:46:25 |  INFO | Connector stomp stopped
+INFO   | jvm 1    | 2025/04/09 12:46:25 |  INFO | Connector mqtt stopped
+INFO   | jvm 1    | 2025/04/09 12:46:25 |  INFO | Connector ws stopped
+INFO   | jvm 1    | 2025/04/09 12:46:25 |  INFO | PListStore:[C:\Users\1634894116C\OneDrive - United States Air Force\Documents\CAL_benchmark\Transport_Layer_Benchmarks\lib\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] stopped
+INFO   | jvm 1    | 2025/04/09 12:46:25 |  INFO | Stopping async queue tasks
+INFO   | jvm 1    | 2025/04/09 12:46:25 |  INFO | Stopping async topic tasks
+INFO   | jvm 1    | 2025/04/09 12:46:25 |  INFO | Stopped KahaDB
+INFO   | jvm 1    | 2025/04/09 12:46:25 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-54526-1744220051695-0:1) uptime 12 minutes
+INFO   | jvm 1    | 2025/04/09 12:46:25 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-54526-1744220051695-0:1) is shutdown
+INFO   | jvm 1    | 2025/04/09 12:46:25 |  INFO | Closing org.apache.activemq.xbean.XBeanBrokerFactory$1@4f1f9190: startup date [Wed Apr 09 12:34:10 CDT 2025]; root of context hierarchy
+STATUS | wrapper  | 2025/04/09 12:46:26 | <-- Wrapper Stopped
+STATUS | wrapper  | 2026/04/13 12:26:30 | --> Wrapper Started as Console
+STATUS | wrapper  | 2026/04/13 12:26:31 | Launching a JVM...
+INFO   | jvm 1    | 2026/04/13 12:26:31 | Wrapper (Version 3.2.3) http://wrapper.tanukisoftware.org
+INFO   | jvm 1    | 2026/04/13 12:26:31 |   Copyright 1999-2006 Tanuki Software, Inc.  All Rights Reserved.
+INFO   | jvm 1    | 2026/04/13 12:26:31 | 
+INFO   | jvm 1    | 2026/04/13 12:26:31 | Java Runtime: Oracle Corporation 1.8.0_481 C:\Program Files\Java\jre-1.8
+INFO   | jvm 1    | 2026/04/13 12:26:31 |   Heap sizes: current=1005056k  free=957869k  max=1005056k
+INFO   | jvm 1    | 2026/04/13 12:26:31 |     JVM args: -Dactivemq.home=../.. -Dactivemq.base=../.. -Djavax.net.ssl.keyStorePassword=password -Djavax.net.ssl.trustStorePassword=password -Djavax.net.ssl.keyStore=../../conf/broker.ks -Djavax.net.ssl.trustStore=../../conf/broker.ts -Dcom.sun.management.jmxremote -Dorg.apache.activemq.UseDedicatedTaskRunner=false -Djava.util.logging.config.file=logging.properties -Dactivemq.conf=../../conf -Dactivemq.data=../../data -Djava.security.auth.login.config=../../conf/login.config -Xms1024m -Xmx1024m -Djava.library.path=../../bin/win64 -Dwrapper.key=us9gXq1MnMhnzScF -Dwrapper.port=32000 -Dwrapper.jvm.port.min=31000 -Dwrapper.jvm.port.max=31999 -Dwrapper.pid=52444 -Dwrapper.version=3.2.3 -Dwrapper.native_library=wrapper -Dwrapper.cpu.timeout=10 -Dwrapper.jvmid=1
+INFO   | jvm 1    | 2026/04/13 12:26:31 | Extensions classpath:
+INFO   | jvm 1    | 2026/04/13 12:26:31 |   [..\..\lib,..\..\lib\camel,..\..\lib\optional,..\..\lib\web,..\..\lib\extra]
+INFO   | jvm 1    | 2026/04/13 12:26:31 | ACTIVEMQ_HOME: ..\..
+INFO   | jvm 1    | 2026/04/13 12:26:31 | ACTIVEMQ_BASE: ..\..
+INFO   | jvm 1    | 2026/04/13 12:26:31 | ACTIVEMQ_CONF: ..\..\conf
+INFO   | jvm 1    | 2026/04/13 12:26:31 | ACTIVEMQ_DATA: ..\..\data
+INFO   | jvm 1    | 2026/04/13 12:26:32 | Loading message broker from: xbean:activemq.xml
+INFO   | jvm 1    | 2026/04/13 12:26:32 |  INFO | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@4cde8cc6: startup date [Mon Apr 13 12:26:32 CDT 2026]; root of context hierarchy
+INFO   | jvm 1    | 2026/04/13 12:26:32 | log4j:ERROR Failed to flush writer,
+INFO   | jvm 1    | 2026/04/13 12:26:32 | java.io.IOException: Insufficient system resources exist to complete the requested service
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at java.io.FileOutputStream.writeBytes(Native Method)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at java.io.FileOutputStream.write(Unknown Source)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at sun.nio.cs.StreamEncoder.writeBytes(Unknown Source)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at sun.nio.cs.StreamEncoder.implFlushBuffer(Unknown Source)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at sun.nio.cs.StreamEncoder.implFlush(Unknown Source)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at sun.nio.cs.StreamEncoder.flush(Unknown Source)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at java.io.OutputStreamWriter.flush(Unknown Source)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at org.apache.log4j.helpers.QuietWriter.flush(QuietWriter.java:54)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at org.apache.log4j.WriterAppender.subAppend(WriterAppender.java:302)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at org.apache.log4j.RollingFileAppender.subAppend(RollingFileAppender.java:246)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at org.apache.log4j.WriterAppender.append(WriterAppender.java:147)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at org.apache.log4j.AppenderSkeleton.doAppend(AppenderSkeleton.java:228)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at org.apache.log4j.helpers.AppenderAttachableImpl.appendLoopOnAppenders(AppenderAttachableImpl.java:56)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at org.apache.log4j.Category.callAppenders(Category.java:194)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at org.apache.log4j.Category.forcedLog(Category.java:364)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at org.apache.log4j.Category.log(Category.java:771)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at org.slf4j.impl.Reload4jLoggerAdapter.log(Reload4jLoggerAdapter.java:560)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at org.apache.commons.logging.impl.SLF4JLocationAwareLog.info(SLF4JLocationAwareLog.java:164)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at org.springframework.context.support.AbstractApplicationContext.prepareRefresh(AbstractApplicationContext.java:583)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:511)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at org.apache.xbean.spring.context.ResourceXmlApplicationContext.<init>(ResourceXmlApplicationContext.java:64)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at org.apache.xbean.spring.context.ResourceXmlApplicationContext.<init>(ResourceXmlApplicationContext.java:52)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at org.apache.activemq.xbean.XBeanBrokerFactory$1.<init>(XBeanBrokerFactory.java:104)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at org.apache.activemq.xbean.XBeanBrokerFactory.createApplicationContext(XBeanBrokerFactory.java:104)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at org.apache.activemq.xbean.XBeanBrokerFactory.createBroker(XBeanBrokerFactory.java:67)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at org.apache.activemq.broker.BrokerFactory.createBroker(BrokerFactory.java:71)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at org.apache.activemq.broker.BrokerFactory.createBroker(BrokerFactory.java:54)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at org.apache.activemq.console.command.StartCommand.runTask(StartCommand.java:87)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at org.apache.activemq.console.command.AbstractCommand.execute(AbstractCommand.java:63)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at org.apache.activemq.console.command.ShellCommand.runTask(ShellCommand.java:154)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at org.apache.activemq.console.command.AbstractCommand.execute(AbstractCommand.java:63)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at org.apache.activemq.console.command.ShellCommand.main(ShellCommand.java:104)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at sun.reflect.NativeMethodAccessorImpl.invoke(Unknown Source)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at sun.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at java.lang.reflect.Method.invoke(Unknown Source)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at org.apache.activemq.console.Main.runTaskClass(Main.java:262)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at org.apache.activemq.console.Main.main(Main.java:115)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at sun.reflect.NativeMethodAccessorImpl.invoke(Unknown Source)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at sun.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at java.lang.reflect.Method.invoke(Unknown Source)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at org.tanukisoftware.wrapper.WrapperSimpleApp.run(WrapperSimpleApp.java:240)
+INFO   | jvm 1    | 2026/04/13 12:26:32 | 	at java.lang.Thread.run(Unknown Source)
+INFO   | jvm 1    | 2026/04/13 12:26:33 |  INFO | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\Users\1634894116C\OneDrive - United States Air Force\Documents\CAL_benchmark\Transport_Layer_Benchmarks\lib\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb]
+INFO   | jvm 1    | 2026/04/13 12:26:34 |  INFO | KahaDB is version 7
+INFO   | jvm 1    | 2026/04/13 12:26:34 |  INFO | PListStore:[C:\Users\1634894116C\OneDrive - United States Air Force\Documents\CAL_benchmark\Transport_Layer_Benchmarks\lib\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started
+INFO   | jvm 1    | 2026/04/13 12:26:34 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKW-00657530-63326-1776101194388-0:1) is starting
+INFO   | jvm 1    | 2026/04/13 12:26:34 |  INFO | Listening for connections at: tcp://WWYKW-00657530:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2026/04/13 12:26:34 |  INFO | Connector openwire started
+INFO   | jvm 1    | 2026/04/13 12:26:34 |  INFO | Listening for connections at: amqp://WWYKW-00657530:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2026/04/13 12:26:34 |  INFO | Connector amqp started
+INFO   | jvm 1    | 2026/04/13 12:26:34 |  INFO | Listening for connections at: stomp://WWYKW-00657530:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2026/04/13 12:26:34 |  INFO | Connector stomp started
+INFO   | jvm 1    | 2026/04/13 12:26:34 |  INFO | Listening for connections at: mqtt://WWYKW-00657530:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2026/04/13 12:26:34 |  INFO | Connector mqtt started
+INFO   | jvm 1    | 2026/04/13 12:26:34 |  INFO | Starting Jetty server
+INFO   | jvm 1    | 2026/04/13 12:26:34 |  INFO | Creating Jetty connector
+INFO   | jvm 1    | 2026/04/13 12:26:34 |  WARN | ServletContext@o.e.j.s.ServletContextHandler@595c204a{/,null,STARTING} has uncovered http methods for path: /
+INFO   | jvm 1    | 2026/04/13 12:26:34 |  INFO | Listening for connections at ws://WWYKW-00657530:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+INFO   | jvm 1    | 2026/04/13 12:26:34 |  INFO | Connector ws started
+INFO   | jvm 1    | 2026/04/13 12:26:34 |  INFO | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKW-00657530-63326-1776101194388-0:1) started
+INFO   | jvm 1    | 2026/04/13 12:26:34 |  INFO | For help or more information please see: http://activemq.apache.org
+INFO   | jvm 1    | 2026/04/13 12:26:35 |  INFO | ActiveMQ WebConsole available at http://127.0.0.1:8161/
+INFO   | jvm 1    | 2026/04/13 12:26:35 |  INFO | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/

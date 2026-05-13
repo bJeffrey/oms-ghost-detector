@@ -1,0 +1,610 @@
+2024-07-30 08:49:16,964 | INFO  | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@72055458: startup date [Tue Jul 30 08:49:16 CDT 2024]; root of context hierarchy | org.apache.activemq.xbean.XBeanBrokerFactory$1 | WrapperSimpleAppMain
+2024-07-30 08:49:17,738 | INFO  | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb] | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-30 08:49:17,866 | INFO  | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started | org.apache.activemq.store.kahadb.plist.PListStoreImpl | WrapperSimpleAppMain
+2024-07-30 08:49:17,990 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-58549-1722347357866-0:1) is starting | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-30 08:49:18,007 | INFO  | Listening for connections at: tcp://WWYKL-K40100BY:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-30 08:49:18,007 | INFO  | Connector openwire started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 08:49:18,012 | INFO  | Listening for connections at: amqp://WWYKL-K40100BY:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-30 08:49:18,012 | INFO  | Connector amqp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 08:49:18,012 | INFO  | Listening for connections at: stomp://WWYKL-K40100BY:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-30 08:49:18,022 | INFO  | Connector stomp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 08:49:18,023 | INFO  | Listening for connections at: mqtt://WWYKL-K40100BY:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-30 08:49:18,027 | INFO  | Connector mqtt started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 08:49:18,027 | INFO  | Starting Jetty server | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2024-07-30 08:49:18,085 | INFO  | Creating Jetty connector | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2024-07-30 08:49:18,132 | WARN  | ServletContext@o.e.j.s.ServletContextHandler@56b2a34c{/,null,STARTING} has uncovered http methods for path: / | org.eclipse.jetty.security.SecurityHandler | WrapperSimpleAppMain
+2024-07-30 08:49:18,181 | INFO  | Listening for connections at ws://WWYKL-K40100BY:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.ws.WSTransportServer | WrapperSimpleAppMain
+2024-07-30 08:49:18,181 | INFO  | Connector ws started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 08:49:18,181 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-58549-1722347357866-0:1) started | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-30 08:49:18,181 | INFO  | For help or more information please see: http://activemq.apache.org | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-30 08:49:18,694 | INFO  | ActiveMQ WebConsole available at http://127.0.0.1:8161/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2024-07-30 08:49:18,694 | INFO  | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2024-07-30 08:49:57,636 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-58549-1722347357866-0:1) is shutting down | org.apache.activemq.broker.BrokerService | ActiveMQ ShutdownHook
+2024-07-30 08:49:57,640 | INFO  | Connector openwire stopped | org.apache.activemq.broker.TransportConnector | ActiveMQ ShutdownHook
+2024-07-30 08:49:57,641 | INFO  | Connector amqp stopped | org.apache.activemq.broker.TransportConnector | ActiveMQ ShutdownHook
+2024-07-30 08:49:57,642 | INFO  | Connector stomp stopped | org.apache.activemq.broker.TransportConnector | ActiveMQ ShutdownHook
+2024-07-30 08:49:57,642 | INFO  | Connector mqtt stopped | org.apache.activemq.broker.TransportConnector | ActiveMQ ShutdownHook
+2024-07-30 08:49:57,642 | INFO  | socketQueue interrupted - stopping | org.apache.activemq.transport.tcp.TcpTransportServer | ActiveMQ Transport Server Thread Handler: mqtt://0.0.0.0:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+2024-07-30 08:49:57,645 | INFO  | Could not accept connection during shutdown  : null (null) | org.apache.activemq.broker.TransportConnector | ActiveMQ Transport Server Thread Handler: mqtt://0.0.0.0:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+2024-07-30 08:49:57,652 | INFO  | Connector ws stopped | org.apache.activemq.broker.TransportConnector | ActiveMQ ShutdownHook
+2024-07-30 08:49:57,664 | INFO  | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] stopped | org.apache.activemq.store.kahadb.plist.PListStoreImpl | ActiveMQ ShutdownHook
+2024-07-30 08:49:57,665 | INFO  | Stopping async queue tasks | org.apache.activemq.store.kahadb.KahaDBStore | ActiveMQ ShutdownHook
+2024-07-30 08:49:57,666 | INFO  | Stopping async topic tasks | org.apache.activemq.store.kahadb.KahaDBStore | ActiveMQ ShutdownHook
+2024-07-30 08:49:57,667 | INFO  | Stopped KahaDB | org.apache.activemq.store.kahadb.KahaDBStore | ActiveMQ ShutdownHook
+2024-07-30 08:49:57,677 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-58549-1722347357866-0:1) uptime 39.954 seconds | org.apache.activemq.broker.BrokerService | ActiveMQ ShutdownHook
+2024-07-30 08:49:57,678 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-58549-1722347357866-0:1) is shutdown | org.apache.activemq.broker.BrokerService | ActiveMQ ShutdownHook
+2024-07-30 08:49:57,679 | INFO  | Closing org.apache.activemq.xbean.XBeanBrokerFactory$1@72055458: startup date [Tue Jul 30 08:49:16 CDT 2024]; root of context hierarchy | org.apache.activemq.xbean.XBeanBrokerFactory$1 | ActiveMQ ShutdownHook
+2024-07-30 08:50:01,782 | INFO  | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@2c2f2655: startup date [Tue Jul 30 08:50:01 CDT 2024]; root of context hierarchy | org.apache.activemq.xbean.XBeanBrokerFactory$1 | WrapperSimpleAppMain
+2024-07-30 08:50:02,402 | INFO  | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb] | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-30 08:50:02,463 | INFO  | KahaDB is version 7 | org.apache.activemq.store.kahadb.MessageDatabase | WrapperSimpleAppMain
+2024-07-30 08:50:02,485 | INFO  | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started | org.apache.activemq.store.kahadb.plist.PListStoreImpl | WrapperSimpleAppMain
+2024-07-30 08:50:02,616 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-58586-1722347402494-0:1) is starting | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-30 08:50:02,627 | INFO  | Listening for connections at: tcp://WWYKL-K40100BY:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-30 08:50:02,629 | INFO  | Connector openwire started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 08:50:02,632 | INFO  | Listening for connections at: amqp://WWYKL-K40100BY:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-30 08:50:02,634 | INFO  | Connector amqp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 08:50:02,637 | INFO  | Listening for connections at: stomp://WWYKL-K40100BY:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-30 08:50:02,638 | INFO  | Connector stomp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 08:50:02,641 | INFO  | Listening for connections at: mqtt://WWYKL-K40100BY:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-30 08:50:02,642 | INFO  | Connector mqtt started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 08:50:02,645 | INFO  | Starting Jetty server | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2024-07-30 08:50:02,684 | INFO  | Creating Jetty connector | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2024-07-30 08:50:02,722 | WARN  | ServletContext@o.e.j.s.ServletContextHandler@f20d1b5{/,null,STARTING} has uncovered http methods for path: / | org.eclipse.jetty.security.SecurityHandler | WrapperSimpleAppMain
+2024-07-30 08:50:02,759 | INFO  | Listening for connections at ws://WWYKL-K40100BY:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.ws.WSTransportServer | WrapperSimpleAppMain
+2024-07-30 08:50:02,759 | INFO  | Connector ws started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 08:50:02,759 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-58586-1722347402494-0:1) started | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-30 08:50:02,759 | INFO  | For help or more information please see: http://activemq.apache.org | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-30 08:50:03,152 | INFO  | ActiveMQ WebConsole available at http://127.0.0.1:8161/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2024-07-30 08:50:03,152 | INFO  | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2024-07-30 12:33:57,173 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-58586-1722347402494-0:1) is shutting down | org.apache.activemq.broker.BrokerService | Thread-21
+2024-07-30 12:33:57,176 | INFO  | Connector openwire stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-07-30 12:33:57,178 | INFO  | Connector amqp stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-07-30 12:33:57,178 | INFO  | Connector stomp stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-07-30 12:33:57,178 | INFO  | Connector mqtt stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-07-30 12:33:57,189 | INFO  | Connector ws stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-07-30 12:33:57,191 | INFO  | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] stopped | org.apache.activemq.store.kahadb.plist.PListStoreImpl | Thread-21
+2024-07-30 12:33:57,191 | INFO  | Stopping async queue tasks | org.apache.activemq.store.kahadb.KahaDBStore | Thread-21
+2024-07-30 12:33:57,191 | INFO  | Stopping async topic tasks | org.apache.activemq.store.kahadb.KahaDBStore | Thread-21
+2024-07-30 12:33:57,191 | INFO  | Stopped KahaDB | org.apache.activemq.store.kahadb.KahaDBStore | Thread-21
+2024-07-30 12:33:57,199 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-58586-1722347402494-0:1) uptime 3 hours 43 minutes | org.apache.activemq.broker.BrokerService | Thread-21
+2024-07-30 12:33:57,199 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-58586-1722347402494-0:1) is shutdown | org.apache.activemq.broker.BrokerService | Thread-21
+2024-07-30 12:33:57,199 | INFO  | Closing org.apache.activemq.xbean.XBeanBrokerFactory$1@2c2f2655: startup date [Tue Jul 30 08:50:01 CDT 2024]; root of context hierarchy | org.apache.activemq.xbean.XBeanBrokerFactory$1 | Thread-21
+2024-07-30 12:38:31,039 | INFO  | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@43451284: startup date [Tue Jul 30 12:38:31 CDT 2024]; root of context hierarchy | org.apache.activemq.xbean.XBeanBrokerFactory$1 | WrapperSimpleAppMain
+2024-07-30 12:38:31,668 | INFO  | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb] | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-30 12:38:31,725 | INFO  | KahaDB is version 7 | org.apache.activemq.store.kahadb.MessageDatabase | WrapperSimpleAppMain
+2024-07-30 12:38:31,745 | INFO  | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started | org.apache.activemq.store.kahadb.plist.PListStoreImpl | WrapperSimpleAppMain
+2024-07-30 12:38:31,880 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-51328-1722361111755-0:1) is starting | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-30 12:38:31,893 | INFO  | Listening for connections at: tcp://WWYKL-K40100BY:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-30 12:38:31,894 | INFO  | Connector openwire started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 12:38:31,897 | INFO  | Listening for connections at: amqp://WWYKL-K40100BY:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-30 12:38:31,899 | INFO  | Connector amqp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 12:38:31,902 | INFO  | Listening for connections at: stomp://WWYKL-K40100BY:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-30 12:38:31,903 | INFO  | Connector stomp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 12:38:31,906 | INFO  | Listening for connections at: mqtt://WWYKL-K40100BY:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-30 12:38:31,907 | INFO  | Connector mqtt started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 12:38:31,910 | INFO  | Starting Jetty server | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2024-07-30 12:38:31,957 | INFO  | Creating Jetty connector | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2024-07-30 12:38:31,996 | WARN  | ServletContext@o.e.j.s.ServletContextHandler@33b85c{/,null,STARTING} has uncovered http methods for path: / | org.eclipse.jetty.security.SecurityHandler | WrapperSimpleAppMain
+2024-07-30 12:38:32,035 | INFO  | Listening for connections at ws://WWYKL-K40100BY:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.ws.WSTransportServer | WrapperSimpleAppMain
+2024-07-30 12:38:32,036 | INFO  | Connector ws started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 12:38:32,037 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-51328-1722361111755-0:1) started | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-30 12:38:32,037 | INFO  | For help or more information please see: http://activemq.apache.org | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-30 12:38:32,461 | INFO  | ActiveMQ WebConsole available at http://127.0.0.1:8161/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2024-07-30 12:38:32,462 | INFO  | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2024-07-30 12:47:07,730 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-51328-1722361111755-0:1) is shutting down | org.apache.activemq.broker.BrokerService | Thread-21
+2024-07-30 12:47:07,732 | INFO  | Connector openwire stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-07-30 12:47:07,733 | INFO  | Connector amqp stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-07-30 12:47:07,734 | INFO  | Connector stomp stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-07-30 12:47:07,735 | INFO  | Connector mqtt stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-07-30 12:47:07,744 | INFO  | Connector ws stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-07-30 12:47:07,746 | INFO  | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] stopped | org.apache.activemq.store.kahadb.plist.PListStoreImpl | Thread-21
+2024-07-30 12:47:07,747 | INFO  | Stopping async queue tasks | org.apache.activemq.store.kahadb.KahaDBStore | Thread-21
+2024-07-30 12:47:07,748 | INFO  | Stopping async topic tasks | org.apache.activemq.store.kahadb.KahaDBStore | Thread-21
+2024-07-30 12:47:07,748 | INFO  | Stopped KahaDB | org.apache.activemq.store.kahadb.KahaDBStore | Thread-21
+2024-07-30 12:47:07,759 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-51328-1722361111755-0:1) uptime 8 minutes | org.apache.activemq.broker.BrokerService | Thread-21
+2024-07-30 12:47:07,759 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-51328-1722361111755-0:1) is shutdown | org.apache.activemq.broker.BrokerService | Thread-21
+2024-07-30 12:47:07,760 | INFO  | Closing org.apache.activemq.xbean.XBeanBrokerFactory$1@43451284: startup date [Tue Jul 30 12:38:31 CDT 2024]; root of context hierarchy | org.apache.activemq.xbean.XBeanBrokerFactory$1 | Thread-21
+2024-07-30 12:48:14,107 | INFO  | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@2c2f2655: startup date [Tue Jul 30 12:48:14 CDT 2024]; root of context hierarchy | org.apache.activemq.xbean.XBeanBrokerFactory$1 | WrapperSimpleAppMain
+2024-07-30 12:48:14,753 | INFO  | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb] | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-30 12:48:14,807 | INFO  | KahaDB is version 7 | org.apache.activemq.store.kahadb.MessageDatabase | WrapperSimpleAppMain
+2024-07-30 12:48:14,827 | INFO  | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started | org.apache.activemq.store.kahadb.plist.PListStoreImpl | WrapperSimpleAppMain
+2024-07-30 12:48:14,958 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-59800-1722361694831-0:1) is starting | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-30 12:48:14,974 | INFO  | Listening for connections at: tcp://WWYKL-K40100BY:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-30 12:48:14,974 | INFO  | Connector openwire started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 12:48:14,982 | INFO  | Listening for connections at: amqp://WWYKL-K40100BY:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-30 12:48:14,983 | INFO  | Connector amqp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 12:48:14,989 | INFO  | Listening for connections at: stomp://WWYKL-K40100BY:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-30 12:48:14,989 | INFO  | Connector stomp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 12:48:14,992 | INFO  | Listening for connections at: mqtt://WWYKL-K40100BY:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-30 12:48:14,992 | INFO  | Connector mqtt started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 12:48:14,997 | INFO  | Starting Jetty server | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2024-07-30 12:48:15,037 | INFO  | Creating Jetty connector | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2024-07-30 12:48:15,069 | WARN  | ServletContext@o.e.j.s.ServletContextHandler@f20d1b5{/,null,STARTING} has uncovered http methods for path: / | org.eclipse.jetty.security.SecurityHandler | WrapperSimpleAppMain
+2024-07-30 12:48:15,116 | INFO  | Listening for connections at ws://WWYKL-K40100BY:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.ws.WSTransportServer | WrapperSimpleAppMain
+2024-07-30 12:48:15,118 | INFO  | Connector ws started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 12:48:15,118 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-59800-1722361694831-0:1) started | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-30 12:48:15,118 | INFO  | For help or more information please see: http://activemq.apache.org | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-30 12:48:15,543 | INFO  | ActiveMQ WebConsole available at http://127.0.0.1:8161/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2024-07-30 12:48:15,543 | INFO  | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2024-07-30 12:53:41,338 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-59800-1722361694831-0:1) is shutting down | org.apache.activemq.broker.BrokerService | Thread-21
+2024-07-30 12:53:41,342 | INFO  | Connector openwire stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-07-30 12:53:41,343 | INFO  | Connector amqp stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-07-30 12:53:41,344 | INFO  | Connector stomp stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-07-30 12:53:41,344 | INFO  | Connector mqtt stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-07-30 12:53:41,355 | INFO  | Connector ws stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-07-30 12:53:41,358 | INFO  | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] stopped | org.apache.activemq.store.kahadb.plist.PListStoreImpl | Thread-21
+2024-07-30 12:53:41,358 | INFO  | Stopping async queue tasks | org.apache.activemq.store.kahadb.KahaDBStore | Thread-21
+2024-07-30 12:53:41,359 | INFO  | Stopping async topic tasks | org.apache.activemq.store.kahadb.KahaDBStore | Thread-21
+2024-07-30 12:53:41,360 | INFO  | Stopped KahaDB | org.apache.activemq.store.kahadb.KahaDBStore | Thread-21
+2024-07-30 12:53:41,368 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-59800-1722361694831-0:1) uptime 5 minutes | org.apache.activemq.broker.BrokerService | Thread-21
+2024-07-30 12:53:41,369 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-59800-1722361694831-0:1) is shutdown | org.apache.activemq.broker.BrokerService | Thread-21
+2024-07-30 12:53:41,371 | INFO  | Closing org.apache.activemq.xbean.XBeanBrokerFactory$1@2c2f2655: startup date [Tue Jul 30 12:48:14 CDT 2024]; root of context hierarchy | org.apache.activemq.xbean.XBeanBrokerFactory$1 | Thread-21
+2024-07-30 12:56:04,060 | INFO  | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@2c2f2655: startup date [Tue Jul 30 12:56:04 CDT 2024]; root of context hierarchy | org.apache.activemq.xbean.XBeanBrokerFactory$1 | WrapperSimpleAppMain
+2024-07-30 12:56:04,688 | INFO  | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb] | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-30 12:56:04,738 | INFO  | KahaDB is version 7 | org.apache.activemq.store.kahadb.MessageDatabase | WrapperSimpleAppMain
+2024-07-30 12:56:04,770 | INFO  | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started | org.apache.activemq.store.kahadb.plist.PListStoreImpl | WrapperSimpleAppMain
+2024-07-30 12:56:04,894 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-60054-1722362164778-0:1) is starting | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-30 12:56:04,894 | INFO  | Listening for connections at: tcp://WWYKL-K40100BY:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-30 12:56:04,894 | INFO  | Connector openwire started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 12:56:04,910 | INFO  | Listening for connections at: amqp://WWYKL-K40100BY:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-30 12:56:04,910 | INFO  | Connector amqp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 12:56:04,910 | INFO  | Listening for connections at: stomp://WWYKL-K40100BY:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-30 12:56:04,910 | INFO  | Connector stomp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 12:56:04,910 | INFO  | Listening for connections at: mqtt://WWYKL-K40100BY:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-30 12:56:04,910 | INFO  | Connector mqtt started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 12:56:04,910 | INFO  | Starting Jetty server | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2024-07-30 12:56:04,957 | INFO  | Creating Jetty connector | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2024-07-30 12:56:04,993 | WARN  | ServletContext@o.e.j.s.ServletContextHandler@f20d1b5{/,null,STARTING} has uncovered http methods for path: / | org.eclipse.jetty.security.SecurityHandler | WrapperSimpleAppMain
+2024-07-30 12:56:05,034 | INFO  | Listening for connections at ws://WWYKL-K40100BY:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.ws.WSTransportServer | WrapperSimpleAppMain
+2024-07-30 12:56:05,034 | INFO  | Connector ws started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 12:56:05,034 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-60054-1722362164778-0:1) started | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-30 12:56:05,036 | INFO  | For help or more information please see: http://activemq.apache.org | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-30 12:56:05,446 | INFO  | ActiveMQ WebConsole available at http://127.0.0.1:8161/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2024-07-30 12:56:05,446 | INFO  | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2024-07-30 13:04:57,220 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-60054-1722362164778-0:1) is shutting down | org.apache.activemq.broker.BrokerService | ActiveMQ ShutdownHook
+2024-07-30 13:04:57,220 | INFO  | Connector openwire stopped | org.apache.activemq.broker.TransportConnector | ActiveMQ ShutdownHook
+2024-07-30 13:04:57,220 | INFO  | Connector amqp stopped | org.apache.activemq.broker.TransportConnector | ActiveMQ ShutdownHook
+2024-07-30 13:04:57,220 | INFO  | Connector stomp stopped | org.apache.activemq.broker.TransportConnector | ActiveMQ ShutdownHook
+2024-07-30 13:04:57,220 | INFO  | Connector mqtt stopped | org.apache.activemq.broker.TransportConnector | ActiveMQ ShutdownHook
+2024-07-30 13:04:57,235 | INFO  | Connector ws stopped | org.apache.activemq.broker.TransportConnector | ActiveMQ ShutdownHook
+2024-07-30 13:04:57,238 | INFO  | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] stopped | org.apache.activemq.store.kahadb.plist.PListStoreImpl | ActiveMQ ShutdownHook
+2024-07-30 13:04:57,239 | INFO  | Stopping async queue tasks | org.apache.activemq.store.kahadb.KahaDBStore | ActiveMQ ShutdownHook
+2024-07-30 13:04:57,239 | INFO  | Stopping async topic tasks | org.apache.activemq.store.kahadb.KahaDBStore | ActiveMQ ShutdownHook
+2024-07-30 13:04:57,240 | INFO  | Stopped KahaDB | org.apache.activemq.store.kahadb.KahaDBStore | ActiveMQ ShutdownHook
+2024-07-30 13:04:57,249 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-60054-1722362164778-0:1) uptime 8 minutes | org.apache.activemq.broker.BrokerService | ActiveMQ ShutdownHook
+2024-07-30 13:04:57,249 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-60054-1722362164778-0:1) is shutdown | org.apache.activemq.broker.BrokerService | ActiveMQ ShutdownHook
+2024-07-30 13:04:57,251 | INFO  | Closing org.apache.activemq.xbean.XBeanBrokerFactory$1@2c2f2655: startup date [Tue Jul 30 12:56:04 CDT 2024]; root of context hierarchy | org.apache.activemq.xbean.XBeanBrokerFactory$1 | ActiveMQ ShutdownHook
+2024-07-30 13:10:15,631 | INFO  | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@4cdec994: startup date [Tue Jul 30 13:10:15 CDT 2024]; root of context hierarchy | org.apache.activemq.xbean.XBeanBrokerFactory$1 | WrapperSimpleAppMain
+2024-07-30 13:10:16,271 | INFO  | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb] | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-30 13:10:16,324 | INFO  | KahaDB is version 7 | org.apache.activemq.store.kahadb.MessageDatabase | WrapperSimpleAppMain
+2024-07-30 13:10:16,348 | INFO  | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started | org.apache.activemq.store.kahadb.plist.PListStoreImpl | WrapperSimpleAppMain
+2024-07-30 13:10:16,480 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-49706-1722363016355-0:1) is starting | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-30 13:10:16,492 | INFO  | Listening for connections at: tcp://WWYKL-K40100BY:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-30 13:10:16,500 | INFO  | Connector openwire started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 13:10:16,502 | INFO  | Listening for connections at: amqp://WWYKL-K40100BY:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-30 13:10:16,502 | INFO  | Connector amqp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 13:10:16,502 | INFO  | Listening for connections at: stomp://WWYKL-K40100BY:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-30 13:10:16,502 | INFO  | Connector stomp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 13:10:16,514 | INFO  | Listening for connections at: mqtt://WWYKL-K40100BY:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-30 13:10:16,514 | INFO  | Connector mqtt started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 13:10:16,518 | INFO  | Starting Jetty server | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2024-07-30 13:10:16,557 | INFO  | Creating Jetty connector | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2024-07-30 13:10:16,596 | WARN  | ServletContext@o.e.j.s.ServletContextHandler@7eb9c4a6{/,null,STARTING} has uncovered http methods for path: / | org.eclipse.jetty.security.SecurityHandler | WrapperSimpleAppMain
+2024-07-30 13:10:16,628 | INFO  | Listening for connections at ws://WWYKL-K40100BY:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.ws.WSTransportServer | WrapperSimpleAppMain
+2024-07-30 13:10:16,628 | INFO  | Connector ws started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 13:10:16,628 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-49706-1722363016355-0:1) started | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-30 13:10:16,628 | INFO  | For help or more information please see: http://activemq.apache.org | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-30 13:10:17,071 | INFO  | ActiveMQ WebConsole available at http://127.0.0.1:8161/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2024-07-30 13:10:17,072 | INFO  | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2024-07-30 13:24:20,262 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-49706-1722363016355-0:1) is shutting down | org.apache.activemq.broker.BrokerService | Thread-21
+2024-07-30 13:24:20,264 | INFO  | Connector openwire stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-07-30 13:24:20,265 | INFO  | Connector amqp stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-07-30 13:24:20,266 | INFO  | Connector stomp stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-07-30 13:24:20,267 | INFO  | Connector mqtt stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-07-30 13:24:20,276 | INFO  | Connector ws stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-07-30 13:24:20,279 | INFO  | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] stopped | org.apache.activemq.store.kahadb.plist.PListStoreImpl | Thread-21
+2024-07-30 13:24:20,279 | INFO  | Stopping async queue tasks | org.apache.activemq.store.kahadb.KahaDBStore | Thread-21
+2024-07-30 13:24:20,280 | INFO  | Stopping async topic tasks | org.apache.activemq.store.kahadb.KahaDBStore | Thread-21
+2024-07-30 13:24:20,281 | INFO  | Stopped KahaDB | org.apache.activemq.store.kahadb.KahaDBStore | Thread-21
+2024-07-30 13:24:20,289 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-49706-1722363016355-0:1) uptime 14 minutes | org.apache.activemq.broker.BrokerService | Thread-21
+2024-07-30 13:24:20,289 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-49706-1722363016355-0:1) is shutdown | org.apache.activemq.broker.BrokerService | Thread-21
+2024-07-30 13:24:20,290 | INFO  | Closing org.apache.activemq.xbean.XBeanBrokerFactory$1@4cdec994: startup date [Tue Jul 30 13:10:15 CDT 2024]; root of context hierarchy | org.apache.activemq.xbean.XBeanBrokerFactory$1 | Thread-21
+2024-07-30 13:24:36,683 | INFO  | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@43451284: startup date [Tue Jul 30 13:24:36 CDT 2024]; root of context hierarchy | org.apache.activemq.xbean.XBeanBrokerFactory$1 | WrapperSimpleAppMain
+2024-07-30 13:24:37,361 | INFO  | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb] | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-30 13:24:37,421 | INFO  | KahaDB is version 7 | org.apache.activemq.store.kahadb.MessageDatabase | WrapperSimpleAppMain
+2024-07-30 13:24:37,437 | INFO  | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started | org.apache.activemq.store.kahadb.plist.PListStoreImpl | WrapperSimpleAppMain
+2024-07-30 13:24:37,549 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-50115-1722363877442-0:1) is starting | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-30 13:24:37,563 | INFO  | Listening for connections at: tcp://WWYKL-K40100BY:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-30 13:24:37,563 | INFO  | Connector openwire started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 13:24:37,579 | INFO  | Listening for connections at: amqp://WWYKL-K40100BY:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-30 13:24:37,579 | INFO  | Connector amqp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 13:24:37,579 | INFO  | Listening for connections at: stomp://WWYKL-K40100BY:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-30 13:24:37,579 | INFO  | Connector stomp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 13:24:37,579 | INFO  | Listening for connections at: mqtt://WWYKL-K40100BY:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-30 13:24:37,579 | INFO  | Connector mqtt started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 13:24:37,594 | INFO  | Starting Jetty server | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2024-07-30 13:24:37,642 | INFO  | Creating Jetty connector | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2024-07-30 13:24:37,682 | WARN  | ServletContext@o.e.j.s.ServletContextHandler@33b85c{/,null,STARTING} has uncovered http methods for path: / | org.eclipse.jetty.security.SecurityHandler | WrapperSimpleAppMain
+2024-07-30 13:24:37,720 | INFO  | Listening for connections at ws://WWYKL-K40100BY:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.ws.WSTransportServer | WrapperSimpleAppMain
+2024-07-30 13:24:37,721 | INFO  | Connector ws started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-30 13:24:37,722 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-50115-1722363877442-0:1) started | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-30 13:24:37,722 | INFO  | For help or more information please see: http://activemq.apache.org | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-30 13:24:38,129 | INFO  | ActiveMQ WebConsole available at http://127.0.0.1:8161/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2024-07-30 13:24:38,130 | INFO  | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2024-07-30 13:35:17,291 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-50115-1722363877442-0:1) is shutting down | org.apache.activemq.broker.BrokerService | ActiveMQ ShutdownHook
+2024-07-30 13:35:17,294 | INFO  | Connector openwire stopped | org.apache.activemq.broker.TransportConnector | ActiveMQ ShutdownHook
+2024-07-30 13:35:17,295 | INFO  | Connector amqp stopped | org.apache.activemq.broker.TransportConnector | ActiveMQ ShutdownHook
+2024-07-30 13:35:17,296 | INFO  | Connector stomp stopped | org.apache.activemq.broker.TransportConnector | ActiveMQ ShutdownHook
+2024-07-30 13:35:17,297 | INFO  | Connector mqtt stopped | org.apache.activemq.broker.TransportConnector | ActiveMQ ShutdownHook
+2024-07-30 13:35:17,304 | INFO  | Connector ws stopped | org.apache.activemq.broker.TransportConnector | ActiveMQ ShutdownHook
+2024-07-30 13:35:17,309 | INFO  | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] stopped | org.apache.activemq.store.kahadb.plist.PListStoreImpl | ActiveMQ ShutdownHook
+2024-07-30 13:35:17,309 | INFO  | Stopping async queue tasks | org.apache.activemq.store.kahadb.KahaDBStore | ActiveMQ ShutdownHook
+2024-07-30 13:35:17,310 | INFO  | Stopping async topic tasks | org.apache.activemq.store.kahadb.KahaDBStore | ActiveMQ ShutdownHook
+2024-07-30 13:35:17,310 | INFO  | Stopped KahaDB | org.apache.activemq.store.kahadb.KahaDBStore | ActiveMQ ShutdownHook
+2024-07-30 13:35:17,322 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-50115-1722363877442-0:1) uptime 10 minutes | org.apache.activemq.broker.BrokerService | ActiveMQ ShutdownHook
+2024-07-30 13:35:17,323 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-50115-1722363877442-0:1) is shutdown | org.apache.activemq.broker.BrokerService | ActiveMQ ShutdownHook
+2024-07-30 13:35:17,324 | INFO  | Closing org.apache.activemq.xbean.XBeanBrokerFactory$1@43451284: startup date [Tue Jul 30 13:24:36 CDT 2024]; root of context hierarchy | org.apache.activemq.xbean.XBeanBrokerFactory$1 | ActiveMQ ShutdownHook
+2024-07-31 09:12:44,908 | INFO  | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@38ba038a: startup date [Wed Jul 31 09:12:44 CDT 2024]; root of context hierarchy | org.apache.activemq.xbean.XBeanBrokerFactory$1 | WrapperSimpleAppMain
+2024-07-31 09:12:45,615 | INFO  | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb] | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-31 09:12:45,680 | INFO  | KahaDB is version 7 | org.apache.activemq.store.kahadb.MessageDatabase | WrapperSimpleAppMain
+2024-07-31 09:12:45,723 | INFO  | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started | org.apache.activemq.store.kahadb.plist.PListStoreImpl | WrapperSimpleAppMain
+2024-07-31 09:12:45,868 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-59869-1722435165736-0:1) is starting | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-31 09:12:45,936 | INFO  | Listening for connections at: tcp://WWYKL-K40100BY:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-31 09:12:45,937 | INFO  | Connector openwire started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-31 09:12:45,938 | INFO  | Listening for connections at: amqp://WWYKL-K40100BY:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-31 09:12:45,943 | INFO  | Connector amqp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-31 09:12:45,945 | INFO  | Listening for connections at: stomp://WWYKL-K40100BY:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-31 09:12:45,945 | INFO  | Connector stomp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-31 09:12:45,945 | INFO  | Listening for connections at: mqtt://WWYKL-K40100BY:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-31 09:12:45,945 | INFO  | Connector mqtt started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-31 09:12:45,961 | INFO  | Starting Jetty server | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2024-07-31 09:12:46,010 | INFO  | Creating Jetty connector | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2024-07-31 09:12:46,054 | WARN  | ServletContext@o.e.j.s.ServletContextHandler@1dae5052{/,null,STARTING} has uncovered http methods for path: / | org.eclipse.jetty.security.SecurityHandler | WrapperSimpleAppMain
+2024-07-31 09:12:46,121 | INFO  | Listening for connections at ws://WWYKL-K40100BY:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.ws.WSTransportServer | WrapperSimpleAppMain
+2024-07-31 09:12:46,121 | INFO  | Connector ws started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-31 09:12:46,121 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-59869-1722435165736-0:1) started | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-31 09:12:46,121 | INFO  | For help or more information please see: http://activemq.apache.org | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-31 09:12:46,591 | INFO  | ActiveMQ WebConsole available at http://127.0.0.1:8161/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2024-07-31 09:12:46,591 | INFO  | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2024-07-31 09:14:24,295 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-59869-1722435165736-0:1) is shutting down | org.apache.activemq.broker.BrokerService | Thread-21
+2024-07-31 09:14:24,299 | INFO  | Connector openwire stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-07-31 09:14:24,302 | INFO  | Connector amqp stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-07-31 09:14:24,303 | INFO  | Connector stomp stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-07-31 09:14:24,303 | INFO  | Connector mqtt stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-07-31 09:14:24,311 | INFO  | Connector ws stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-07-31 09:14:24,316 | INFO  | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] stopped | org.apache.activemq.store.kahadb.plist.PListStoreImpl | Thread-21
+2024-07-31 09:14:24,316 | INFO  | Stopping async queue tasks | org.apache.activemq.store.kahadb.KahaDBStore | Thread-21
+2024-07-31 09:14:24,316 | INFO  | Stopping async topic tasks | org.apache.activemq.store.kahadb.KahaDBStore | Thread-21
+2024-07-31 09:14:24,316 | INFO  | Stopped KahaDB | org.apache.activemq.store.kahadb.KahaDBStore | Thread-21
+2024-07-31 09:14:24,328 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-59869-1722435165736-0:1) uptime 1 minute | org.apache.activemq.broker.BrokerService | Thread-21
+2024-07-31 09:14:24,332 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-59869-1722435165736-0:1) is shutdown | org.apache.activemq.broker.BrokerService | Thread-21
+2024-07-31 09:14:24,332 | INFO  | Closing org.apache.activemq.xbean.XBeanBrokerFactory$1@38ba038a: startup date [Wed Jul 31 09:12:44 CDT 2024]; root of context hierarchy | org.apache.activemq.xbean.XBeanBrokerFactory$1 | Thread-21
+2024-07-31 09:17:33,474 | INFO  | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@4ad5df09: startup date [Wed Jul 31 09:17:33 CDT 2024]; root of context hierarchy | org.apache.activemq.xbean.XBeanBrokerFactory$1 | WrapperSimpleAppMain
+2024-07-31 09:17:34,099 | INFO  | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb] | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-31 09:17:34,163 | INFO  | KahaDB is version 7 | org.apache.activemq.store.kahadb.MessageDatabase | WrapperSimpleAppMain
+2024-07-31 09:17:34,191 | INFO  | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started | org.apache.activemq.store.kahadb.plist.PListStoreImpl | WrapperSimpleAppMain
+2024-07-31 09:17:34,323 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-50725-1722435454198-0:1) is starting | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-31 09:17:34,377 | INFO  | Listening for connections at: tcp://WWYKL-K40100BY:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-31 09:17:34,383 | INFO  | Connector openwire started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-31 09:17:34,386 | INFO  | Listening for connections at: amqp://WWYKL-K40100BY:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-31 09:17:34,386 | INFO  | Connector amqp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-31 09:17:34,390 | INFO  | Listening for connections at: stomp://WWYKL-K40100BY:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-31 09:17:34,392 | INFO  | Connector stomp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-31 09:17:34,393 | INFO  | Listening for connections at: mqtt://WWYKL-K40100BY:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-07-31 09:17:34,396 | INFO  | Connector mqtt started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-31 09:17:34,397 | INFO  | Starting Jetty server | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2024-07-31 09:17:34,439 | INFO  | Creating Jetty connector | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2024-07-31 09:17:34,478 | WARN  | ServletContext@o.e.j.s.ServletContextHandler@15568d0{/,null,STARTING} has uncovered http methods for path: / | org.eclipse.jetty.security.SecurityHandler | WrapperSimpleAppMain
+2024-07-31 09:17:34,528 | INFO  | Listening for connections at ws://WWYKL-K40100BY:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.ws.WSTransportServer | WrapperSimpleAppMain
+2024-07-31 09:17:34,528 | INFO  | Connector ws started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-07-31 09:17:34,528 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-50725-1722435454198-0:1) started | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-31 09:17:34,528 | INFO  | For help or more information please see: http://activemq.apache.org | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-07-31 09:17:35,002 | INFO  | ActiveMQ WebConsole available at http://127.0.0.1:8161/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2024-07-31 09:17:35,002 | INFO  | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2024-07-31 10:10:31,032 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-50725-1722435454198-0:1) is shutting down | org.apache.activemq.broker.BrokerService | ActiveMQ ShutdownHook
+2024-07-31 10:10:31,035 | INFO  | Connector openwire stopped | org.apache.activemq.broker.TransportConnector | ActiveMQ ShutdownHook
+2024-07-31 10:10:31,036 | INFO  | Connector amqp stopped | org.apache.activemq.broker.TransportConnector | ActiveMQ ShutdownHook
+2024-07-31 10:10:31,037 | INFO  | Connector stomp stopped | org.apache.activemq.broker.TransportConnector | ActiveMQ ShutdownHook
+2024-07-31 10:10:31,038 | INFO  | Connector mqtt stopped | org.apache.activemq.broker.TransportConnector | ActiveMQ ShutdownHook
+2024-07-31 10:10:31,046 | INFO  | Connector ws stopped | org.apache.activemq.broker.TransportConnector | ActiveMQ ShutdownHook
+2024-07-31 10:10:31,050 | INFO  | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] stopped | org.apache.activemq.store.kahadb.plist.PListStoreImpl | ActiveMQ ShutdownHook
+2024-07-31 10:10:31,051 | INFO  | Stopping async queue tasks | org.apache.activemq.store.kahadb.KahaDBStore | ActiveMQ ShutdownHook
+2024-07-31 10:10:31,052 | INFO  | Stopping async topic tasks | org.apache.activemq.store.kahadb.KahaDBStore | ActiveMQ ShutdownHook
+2024-07-31 10:10:31,052 | INFO  | Stopped KahaDB | org.apache.activemq.store.kahadb.KahaDBStore | ActiveMQ ShutdownHook
+2024-07-31 10:10:31,061 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-50725-1722435454198-0:1) uptime 52 minutes | org.apache.activemq.broker.BrokerService | ActiveMQ ShutdownHook
+2024-07-31 10:10:31,062 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-50725-1722435454198-0:1) is shutdown | org.apache.activemq.broker.BrokerService | ActiveMQ ShutdownHook
+2024-07-31 10:10:31,063 | INFO  | Closing org.apache.activemq.xbean.XBeanBrokerFactory$1@4ad5df09: startup date [Wed Jul 31 09:17:33 CDT 2024]; root of context hierarchy | org.apache.activemq.xbean.XBeanBrokerFactory$1 | ActiveMQ ShutdownHook
+2024-08-02 13:31:43,086 | INFO  | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@38ba038a: startup date [Fri Aug 02 13:31:43 CDT 2024]; root of context hierarchy | org.apache.activemq.xbean.XBeanBrokerFactory$1 | WrapperSimpleAppMain
+2024-08-02 13:31:43,892 | INFO  | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb] | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-08-02 13:31:43,965 | INFO  | KahaDB is version 7 | org.apache.activemq.store.kahadb.MessageDatabase | WrapperSimpleAppMain
+2024-08-02 13:31:44,003 | INFO  | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started | org.apache.activemq.store.kahadb.plist.PListStoreImpl | WrapperSimpleAppMain
+2024-08-02 13:31:44,136 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-50273-1722623504011-0:1) is starting | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-08-02 13:31:44,207 | INFO  | Listening for connections at: tcp://WWYKL-K40100BY:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-08-02 13:31:44,208 | INFO  | Connector openwire started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-08-02 13:31:44,212 | INFO  | Listening for connections at: amqp://WWYKL-K40100BY:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-08-02 13:31:44,213 | INFO  | Connector amqp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-08-02 13:31:44,216 | INFO  | Listening for connections at: stomp://WWYKL-K40100BY:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-08-02 13:31:44,218 | INFO  | Connector stomp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-08-02 13:31:44,222 | INFO  | Listening for connections at: mqtt://WWYKL-K40100BY:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-08-02 13:31:44,223 | INFO  | Connector mqtt started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-08-02 13:31:44,226 | INFO  | Starting Jetty server | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2024-08-02 13:31:44,277 | INFO  | Creating Jetty connector | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2024-08-02 13:31:44,319 | WARN  | ServletContext@o.e.j.s.ServletContextHandler@1dae5052{/,null,STARTING} has uncovered http methods for path: / | org.eclipse.jetty.security.SecurityHandler | WrapperSimpleAppMain
+2024-08-02 13:31:44,378 | INFO  | Listening for connections at ws://WWYKL-K40100BY:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.ws.WSTransportServer | WrapperSimpleAppMain
+2024-08-02 13:31:44,379 | INFO  | Connector ws started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-08-02 13:31:44,380 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-50273-1722623504011-0:1) started | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-08-02 13:31:44,381 | INFO  | For help or more information please see: http://activemq.apache.org | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-08-02 13:31:44,830 | INFO  | ActiveMQ WebConsole available at http://127.0.0.1:8161/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2024-08-02 13:31:44,830 | INFO  | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2024-08-02 13:59:15,599 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-50273-1722623504011-0:1) is shutting down | org.apache.activemq.broker.BrokerService | Thread-21
+2024-08-02 13:59:15,609 | INFO  | Connector openwire stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-08-02 13:59:15,610 | INFO  | Connector amqp stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-08-02 13:59:15,612 | INFO  | Connector stomp stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-08-02 13:59:15,613 | INFO  | Connector mqtt stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-08-02 13:59:15,624 | INFO  | Connector ws stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-08-02 13:59:15,628 | INFO  | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] stopped | org.apache.activemq.store.kahadb.plist.PListStoreImpl | Thread-21
+2024-08-02 13:59:15,628 | INFO  | Stopping async queue tasks | org.apache.activemq.store.kahadb.KahaDBStore | Thread-21
+2024-08-02 13:59:15,629 | INFO  | Stopping async topic tasks | org.apache.activemq.store.kahadb.KahaDBStore | Thread-21
+2024-08-02 13:59:15,629 | INFO  | Stopped KahaDB | org.apache.activemq.store.kahadb.KahaDBStore | Thread-21
+2024-08-02 13:59:15,642 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-50273-1722623504011-0:1) uptime 27 minutes | org.apache.activemq.broker.BrokerService | Thread-21
+2024-08-02 13:59:15,643 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-50273-1722623504011-0:1) is shutdown | org.apache.activemq.broker.BrokerService | Thread-21
+2024-08-02 13:59:15,644 | INFO  | Closing org.apache.activemq.xbean.XBeanBrokerFactory$1@38ba038a: startup date [Fri Aug 02 13:31:43 CDT 2024]; root of context hierarchy | org.apache.activemq.xbean.XBeanBrokerFactory$1 | Thread-21
+2024-08-02 14:25:10,948 | INFO  | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@2c2f2655: startup date [Fri Aug 02 14:25:10 CDT 2024]; root of context hierarchy | org.apache.activemq.xbean.XBeanBrokerFactory$1 | WrapperSimpleAppMain
+2024-08-02 14:25:11,631 | INFO  | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb] | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-08-02 14:25:11,694 | INFO  | KahaDB is version 7 | org.apache.activemq.store.kahadb.MessageDatabase | WrapperSimpleAppMain
+2024-08-02 14:25:11,725 | INFO  | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started | org.apache.activemq.store.kahadb.plist.PListStoreImpl | WrapperSimpleAppMain
+2024-08-02 14:25:11,856 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-54321-1722626711732-0:1) is starting | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-08-02 14:25:11,921 | INFO  | Listening for connections at: tcp://WWYKL-K40100BY:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-08-02 14:25:11,922 | INFO  | Connector openwire started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-08-02 14:25:11,926 | INFO  | Listening for connections at: amqp://WWYKL-K40100BY:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-08-02 14:25:11,928 | INFO  | Connector amqp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-08-02 14:25:11,932 | INFO  | Listening for connections at: stomp://WWYKL-K40100BY:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-08-02 14:25:11,933 | INFO  | Connector stomp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-08-02 14:25:11,936 | INFO  | Listening for connections at: mqtt://WWYKL-K40100BY:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-08-02 14:25:11,937 | INFO  | Connector mqtt started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-08-02 14:25:11,942 | INFO  | Starting Jetty server | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2024-08-02 14:25:11,980 | INFO  | Creating Jetty connector | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2024-08-02 14:25:12,018 | WARN  | ServletContext@o.e.j.s.ServletContextHandler@557de33a{/,null,STARTING} has uncovered http methods for path: / | org.eclipse.jetty.security.SecurityHandler | WrapperSimpleAppMain
+2024-08-02 14:25:12,065 | INFO  | Listening for connections at ws://WWYKL-K40100BY:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.ws.WSTransportServer | WrapperSimpleAppMain
+2024-08-02 14:25:12,066 | INFO  | Connector ws started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-08-02 14:25:12,067 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-54321-1722626711732-0:1) started | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-08-02 14:25:12,068 | INFO  | For help or more information please see: http://activemq.apache.org | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-08-02 14:25:12,518 | INFO  | ActiveMQ WebConsole available at http://127.0.0.1:8161/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2024-08-02 14:25:12,519 | INFO  | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2024-12-03 08:56:45,662 | INFO  | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@2af7ff67: startup date [Tue Dec 03 08:56:45 CST 2024]; root of context hierarchy | org.apache.activemq.xbean.XBeanBrokerFactory$1 | WrapperSimpleAppMain
+2024-12-03 08:56:46,405 | INFO  | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb] | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-12-03 08:56:46,475 | INFO  | Page File: ..\..\data\kahadb\db.data. Recovering pageFile free list due to prior unclean shutdown.. | org.apache.activemq.store.kahadb.disk.page.PageFile | KahaDB Index Free Page Recovery
+2024-12-03 08:56:46,479 | INFO  | KahaDB is version 7 | org.apache.activemq.store.kahadb.MessageDatabase | WrapperSimpleAppMain
+2024-12-03 08:56:46,496 | INFO  | Page File: ..\..\data\kahadb\db.data. Recovered pageFile free list of size: 0 | org.apache.activemq.store.kahadb.disk.page.PageFile | KahaDB Index Free Page Recovery
+2024-12-03 08:56:46,513 | INFO  | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started | org.apache.activemq.store.kahadb.plist.PListStoreImpl | WrapperSimpleAppMain
+2024-12-03 08:56:46,645 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-59054-1733237806522-0:1) is starting | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-12-03 08:56:46,715 | INFO  | Listening for connections at: tcp://WWYKL-K40100BY:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-12-03 08:56:46,716 | INFO  | Connector openwire started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-12-03 08:56:46,721 | INFO  | Listening for connections at: amqp://WWYKL-K40100BY:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-12-03 08:56:46,722 | INFO  | Connector amqp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-12-03 08:56:46,725 | INFO  | Listening for connections at: stomp://WWYKL-K40100BY:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-12-03 08:56:46,726 | INFO  | Connector stomp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-12-03 08:56:46,729 | INFO  | Listening for connections at: mqtt://WWYKL-K40100BY:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-12-03 08:56:46,730 | INFO  | Connector mqtt started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-12-03 08:56:46,734 | INFO  | Starting Jetty server | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2024-12-03 08:56:46,778 | INFO  | Creating Jetty connector | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2024-12-03 08:56:46,824 | WARN  | ServletContext@o.e.j.s.ServletContextHandler@40347dcf{/,null,STARTING} has uncovered http methods for path: / | org.eclipse.jetty.security.SecurityHandler | WrapperSimpleAppMain
+2024-12-03 08:56:46,881 | INFO  | Listening for connections at ws://WWYKL-K40100BY:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.ws.WSTransportServer | WrapperSimpleAppMain
+2024-12-03 08:56:46,881 | INFO  | Connector ws started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-12-03 08:56:46,882 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-59054-1733237806522-0:1) started | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-12-03 08:56:46,883 | INFO  | For help or more information please see: http://activemq.apache.org | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-12-03 08:56:47,351 | INFO  | ActiveMQ WebConsole available at http://127.0.0.1:8161/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2024-12-03 08:56:47,352 | INFO  | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2024-12-03 09:17:13,549 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-59054-1733237806522-0:1) is shutting down | org.apache.activemq.broker.BrokerService | Thread-21
+2024-12-03 09:17:13,551 | INFO  | Connector openwire stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-12-03 09:17:13,553 | INFO  | Connector amqp stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-12-03 09:17:13,554 | INFO  | Connector stomp stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-12-03 09:17:13,555 | INFO  | Connector mqtt stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-12-03 09:17:13,555 | INFO  | socketQueue interrupted - stopping | org.apache.activemq.transport.tcp.TcpTransportServer | ActiveMQ Transport Server Thread Handler: mqtt://0.0.0.0:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+2024-12-03 09:17:13,558 | INFO  | Could not accept connection during shutdown  : null (null) | org.apache.activemq.broker.TransportConnector | ActiveMQ Transport Server Thread Handler: mqtt://0.0.0.0:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600
+2024-12-03 09:17:13,568 | INFO  | Connector ws stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-12-03 09:17:13,575 | INFO  | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] stopped | org.apache.activemq.store.kahadb.plist.PListStoreImpl | Thread-21
+2024-12-03 09:17:13,577 | INFO  | Stopping async queue tasks | org.apache.activemq.store.kahadb.KahaDBStore | Thread-21
+2024-12-03 09:17:13,577 | INFO  | Stopping async topic tasks | org.apache.activemq.store.kahadb.KahaDBStore | Thread-21
+2024-12-03 09:17:13,578 | INFO  | Stopped KahaDB | org.apache.activemq.store.kahadb.KahaDBStore | Thread-21
+2024-12-03 09:17:13,589 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-59054-1733237806522-0:1) uptime 20 minutes | org.apache.activemq.broker.BrokerService | Thread-21
+2024-12-03 09:17:13,589 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-59054-1733237806522-0:1) is shutdown | org.apache.activemq.broker.BrokerService | Thread-21
+2024-12-03 09:17:13,590 | INFO  | Closing org.apache.activemq.xbean.XBeanBrokerFactory$1@2af7ff67: startup date [Tue Dec 03 08:56:45 CST 2024]; root of context hierarchy | org.apache.activemq.xbean.XBeanBrokerFactory$1 | Thread-21
+2024-12-03 12:27:18,747 | INFO  | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@40b9b785: startup date [Tue Dec 03 12:27:18 CST 2024]; root of context hierarchy | org.apache.activemq.xbean.XBeanBrokerFactory$1 | WrapperSimpleAppMain
+2024-12-03 12:27:19,965 | INFO  | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb] | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-12-03 12:27:20,063 | INFO  | KahaDB is version 7 | org.apache.activemq.store.kahadb.MessageDatabase | WrapperSimpleAppMain
+2024-12-03 12:27:20,118 | INFO  | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started | org.apache.activemq.store.kahadb.plist.PListStoreImpl | WrapperSimpleAppMain
+2024-12-03 12:27:20,251 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-53560-1733250440123-0:1) is starting | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-12-03 12:27:20,360 | INFO  | Listening for connections at: tcp://WWYKL-K40100BY:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-12-03 12:27:20,360 | INFO  | Connector openwire started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-12-03 12:27:20,360 | INFO  | Listening for connections at: amqp://WWYKL-K40100BY:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-12-03 12:27:20,376 | INFO  | Connector amqp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-12-03 12:27:20,376 | INFO  | Listening for connections at: stomp://WWYKL-K40100BY:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-12-03 12:27:20,376 | INFO  | Connector stomp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-12-03 12:27:20,397 | INFO  | Listening for connections at: mqtt://WWYKL-K40100BY:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-12-03 12:27:20,398 | INFO  | Connector mqtt started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-12-03 12:27:20,403 | INFO  | Starting Jetty server | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2024-12-03 12:27:20,471 | INFO  | Creating Jetty connector | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2024-12-03 12:27:20,518 | WARN  | ServletContext@o.e.j.s.ServletContextHandler@2ea716e8{/,null,STARTING} has uncovered http methods for path: / | org.eclipse.jetty.security.SecurityHandler | WrapperSimpleAppMain
+2024-12-03 12:27:20,583 | INFO  | Listening for connections at ws://WWYKL-K40100BY:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.ws.WSTransportServer | WrapperSimpleAppMain
+2024-12-03 12:27:20,597 | INFO  | Connector ws started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-12-03 12:27:20,597 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-53560-1733250440123-0:1) started | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-12-03 12:27:20,597 | INFO  | For help or more information please see: http://activemq.apache.org | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-12-03 12:27:21,363 | INFO  | ActiveMQ WebConsole available at http://127.0.0.1:8161/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2024-12-03 12:27:21,363 | INFO  | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2024-12-09 07:39:02,155 | INFO  | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@2d8c4207: startup date [Mon Dec 09 07:39:02 CST 2024]; root of context hierarchy | org.apache.activemq.xbean.XBeanBrokerFactory$1 | WrapperSimpleAppMain
+2024-12-09 07:39:02,894 | INFO  | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb] | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-12-09 07:39:02,964 | INFO  | Page File: ..\..\data\kahadb\db.data. Recovering pageFile free list due to prior unclean shutdown.. | org.apache.activemq.store.kahadb.disk.page.PageFile | KahaDB Index Free Page Recovery
+2024-12-09 07:39:02,968 | INFO  | KahaDB is version 7 | org.apache.activemq.store.kahadb.MessageDatabase | WrapperSimpleAppMain
+2024-12-09 07:39:02,985 | INFO  | Page File: ..\..\data\kahadb\db.data. Recovered pageFile free list of size: 0 | org.apache.activemq.store.kahadb.disk.page.PageFile | KahaDB Index Free Page Recovery
+2024-12-09 07:39:03,007 | INFO  | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started | org.apache.activemq.store.kahadb.plist.PListStoreImpl | WrapperSimpleAppMain
+2024-12-09 07:39:03,147 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-54363-1733751543014-0:1) is starting | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-12-09 07:39:03,216 | INFO  | Listening for connections at: tcp://WWYKL-K40100BY:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-12-09 07:39:03,217 | INFO  | Connector openwire started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-12-09 07:39:03,222 | INFO  | Listening for connections at: amqp://WWYKL-K40100BY:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-12-09 07:39:03,224 | INFO  | Connector amqp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-12-09 07:39:03,228 | INFO  | Listening for connections at: stomp://WWYKL-K40100BY:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-12-09 07:39:03,229 | INFO  | Connector stomp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-12-09 07:39:03,233 | INFO  | Listening for connections at: mqtt://WWYKL-K40100BY:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2024-12-09 07:39:03,234 | INFO  | Connector mqtt started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-12-09 07:39:03,240 | INFO  | Starting Jetty server | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2024-12-09 07:39:03,298 | INFO  | Creating Jetty connector | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2024-12-09 07:39:03,349 | WARN  | ServletContext@o.e.j.s.ServletContextHandler@10ce0ad7{/,null,STARTING} has uncovered http methods for path: / | org.eclipse.jetty.security.SecurityHandler | WrapperSimpleAppMain
+2024-12-09 07:39:03,411 | INFO  | Listening for connections at ws://WWYKL-K40100BY:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.ws.WSTransportServer | WrapperSimpleAppMain
+2024-12-09 07:39:03,413 | INFO  | Connector ws started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2024-12-09 07:39:03,415 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-54363-1733751543014-0:1) started | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-12-09 07:39:03,416 | INFO  | For help or more information please see: http://activemq.apache.org | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2024-12-09 07:39:03,924 | INFO  | ActiveMQ WebConsole available at http://127.0.0.1:8161/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2024-12-09 07:39:03,924 | INFO  | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2024-12-09 12:28:22,630 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-54363-1733751543014-0:1) is shutting down | org.apache.activemq.broker.BrokerService | Thread-21
+2024-12-09 12:28:22,630 | INFO  | Connector openwire stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-12-09 12:28:22,630 | INFO  | Connector amqp stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-12-09 12:28:22,630 | INFO  | Connector stomp stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-12-09 12:28:22,630 | INFO  | Connector mqtt stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-12-09 12:28:22,645 | INFO  | Connector ws stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2024-12-09 12:28:22,650 | INFO  | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] stopped | org.apache.activemq.store.kahadb.plist.PListStoreImpl | Thread-21
+2024-12-09 12:28:22,650 | INFO  | Stopping async queue tasks | org.apache.activemq.store.kahadb.KahaDBStore | Thread-21
+2024-12-09 12:28:22,650 | INFO  | Stopping async topic tasks | org.apache.activemq.store.kahadb.KahaDBStore | Thread-21
+2024-12-09 12:28:22,650 | INFO  | Stopped KahaDB | org.apache.activemq.store.kahadb.KahaDBStore | Thread-21
+2024-12-09 12:28:22,661 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-54363-1733751543014-0:1) uptime 4 hours 49 minutes | org.apache.activemq.broker.BrokerService | Thread-21
+2024-12-09 12:28:22,662 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-54363-1733751543014-0:1) is shutdown | org.apache.activemq.broker.BrokerService | Thread-21
+2024-12-09 12:28:22,662 | INFO  | Closing org.apache.activemq.xbean.XBeanBrokerFactory$1@2d8c4207: startup date [Mon Dec 09 07:39:02 CST 2024]; root of context hierarchy | org.apache.activemq.xbean.XBeanBrokerFactory$1 | Thread-21
+2025-02-14 07:54:34,054 | INFO  | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@2af7ff67: startup date [Fri Feb 14 07:54:34 CST 2025]; root of context hierarchy | org.apache.activemq.xbean.XBeanBrokerFactory$1 | WrapperSimpleAppMain
+2025-02-14 07:54:35,120 | INFO  | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb] | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2025-02-14 07:54:35,212 | INFO  | KahaDB is version 7 | org.apache.activemq.store.kahadb.MessageDatabase | WrapperSimpleAppMain
+2025-02-14 07:54:35,272 | INFO  | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started | org.apache.activemq.store.kahadb.plist.PListStoreImpl | WrapperSimpleAppMain
+2025-02-14 07:54:35,412 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-49952-1739541275285-0:1) is starting | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2025-02-14 07:54:35,522 | INFO  | Listening for connections at: tcp://WWYKL-K40100BY:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2025-02-14 07:54:35,531 | INFO  | Connector openwire started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2025-02-14 07:54:35,535 | INFO  | Listening for connections at: amqp://WWYKL-K40100BY:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2025-02-14 07:54:35,538 | INFO  | Connector amqp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2025-02-14 07:54:35,541 | INFO  | Listening for connections at: stomp://WWYKL-K40100BY:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2025-02-14 07:54:35,541 | INFO  | Connector stomp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2025-02-14 07:54:35,548 | INFO  | Listening for connections at: mqtt://WWYKL-K40100BY:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2025-02-14 07:54:35,548 | INFO  | Connector mqtt started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2025-02-14 07:54:35,554 | INFO  | Starting Jetty server | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2025-02-14 07:54:35,631 | INFO  | Creating Jetty connector | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2025-02-14 07:54:35,683 | WARN  | ServletContext@o.e.j.s.ServletContextHandler@28132004{/,null,STARTING} has uncovered http methods for path: / | org.eclipse.jetty.security.SecurityHandler | WrapperSimpleAppMain
+2025-02-14 07:54:35,760 | INFO  | Listening for connections at ws://WWYKL-K40100BY:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.ws.WSTransportServer | WrapperSimpleAppMain
+2025-02-14 07:54:35,760 | INFO  | Connector ws started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2025-02-14 07:54:35,760 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-49952-1739541275285-0:1) started | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2025-02-14 07:54:35,760 | INFO  | For help or more information please see: http://activemq.apache.org | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2025-02-14 07:54:36,391 | INFO  | ActiveMQ WebConsole available at http://127.0.0.1:8161/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2025-02-14 07:54:36,391 | INFO  | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2025-02-14 07:55:33,289 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-49952-1739541275285-0:1) is shutting down | org.apache.activemq.broker.BrokerService | Thread-21
+2025-02-14 07:55:33,293 | INFO  | Connector openwire stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2025-02-14 07:55:33,293 | INFO  | Connector amqp stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2025-02-14 07:55:33,294 | INFO  | Connector stomp stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2025-02-14 07:55:33,295 | INFO  | Connector mqtt stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2025-02-14 07:55:33,303 | INFO  | Connector ws stopped | org.apache.activemq.broker.TransportConnector | Thread-21
+2025-02-14 07:55:33,306 | INFO  | PListStore:[C:\OMS\Tools\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] stopped | org.apache.activemq.store.kahadb.plist.PListStoreImpl | Thread-21
+2025-02-14 07:55:33,308 | INFO  | Stopping async queue tasks | org.apache.activemq.store.kahadb.KahaDBStore | Thread-21
+2025-02-14 07:55:33,309 | INFO  | Stopping async topic tasks | org.apache.activemq.store.kahadb.KahaDBStore | Thread-21
+2025-02-14 07:55:33,310 | INFO  | Stopped KahaDB | org.apache.activemq.store.kahadb.KahaDBStore | Thread-21
+2025-02-14 07:55:33,319 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-49952-1739541275285-0:1) uptime 58.212 seconds | org.apache.activemq.broker.BrokerService | Thread-21
+2025-02-14 07:55:33,320 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-49952-1739541275285-0:1) is shutdown | org.apache.activemq.broker.BrokerService | Thread-21
+2025-02-14 07:55:33,320 | INFO  | Closing org.apache.activemq.xbean.XBeanBrokerFactory$1@2af7ff67: startup date [Fri Feb 14 07:54:34 CST 2025]; root of context hierarchy | org.apache.activemq.xbean.XBeanBrokerFactory$1 | Thread-21
+2025-02-14 12:04:35,551 | INFO  | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@2008f22c: startup date [Fri Feb 14 12:04:35 CST 2025]; root of context hierarchy | org.apache.activemq.xbean.XBeanBrokerFactory$1 | WrapperSimpleAppMain
+2025-02-14 12:04:37,027 | INFO  | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\Users\1634894116C\OneDrive - United States Air Force\Documents\CAL_benchmark\Transport_Layer_Benchmarks\lib\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb] | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2025-02-14 12:04:44,795 | INFO  | KahaDB is version 7 | org.apache.activemq.store.kahadb.MessageDatabase | WrapperSimpleAppMain
+2025-02-14 12:04:44,895 | INFO  | PListStore:[C:\Users\1634894116C\OneDrive - United States Air Force\Documents\CAL_benchmark\Transport_Layer_Benchmarks\lib\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started | org.apache.activemq.store.kahadb.plist.PListStoreImpl | WrapperSimpleAppMain
+2025-02-14 12:04:45,052 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKW-L1314MQT-49819-1739556284911-0:1) is starting | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2025-02-14 12:04:45,193 | INFO  | Listening for connections at: tcp://WWYKW-L1314MQT:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2025-02-14 12:04:45,196 | INFO  | Connector openwire started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2025-02-14 12:04:45,196 | INFO  | Listening for connections at: amqp://WWYKW-L1314MQT:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2025-02-14 12:04:45,196 | INFO  | Connector amqp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2025-02-14 12:04:45,196 | INFO  | Listening for connections at: stomp://WWYKW-L1314MQT:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2025-02-14 12:04:45,196 | INFO  | Connector stomp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2025-02-14 12:04:45,209 | INFO  | Listening for connections at: mqtt://WWYKW-L1314MQT:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2025-02-14 12:04:45,209 | INFO  | Connector mqtt started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2025-02-14 12:04:45,209 | INFO  | Starting Jetty server | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2025-02-14 12:04:45,335 | INFO  | Creating Jetty connector | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2025-02-14 12:04:45,453 | WARN  | ServletContext@o.e.j.s.ServletContextHandler@356623d5{/,null,STARTING} has uncovered http methods for path: / | org.eclipse.jetty.security.SecurityHandler | WrapperSimpleAppMain
+2025-02-14 12:04:45,597 | INFO  | Listening for connections at ws://WWYKW-L1314MQT:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.ws.WSTransportServer | WrapperSimpleAppMain
+2025-02-14 12:04:45,597 | INFO  | Connector ws started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2025-02-14 12:04:45,597 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKW-L1314MQT-49819-1739556284911-0:1) started | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2025-02-14 12:04:45,597 | INFO  | For help or more information please see: http://activemq.apache.org | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2025-02-14 12:04:49,256 | INFO  | ActiveMQ WebConsole available at http://127.0.0.1:8161/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2025-02-14 12:04:49,256 | INFO  | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2025-02-25 09:23:40,554 | INFO  | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@594a0de2: startup date [Tue Feb 25 09:23:40 CST 2025]; root of context hierarchy | org.apache.activemq.xbean.XBeanBrokerFactory$1 | WrapperSimpleAppMain
+2025-02-25 09:23:42,073 | INFO  | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\OMS\Projects\Python\transport-layer-benchmark\lib\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb] | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2025-02-25 09:23:42,193 | INFO  | Page File: ..\..\data\kahadb\db.data. Recovering pageFile free list due to prior unclean shutdown.. | org.apache.activemq.store.kahadb.disk.page.PageFile | KahaDB Index Free Page Recovery
+2025-02-25 09:23:42,199 | INFO  | KahaDB is version 7 | org.apache.activemq.store.kahadb.MessageDatabase | WrapperSimpleAppMain
+2025-02-25 09:23:42,230 | INFO  | Page File: ..\..\data\kahadb\db.data. Recovered pageFile free list of size: 0 | org.apache.activemq.store.kahadb.disk.page.PageFile | KahaDB Index Free Page Recovery
+2025-02-25 09:23:42,265 | INFO  | PListStore:[C:\OMS\Projects\Python\transport-layer-benchmark\lib\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started | org.apache.activemq.store.kahadb.plist.PListStoreImpl | WrapperSimpleAppMain
+2025-02-25 09:23:42,418 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K403011D-49340-1740497022278-0:1) is starting | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2025-02-25 09:23:42,554 | INFO  | Listening for connections at: tcp://WWYKL-K403011D:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2025-02-25 09:23:42,554 | INFO  | Connector openwire started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2025-02-25 09:23:42,561 | INFO  | Listening for connections at: amqp://WWYKL-K403011D:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2025-02-25 09:23:42,561 | INFO  | Connector amqp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2025-02-25 09:23:42,572 | INFO  | Listening for connections at: stomp://WWYKL-K403011D:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2025-02-25 09:23:42,574 | INFO  | Connector stomp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2025-02-25 09:23:42,577 | INFO  | Listening for connections at: mqtt://WWYKL-K403011D:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2025-02-25 09:23:42,577 | INFO  | Connector mqtt started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2025-02-25 09:23:42,585 | INFO  | Starting Jetty server | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2025-02-25 09:23:42,680 | INFO  | Creating Jetty connector | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2025-02-25 09:23:42,753 | WARN  | ServletContext@o.e.j.s.ServletContextHandler@2c95c968{/,null,STARTING} has uncovered http methods for path: / | org.eclipse.jetty.security.SecurityHandler | WrapperSimpleAppMain
+2025-02-25 09:23:42,850 | INFO  | Listening for connections at ws://WWYKL-K403011D:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.ws.WSTransportServer | WrapperSimpleAppMain
+2025-02-25 09:23:42,851 | INFO  | Connector ws started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2025-02-25 09:23:42,852 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K403011D-49340-1740497022278-0:1) started | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2025-02-25 09:23:42,855 | INFO  | For help or more information please see: http://activemq.apache.org | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2025-02-25 09:23:43,606 | INFO  | ActiveMQ WebConsole available at http://127.0.0.1:8161/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2025-02-25 09:23:43,606 | INFO  | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2025-04-09 12:34:10,798 | INFO  | Refreshing org.apache.activemq.xbean.XBeanBrokerFactory$1@4f1f9190: startup date [Wed Apr 09 12:34:10 CDT 2025]; root of context hierarchy | org.apache.activemq.xbean.XBeanBrokerFactory$1 | WrapperSimpleAppMain
+2025-04-09 12:34:11,605 | INFO  | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\Users\1634894116C\OneDrive - United States Air Force\Documents\CAL_benchmark\Transport_Layer_Benchmarks\lib\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb] | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2025-04-09 12:34:11,649 | INFO  | Page File: ..\..\data\kahadb\db.data. Recovering pageFile free list due to prior unclean shutdown.. | org.apache.activemq.store.kahadb.disk.page.PageFile | KahaDB Index Free Page Recovery
+2025-04-09 12:34:11,652 | INFO  | KahaDB is version 7 | org.apache.activemq.store.kahadb.MessageDatabase | WrapperSimpleAppMain
+2025-04-09 12:34:11,653 | INFO  | Page File: ..\..\data\kahadb\db.data. Recovered pageFile free list of size: 0 | org.apache.activemq.store.kahadb.disk.page.PageFile | KahaDB Index Free Page Recovery
+2025-04-09 12:34:11,685 | INFO  | PListStore:[C:\Users\1634894116C\OneDrive - United States Air Force\Documents\CAL_benchmark\Transport_Layer_Benchmarks\lib\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started | org.apache.activemq.store.kahadb.plist.PListStoreImpl | WrapperSimpleAppMain
+2025-04-09 12:34:11,825 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-54526-1744220051695-0:1) is starting | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2025-04-09 12:34:11,905 | INFO  | Listening for connections at: tcp://WWYKL-K40100BY:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2025-04-09 12:34:11,906 | INFO  | Connector openwire started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2025-04-09 12:34:11,909 | INFO  | Listening for connections at: amqp://WWYKL-K40100BY:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2025-04-09 12:34:11,910 | INFO  | Connector amqp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2025-04-09 12:34:11,912 | INFO  | Listening for connections at: stomp://WWYKL-K40100BY:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2025-04-09 12:34:11,913 | INFO  | Connector stomp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2025-04-09 12:34:11,916 | INFO  | Listening for connections at: mqtt://WWYKL-K40100BY:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2025-04-09 12:34:11,917 | INFO  | Connector mqtt started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2025-04-09 12:34:11,920 | INFO  | Starting Jetty server | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2025-04-09 12:34:11,972 | INFO  | Creating Jetty connector | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2025-04-09 12:34:12,021 | WARN  | ServletContext@o.e.j.s.ServletContextHandler@7d0b3916{/,null,STARTING} has uncovered http methods for path: / | org.eclipse.jetty.security.SecurityHandler | WrapperSimpleAppMain
+2025-04-09 12:34:12,082 | INFO  | Listening for connections at ws://WWYKL-K40100BY:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.ws.WSTransportServer | WrapperSimpleAppMain
+2025-04-09 12:34:12,083 | INFO  | Connector ws started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2025-04-09 12:34:12,083 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-54526-1744220051695-0:1) started | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2025-04-09 12:34:12,083 | INFO  | For help or more information please see: http://activemq.apache.org | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2025-04-09 12:34:12,614 | INFO  | ActiveMQ WebConsole available at http://127.0.0.1:8161/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2025-04-09 12:34:12,615 | INFO  | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2025-04-09 12:46:25,598 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-54526-1744220051695-0:1) is shutting down | org.apache.activemq.broker.BrokerService | ActiveMQ ShutdownHook
+2025-04-09 12:46:25,600 | INFO  | Connector openwire stopped | org.apache.activemq.broker.TransportConnector | ActiveMQ ShutdownHook
+2025-04-09 12:46:25,600 | INFO  | Connector amqp stopped | org.apache.activemq.broker.TransportConnector | ActiveMQ ShutdownHook
+2025-04-09 12:46:25,600 | INFO  | Connector stomp stopped | org.apache.activemq.broker.TransportConnector | ActiveMQ ShutdownHook
+2025-04-09 12:46:25,601 | INFO  | Connector mqtt stopped | org.apache.activemq.broker.TransportConnector | ActiveMQ ShutdownHook
+2025-04-09 12:46:25,607 | INFO  | Connector ws stopped | org.apache.activemq.broker.TransportConnector | ActiveMQ ShutdownHook
+2025-04-09 12:46:25,611 | INFO  | PListStore:[C:\Users\1634894116C\OneDrive - United States Air Force\Documents\CAL_benchmark\Transport_Layer_Benchmarks\lib\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] stopped | org.apache.activemq.store.kahadb.plist.PListStoreImpl | ActiveMQ ShutdownHook
+2025-04-09 12:46:25,611 | INFO  | Stopping async queue tasks | org.apache.activemq.store.kahadb.KahaDBStore | ActiveMQ ShutdownHook
+2025-04-09 12:46:25,611 | INFO  | Stopping async topic tasks | org.apache.activemq.store.kahadb.KahaDBStore | ActiveMQ ShutdownHook
+2025-04-09 12:46:25,611 | INFO  | Stopped KahaDB | org.apache.activemq.store.kahadb.KahaDBStore | ActiveMQ ShutdownHook
+2025-04-09 12:46:25,622 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-54526-1744220051695-0:1) uptime 12 minutes | org.apache.activemq.broker.BrokerService | ActiveMQ ShutdownHook
+2025-04-09 12:46:25,622 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKL-K40100BY-54526-1744220051695-0:1) is shutdown | org.apache.activemq.broker.BrokerService | ActiveMQ ShutdownHook
+2025-04-09 12:46:25,622 | INFO  | Closing org.apache.activemq.xbean.XBeanBrokerFactory$1@4f1f9190: startup date [Wed Apr 09 12:34:10 CDT 2025]; root of context hierarchy | org.apache.activemq.xbean.XBeanBrokerFactory$1 | ActiveMQ ShutdownHook
+2026-04-13 12:26:33,490 | INFO  | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\Users\1634894116C\OneDrive - United States Air Force\Documents\CAL_benchmark\Transport_Layer_Benchmarks\lib\apache-activemq-5.16.7\bin\win64\..\..\data\kahadb] | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2026-04-13 12:26:34,338 | INFO  | KahaDB is version 7 | org.apache.activemq.store.kahadb.MessageDatabase | WrapperSimpleAppMain
+2026-04-13 12:26:34,378 | INFO  | PListStore:[C:\Users\1634894116C\OneDrive - United States Air Force\Documents\CAL_benchmark\Transport_Layer_Benchmarks\lib\apache-activemq-5.16.7\bin\win64\..\..\data\localhost\tmp_storage] started | org.apache.activemq.store.kahadb.plist.PListStoreImpl | WrapperSimpleAppMain
+2026-04-13 12:26:34,511 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKW-00657530-63326-1776101194388-0:1) is starting | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2026-04-13 12:26:34,610 | INFO  | Listening for connections at: tcp://WWYKW-00657530:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2026-04-13 12:26:34,610 | INFO  | Connector openwire started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2026-04-13 12:26:34,614 | INFO  | Listening for connections at: amqp://WWYKW-00657530:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2026-04-13 12:26:34,615 | INFO  | Connector amqp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2026-04-13 12:26:34,617 | INFO  | Listening for connections at: stomp://WWYKW-00657530:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2026-04-13 12:26:34,618 | INFO  | Connector stomp started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2026-04-13 12:26:34,621 | INFO  | Listening for connections at: mqtt://WWYKW-00657530:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | WrapperSimpleAppMain
+2026-04-13 12:26:34,621 | INFO  | Connector mqtt started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2026-04-13 12:26:34,625 | INFO  | Starting Jetty server | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2026-04-13 12:26:34,686 | INFO  | Creating Jetty connector | org.apache.activemq.transport.WebTransportServerSupport | WrapperSimpleAppMain
+2026-04-13 12:26:34,735 | WARN  | ServletContext@o.e.j.s.ServletContextHandler@595c204a{/,null,STARTING} has uncovered http methods for path: / | org.eclipse.jetty.security.SecurityHandler | WrapperSimpleAppMain
+2026-04-13 12:26:34,783 | INFO  | Listening for connections at ws://WWYKW-00657530:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.ws.WSTransportServer | WrapperSimpleAppMain
+2026-04-13 12:26:34,783 | INFO  | Connector ws started | org.apache.activemq.broker.TransportConnector | WrapperSimpleAppMain
+2026-04-13 12:26:34,783 | INFO  | Apache ActiveMQ 5.16.7 (localhost, ID:WWYKW-00657530-63326-1776101194388-0:1) started | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2026-04-13 12:26:34,783 | INFO  | For help or more information please see: http://activemq.apache.org | org.apache.activemq.broker.BrokerService | WrapperSimpleAppMain
+2026-04-13 12:26:35,260 | INFO  | ActiveMQ WebConsole available at http://127.0.0.1:8161/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
+2026-04-13 12:26:35,260 | INFO  | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/ | org.apache.activemq.web.WebConsoleStarter | WrapperSimpleAppMain
