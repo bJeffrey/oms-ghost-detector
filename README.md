@@ -118,4 +118,4 @@ To use Maven in an offline/airgapped evironment, you must configure your Maven s
 
 # Training Video
 
-<video src="./GhostDetector%20Installation%20Video.mp4" controls></video>
+[video file](./GhostDetector%20Installation%20Video.mp4)
