@@ -1,5 +1,11 @@
 # About
-The primary objective of the Ghost Detector Hackathon application is to enable users to jump into OMS/UCI concepts and better understand the normalized behavior of capabilities. The application connects to an ASB and displays participants who publish messages on a hackathon webpage. The webpage is an interactive hackathon progress monitor where participants can view prompts and test their own Ghost Detector services. While the application hosts a webserver at localhost:8080 by default, an IP address can be supplied via command line argument (detailed within the run script) to make it accessible over the network. Maven is used for dependency management and building.
+
+The primary objective of the Ghost Detector Hackathon application is to enable users to jump into OMS/UCI concepts and better understand the normalized behavior of capabilities. The application connects to an ASB and displays participants who publish messages on a hackathon webpage. The webpage is an interactive hackathon progress monitor where participants can view prompts and test their own Ghost Detector services. 
+
+**Training Video:** [GhostDetector Installation Video.mp4](./GhostDetector%20Installation%20Video.mp4)
+
+> [!NOTE]
+> **Network Access:** While the application hosts a webserver at `localhost:8080` by default, it can be configured to bind to a specific IP address to make it accessible over a network. See the Configuration section below.
 
 ```mermaid
 graph TB
@@ -41,60 +47,93 @@ graph TB
 
 # Requirements
 
-### Executing Binary
-* Linux or Windows Operating System
-* Active MQ Server version 5.8.0 or newer
-* Java 8 (JRE or JDK) (cannot guarantee compatibility with other versions)
-* JAVA_HOME set as an env variables in the Operating System
+> [!WARNING]
+> **Version Constraints:** We cannot guarantee compatibility with Java versions other than Java 8. Additionally, if you are building from source, Maven versions 4.0.0+ are incompatible with Java 8. Please use Maven 3.8.8 or lower.
 
-### Maven Project
-* Requirements listed above (Note: Java 8 JDK needed)  
-* Maven 3.8.8 (Anything below this version may work as well, above 4.0.0 will not work/is not compatible with Java 8)
-* Maven configured to pull from local-repo [(See example)](#configuring-maven)
+| Requirement | Details |
+|---|---|
+| **Operating System** | Linux or Windows |
+| **Message Broker** | ActiveMQ Server version 5.8.0 or newer |
+| **Runtime** | Java 8 (JRE or JDK) with `JAVA_HOME` set as an OS environment variable |
+| **Build Tool** | Maven 3.8.8 (Required only if building from source). Configured to pull from local-repo. |
 
-# Executing Ghost Detector Hackathon Application
+# Docker
 
-Executing Binary: (Execute from target directory after compiling):
-* Linux: `./RunGhostDetector.sh`
-* Windows: `RunGhostDetector.bat`
+## Build Docker Container & Run
 
-From source (Execute from root directory):
-* `mvn spring-boot:run`
+This builds and starts the container plus starts the ASB:
+```sh
+docker compose up --build
+```
+
+## Only Run Container
+
+This just runs the container and ASB (if already built):
+```sh
+docker compose up
+```
 
 # Compiling Ghost Detector Hackathon Application
 
-Execute from project directory:
-* `mvn clean package`
+Execute from the project root directory:
 
-# Distributing Ghost Detector Hackathon Application
+```bash
+mvn clean package
+```
 
-Compress the following four files found in `/target` after compiling:
-* `CALConfig.xml`
-* `RunGhostDetector.sh`
-* `RunGhostDetector.bat`
-* `spring-boot-ghost-detector-<version>.jar`
+# Executing Ghost Detector Hackathon Application
 
-# Configuring Webserver Address
+**Executing Binary:** (Execute from the `/target` directory after compiling):
 
-### Binary
-Edit the apropraite run script to pass the desired IP address and port as a command line argument
+* **Linux:** `./RunGhostDetector.sh`
+* **Windows:** `RunGhostDetector.bat`
+
+**From source:** (Execute from the project root directory):
+
+* `mvn spring-boot:run`
+
+# Configuring Webserver and ASB Addresses
+
+### Webserver Binding (Binary)
+By default, the application binds to `localhost:8080`. To change this, edit the appropriate run script or execute the compiled `.jar` directly to pass the desired IP address and port as command line arguments:
+
 * `-Dserver.address=XXX.XXX.XXX.XXX`
 * `-Dserver.port=XXXX`
 
-### Maven:
-Edit the `application.properties` file directly
+*(Note: The `RunGhostDetector.bat` script does not automatically pass trailing arguments to Java. You must edit the `java -jar...` line inside the script to include these flags).*
+
+### Webserver Binding (Maven)
+Edit the `application.properties` file directly:
+
 * `server.address=XXX.XXX.XXX.XXX`
 
+### ActiveMQ (ASB) Address
+By default, the application expects the ActiveMQ Message Broker to be running locally. If your ActiveMQ server is hosted on a different machine, you must edit the `<URL>` tag within the **`CALConfig.xml`** file (located in `/target` after building):
+
+```xml
+<!-- Inside CALConfig.xml -->
+<Connections>
+  <Connection>
+    <Name>default</Name>
+    <Type>uci.types.MessageType</Type>
+    <URL>failover://tcp://XXX.XXX.XXX.XXX:61616</URL>
+  </Connection>
+</Connections>
+```
+
 <a id="configuring-maven"></a>
+
 # Configuring Maven
 
-To use Maven in an offline/airgapped evironment, you must configure your Maven settings to use the included `local-repo` folder as its source for dependencies. By default, Maven will use the settings file in defined in the `~/.m2` folder (`settings.xml`). You will either need to update the settings in this location or supply an alternate settings file with each `mvn` command using the CLI option (e.g. `-s /path/to/custom/settings.xml`).
+To use Maven in an offline/airgapped environment, you must configure your Maven settings to use the included `local-repo` folder as its source for dependencies. By default, Maven will use the settings file defined in the `~/.m2` folder (`settings.xml`). You will either need to update the settings in this location or supply an alternate settings file with each `mvn` command using the CLI option (e.g. `-s /path/to/custom/settings.xml`).
 
 ### Specific settings of interest:
+
 * `<localRepository>/path/to/ghost-detector/local-repo</localRepository>`
 * `<offline>true</offline>`
 
 ### Minimal example of a viable `settings.xml` file:
+
 ```xml
 <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0 https://maven.apache.org/xsd/settings-1.0.0.xsd">
     <localRepository>/path/to/ghost-detector/local-repo</localRepository>
@@ -104,18 +143,12 @@ To use Maven in an offline/airgapped evironment, you must configure your Maven s
 </settings>
 ```
 
-# Docker
-## Build Docker Container & Run
-* This builds and starts the container plus starts the ASB
-    ```sh
-    docker compose up --build
-    ```
-## Only Run Container
-* THis just runs the container and asb
-    ```sh
-    docker compose up
-    ```
+# Distributing Ghost Detector Hackathon Application
 
-# Training Video
+Compress the following four files found in `/target` after compiling:
 
-[video file](./GhostDetector%20Installation%20Video.mp4)
+* `CALConfig.xml`
+* `RunGhostDetector.sh`
+* `RunGhostDetector.bat`
+* `spring-boot-ghost-detector-<version>.jar`
+
